@@ -5,6 +5,7 @@ import {
   ChevronRight,
   ChevronsLeft,
   ChevronsRight,
+  Columns2,
   Copy,
   Maximize2,
   Minimize2,
@@ -19,6 +20,28 @@ import {
 } from '../engines/fullCorpusEngine';
 import { toHistoricalFrakturText } from '../engines/citationEngine';
 import { useAtlas } from '../context/AtlasContext';
+
+interface AGTranslatedPage {
+  page: number;
+  title: string;
+  paragraphs: Array<{ startLine: number; kind: string; en: string }>;
+  annotations?: Array<{
+    marker: string;
+    germanTerm: string;
+    rendering2026: string;
+    rationale: string;
+  }>;
+}
+
+interface AGVolumeBundle {
+  volumeId: string;
+  edition: string;
+  translators: string;
+  year: number;
+  pages: Record<string, AGTranslatedPage>;
+}
+
+const BASE_URL = import.meta.env.BASE_URL || '/';
 
 export const FullCorpusReaderView: React.FC = () => {
   const {
@@ -41,6 +64,8 @@ export const FullCorpusReaderView: React.FC = () => {
   const [focusMode, setFocusMode] = useState(false);
   const [zoomPct, setZoomPct] = useState(100);
   const [selectedParaIdx, setSelectedParaIdx] = useState<number | null>(null);
+  const [agBundle, setAgBundle] = useState<AGVolumeBundle | null>(null);
+  const [showAgPane, setShowAgPane] = useState(true);
 
   useEffect(() => {
     loadCorpusManifest().then(setManifest).catch(console.error);
@@ -60,10 +85,25 @@ export const FullCorpusReaderView: React.FC = () => {
         console.error(err);
         if (active) setLoading(false);
       });
+    // Also check if an Autio-Gemini (2026) translation bundle exists for this volume
+    fetch(`${BASE_URL}corpus/autio-gemini-2026/${fullVolumeId}.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: AGVolumeBundle | null) => {
+        if (active) setAgBundle(data);
+      })
+      .catch(() => {
+        if (active) setAgBundle(null);
+      });
     return () => {
       active = false;
     };
   }, [fullVolumeId]);
+
+  const currentAgPage = agBundle?.pages[String(fullVolumePage)] ?? null;
+  const agPageNumbers = useMemo(
+    () => (agBundle ? Object.keys(agBundle.pages).map(Number).sort((a, b) => a - b) : []),
+    [agBundle]
+  );
 
   useEffect(() => {
     setPageInput(String(fullVolumePage));
@@ -284,7 +324,26 @@ export const FullCorpusReaderView: React.FC = () => {
           </div>
         )}
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginInlineStart: 'auto' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginInlineStart: 'auto', flexWrap: 'wrap' }}>
+          {agBundle && (
+            <button
+              type="button"
+              className={`btn btn-sm${showAgPane ? ' active-pill' : ''}`}
+              onClick={() => {
+                if (!currentAgPage && agPageNumbers.length > 0) {
+                  openFullVolumePage(fullVolumeId, agPageNumbers[0]);
+                  setShowAgPane(true);
+                } else {
+                  setShowAgPane((v) => !v);
+                }
+              }}
+              title={t('Autio–Gemini (2026) Übersetzung daneben anzeigen', 'Show Autio–Gemini (2026) translation side-by-side')}
+            >
+              <Columns2 size={13} />
+              Autio–Gemini 2026 ({agPageNumbers.length} S.)
+            </button>
+          )}
+
           {manifest && (
             <span className="cite-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}>
               <BookOpen size={12} />
@@ -380,7 +439,8 @@ export const FullCorpusReaderView: React.FC = () => {
               {t('Lade Volltext-Band…', 'Loading complete volume…')}
             </div>
           ) : (
-            <article className="reader-sheet" style={{ fontSize: `${zoomPct}%` }}>
+            <>
+            <article className={`reader-sheet${showAgPane && currentAgPage ? ' split' : ''}`} style={{ fontSize: `${zoomPct}%` }}>
               <div className="sheet-running-head">
                 <span>
                   {volume.siglum} · {currentPage.chapter}
@@ -499,6 +559,71 @@ export const FullCorpusReaderView: React.FC = () => {
                 </button>
               </div>
             </article>
+
+            {/* Side-by-Side Autio-Gemini Translation (2026) Panel */}
+            {showAgPane && currentAgPage && (
+              <article className="reader-sheet split" style={{ fontSize: `${zoomPct}%`, borderTop: '3px solid var(--accent-gold)' }} lang="en">
+                <div className="sheet-running-head">
+                  <span style={{ color: 'var(--accent-gold)', fontWeight: 600 }}>
+                    {agBundle?.edition}
+                  </span>
+                  <span style={{ fontFamily: 'var(--font-mono)' }}>p. {currentAgPage.page}</span>
+                </div>
+
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', marginBottom: '1rem' }}>
+                  {agPageNumbers.map((pn) => (
+                    <button
+                      key={pn}
+                      type="button"
+                      className={`btn btn-sm${pn === fullVolumePage ? ' active-pill' : ''}`}
+                      onClick={() => jumpToPage(pn)}
+                    >
+                      p. {pn}
+                    </button>
+                  ))}
+                </div>
+
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '1.05rem' }}>
+                  {currentAgPage.paragraphs.map((p, idx) => (
+                    <div key={idx} className="passage-block" style={{ paddingInlineStart: '2.3rem' }}>
+                      <span className="marginal-line-num" aria-hidden="true">
+                        {p.startLine}
+                      </span>
+                      {p.kind === 'heading' ? (
+                        <h2 style={{ fontSize: '1.18rem', margin: '0.3rem 0 0.15rem' }}>{p.en}</h2>
+                      ) : (
+                        <p style={{ margin: 0 }}>{p.en}</p>
+                      )}
+                    </div>
+                  ))}
+                </div>
+
+                {currentAgPage.annotations && currentAgPage.annotations.length > 0 && (
+                  <div style={{ marginTop: '1.5rem', paddingTop: '1rem', borderTop: '1px solid var(--border-subtle)', display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
+                    <div className="division-label">Translator Notes (Autio–Gemini 2026)</div>
+                    {currentAgPage.annotations.map((ann) => (
+                      <div
+                        key={ann.marker}
+                        style={{
+                          background: 'var(--bg-panel)',
+                          borderInlineStart: '3px solid var(--accent-gold)',
+                          padding: '0.55rem 0.75rem',
+                          borderRadius: '0 var(--radius-sm) var(--radius-sm) 0',
+                          fontSize: '0.83rem',
+                        }}
+                      >
+                        <div style={{ marginBottom: '0.2rem' }}>
+                          <span className="work-siglum" style={{ marginInlineEnd: '0.4rem' }}>{ann.marker}</span>
+                          <strong>{ann.germanTerm}</strong> → <em>{ann.rendering2026}</em>
+                        </div>
+                        <p style={{ margin: 0, color: 'var(--ink-secondary)' }}>{ann.rationale}</p>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </article>
+            )}
+            </>
           )}
         </main>
       </div>

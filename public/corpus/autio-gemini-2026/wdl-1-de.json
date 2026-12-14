@@ -1,0 +1,181 @@
+{
+  "volumeId": "wdl-1-de",
+  "edition": "The Autio–Gemini Translation (2026)",
+  "translators": "Petri Autio & Gemini",
+  "year": 2026,
+  "pages": {
+    "71": {
+      "page": 71,
+      "title": "Chapter 1: Being — A. Being · B. Nothing",
+      "paragraphs": [
+        { "startLine": 1, "kind": "heading", "en": "Chapter One. Being." },
+        { "startLine": 2, "kind": "heading", "en": "A. Being." },
+        {
+          "startLine": 3,
+          "kind": "p",
+          "en": "Being — sheer, bare Being — stripped of every additional determination. Taken in its utterly indeterminate immediacy, it coincides solely with itself and stands in no inequality toward anything else; it contains no internal differentiation and faces nothing external. Introducing any trait or content that could be distinguished within it, or that would mark it off from something other, would forfeit its purity. What remains is sheer indeterminacy and void. Nothing offers itself to intuition here (if one may speak of intuiting at all), or rather it is simply that bare, empty act of intuiting itself. Equally little offers itself to thought; it is merely empty thinking itself. Being, this indeterminate immediate, turns out in fact to be Nothing — neither more nor less than Nothing."
+        },
+        { "startLine": 15, "kind": "heading", "en": "B. Nothing." },
+        {
+          "startLine": 16,
+          "kind": "p",
+          "en": "Nothing — pure Nothing: simple self-equality, total vacuity, the complete absence of determination and content, utter lack of internal distinction. Insofar as intuiting or thinking can be mentioned here, it counts as a contrast whether one intuits or thinks something or nothing. Intuiting or thinking nothing therefore still carries a sense: the two are held apart, so Nothing is present (exists) within our intuiting or thinking — or more accurately, it is that very empty intuiting and thinking itself, identical to the empty intuiting and thinking of pure Being. Nothing is consequently the exact same determination — or rather absence of determination — and thus altogether the same as pure Being."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 1",
+          "germanTerm": "Seyn, reines Seyn",
+          "rendering2026": "Being — sheer, bare Being",
+          "rationale": "We use 'sheer, bare Being' to underscore the absence of any latent ontology or substratum before determinacy arises."
+        },
+        {
+          "marker": "AG 2",
+          "germanTerm": "nur sich selbst gleich",
+          "rendering2026": "coincides solely with itself",
+          "rationale": "Avoids 1929's 'similar only to itself', which smuggles in comparison between two distinct items."
+        }
+      ]
+    },
+    "72": {
+      "page": 72,
+      "title": "C. Becoming — 1. Unity of Being and Nothing · Remark 1",
+      "paragraphs": [
+        { "startLine": 1, "kind": "heading", "en": "C. Becoming." },
+        { "startLine": 2, "kind": "p", "en": "1. The Unity of Being and Nothing." },
+        {
+          "startLine": 3,
+          "kind": "p",
+          "en": "Pure Being and pure Nothing are thus the same. Yet the truth is neither Being nor Nothing, but that Being does not merely transition into Nothing, nor Nothing into Being — each has always already transitioned into the other. Just as decisively, however, their truth is not bare indistinguishability: they are not the same, they are utterly distinct, yet equally unseparated and inseparable, each immediately vanishing into its opposite. Their truth is therefore this dynamic of each immediately vanishing into the other: Becoming — a movement in which both are distinguished, yet through a difference that dissolves just as immediately."
+        },
+        { "startLine": 14, "kind": "heading", "en": "Remark 1." },
+        {
+          "startLine": 15,
+          "kind": "p",
+          "en": "Ordinarily, nothing is contrasted with something; yet a something is already a determinate being marked off from another something, which makes the nothing opposed to it — the nothing of some particular thing — a determinate nothing."
+        },
+        {
+          "startLine": 19,
+          "kind": "p",
+          "en": "Here, however, Nothing must be taken in its indeterminate simplicity. Should someone prefer opposing Non-being rather than Nothing to Being, the outcome would not suffer: Non-being already builds in a reference to Being, articulating both Being and its negation in a single stroke — namely, Nothing as it operates inside Becoming. Yet at this opening stage we are not yet dealing with formal opposition (which implies relation), but with abstract, immediate negation: Nothing purely on its own, relationless denial — what one might, if pressed, express simply as 'Not'."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 3",
+          "germanTerm": "nicht übergeht, sondern übergegangen ist",
+          "rendering2026": "does not merely transition … has always already transitioned",
+          "rationale": "Captures Hegel's grammatical shift from present to perfect tense, blocking any chronological/temporal misreading of the logical beginning."
+        }
+      ]
+    },
+    "107": {
+      "page": 107,
+      "title": "Remark: The Concept of Sublation (Aufheben)",
+      "paragraphs": [
+        { "startLine": 1, "kind": "heading", "en": "Remark." },
+        {
+          "startLine": 2,
+          "kind": "p",
+          "en": "To sublate (aufheben) and what is sublated (the ideal) rank among philosophy's most vital concepts — a foundational determination that recurs everywhere, whose meaning must be grasped with precision and kept sharply distinct from bare Nothing. Whatever sublates itself does not thereby vanish into Nothing. Nothing is immediate; what is sublated, by contrast, is mediated. It is non-being, yet as a result that emerged out of a prior being; consequently it still retains within itself the determinacy from which it originated."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 4",
+          "germanTerm": "das Ideelle",
+          "rendering2026": "the ideal",
+          "rationale": "In Hegel's Logic, 'ideal' (ideell) means preserved as a subordinate moment inside a higher whole — never 'utopian' or 'merely mental'."
+        }
+      ]
+    },
+    "108": {
+      "page": 108,
+      "title": "Remark (cont.): The Double Sense of Aufheben & Moment",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "In German usage, aufheben carries a double sense: it means keeping and preserving, while simultaneously signifying halting and putting an end to. Even preserving already implies a negative act — withdrawing something from its raw immediacy, and from an existence exposed to external interference, precisely in order to keep it. What is sublated is therefore simultaneously preserved: it has surrendered only its immediacy, without being annihilated. Lexicographers may list these two senses separately, yet it should strike us that a single language uses one word for two opposite determinations. Speculative thought delights in discovering words that harbor a speculative meaning in their own right, and German possesses several. Latin tollere (famous from Cicero's pun, tollendum esse Octavium) does not stretch quite so far, since its positive sense reaches only to lifting up. Something is sublated only insofar as it has entered into unity with its opposite; in this more refined, reflected role, it is aptly called a 'moment'. On a lever, weight and distance from the fulcrum are termed mechanical moments because of their equivalent effect despite the disparity between something real (weight) and something ideal (pure spatial length; see Encyclopedia, 3rd ed., § 261 Remark). One often notices philosophical terminology borrowing Latin words for reflected determinations — either because the vernacular lacks a word, or because the native word recalls immediacy whereas the foreign term signals reflection."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 5",
+          "germanTerm": "Moment",
+          "rendering2026": "moment (mechanical leverage sense)",
+          "rationale": "Hegel explicitly invokes the physics of a lever (torque = weight × distance) to explain why 'Moment' means an active constituent factor, NOT a brief span of time."
+        },
+        {
+          "marker": "AG 6",
+          "germanTerm": "tollendum esse Octavium",
+          "rendering2026": "Cicero's pun on Octavian",
+          "rationale": "Cicero quipped that young Octavian ought to be 'laudandum, ornandum, tollendum' — praised, honored, and 'elevated / done away with'."
+        }
+      ]
+    },
+    "109": {
+      "page": 109,
+      "title": "Chapter 2: Determinate Being (Daseyn)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "The richer sense and expression acquired by Being and Nothing once they become moments emerges when we examine Determinate Being (Dasein) as the unity holding them in preservation. Being counts as Being and Nothing as Nothing solely while held apart; in their truth — their unity — they have vanished as isolated determinations and become something new. Being and Nothing are the same; precisely because they are the same, they are no longer bare Being and Nothing, but carry altered roles: inside Becoming they operated as coming-to-be and ceasing-to-be; inside Determinate Being, a differently shaped unity, they reappear as differently determined moments. This unity remains their lasting foundation, from which they never again relapse into the abstract isolation of pure Being and Nothing."
+        },
+        { "startLine": 14, "kind": "heading", "en": "Chapter Two. Determinate Being (Dasein)." },
+        {
+          "startLine": 15,
+          "kind": "p",
+          "en": "Determinate Being (Dasein) is being endowed with determinacy; its determinacy is a being-determinacy — Quality. Through its quality, Something stands over against an Other, proves alterable and finite, and is negatively determined not merely against an external other but thoroughly within itself. This negation initially confronting the finite Something is the Infinite; the abstract clash in which these two determinations first appear resolves itself into oppositionless infinity — into Being-for-Self (Fürsichsein)."
+        },
+        { "startLine": 23, "kind": "p", "en": "The exposition of Determinate Being thus unfolds across three divisions:" }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 7",
+          "germanTerm": "Daseyn / Dasein",
+          "rendering2026": "Determinate Being (Dasein)",
+          "rationale": "Autio–Gemini (2026) chooses 'Determinate Being' (with 'Dasein' noted) rather than di Giovanni's 'existence' so we keep Existenz reserved cleanly for Book Two (Doctrine of Essence)."
+        }
+      ]
+    },
+    "110": {
+      "page": 110,
+      "title": "A. Determinate Being as Such · a. Determinate Being in General",
+      "paragraphs": [
+        { "startLine": 1, "kind": "heading", "en": "A. Determinate Being as such," },
+        { "startLine": 2, "kind": "heading", "en": "B. Something and Other; Finitude," },
+        { "startLine": 3, "kind": "heading", "en": "C. Qualitative Infinity." },
+        { "startLine": 4, "kind": "heading", "en": "A. Determinate Being as Such." },
+        { "startLine": 5, "kind": "p", "en": "Within Determinate Being" },
+        { "startLine": 6, "kind": "heading", "en": "a. as such, we first distinguish its determinacy" },
+        {
+          "startLine": 7,
+          "kind": "p",
+          "en": "b. as Quality — taken equally under both aspects of Determinate Being, as Reality and as Negation. Yet within these determinacies Determinate Being is equally reflected back into itself; posited in this way it is"
+        },
+        { "startLine": 12, "kind": "heading", "en": "c. Something — a determinate existent." },
+        { "startLine": 13, "kind": "heading", "en": "a. Determinate Being in General." },
+        {
+          "startLine": 14,
+          "kind": "p",
+          "en": "Determinate Being issues directly out of Becoming. It is the simple oneness of Being and Nothing. Because of this simplicity, it wears the form of something immediate: its mediation — Becoming — now lies behind it, having sublated itself, so Determinate Being presents itself as a fresh starting point. Initially it stands under the one-sided aspect of Being; the other moment contained within it, Nothing, will likewise assert itself against that one-sidedness."
+        },
+        {
+          "startLine": 22,
+          "kind": "p",
+          "en": "It is not bare Being, but Dasein — etymologically, 'being-there' in a specific place, though spatial imagery does not belong here. Emerging from Becoming, Determinate Being is simply Being joined with Non-being, such that Non-being is absorbed into simple unity with Being. Non-being absorbed into Being in such a way that the concrete whole carries the form of Being — of immediacy — constitutes determinacy as such."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 8",
+          "germanTerm": "Seyn an einem gewissen Orte",
+          "rendering2026": "literally 'being-there' in a specific place",
+          "rationale": "Hegel playfully unpacks the literal German Da-sein ('there-being') only to strip away its spatial metaphor and keep its purely logical core: determinacy."
+        }
+      ]
+    }
+  }
+}
