@@ -195,6 +195,16 @@ export const HomeView: React.FC = () => {
             <button
               type="button"
               className="feature-card"
+              onClick={() => openFullVolumePage('wdl-1-de', 71)}
+            >
+              <span className="card-meta-mono">{t('24 Seiten · 33 Anmerkungen', '24 Pages · 33 Translator Notes')}</span>
+              <h3>Autio–Gemini (2026)</h3>
+              <p>{t('Neue kommentierte Übersetzung: WdL & PhG (DE ↔ EN).', 'New annotated translation: Logic & Phenomenology (DE ↔ EN).')}</p>
+            </button>
+
+            <button
+              type="button"
+              className="feature-card"
               onClick={() => navigate('synoptic', 'wdl-1812-1832')}
             >
               <span className="card-meta-mono">1812/32 · 1817–30 · Kant</span>

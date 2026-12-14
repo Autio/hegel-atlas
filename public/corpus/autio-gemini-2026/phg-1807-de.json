@@ -1,0 +1,238 @@
+{
+  "volumeId": "phg-1807-de",
+  "edition": "The Autio–Gemini Translation (2026)",
+  "translators": "Petri Autio & Gemini",
+  "year": 2026,
+  "pages": {
+    "22": {
+      "page": 22,
+      "title": "Preface: The True is the Whole — The Absolute as Result",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "The true is the whole. Yet the whole is nothing other than the essence completing itself through its development. Of the Absolute it must be said that it is essentially a result — that only at the end is it what it truly is; and precisely in this consists its nature: to be actual, subject, or self-becoming. Contradictory as it may appear to grasp the Absolute as essentially a result, a moment’s reflection clears away that semblance of contradiction. The beginning, the principle, or the Absolute as first and immediately uttered is merely the universal. Just as saying ‘all animals’ cannot pass for a zoology, so words like ‘the Divine’, ‘the Absolute’, or ‘the Eternal’ fail to express what is contained within them — and indeed such words voice only intuition as bare immediacy. Anything beyond a bare word — even the transition to a single proposition — is already a becoming-other that must be taken back into itself: it is mediation. Yet mediation is precisely what people recoil from in horror, as though recognizing that mediation is more than something merely non-absolute would mean surrendering absolute cognition."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 30",
+          "germanTerm": "Das Wahre ist das Ganze … wesentlich Resultat",
+          "rendering2026": "The true is the whole … essentially a result",
+          "rationale": "Hegel’s anti-axiomatic manifesto: truth is not a minted coin handed over at the end, nor an immediate slogan at the start, but the entire articulated path of development."
+        },
+        {
+          "marker": "AG 31",
+          "germanTerm": "perhorresziert",
+          "rendering2026": "recoil from in horror",
+          "rationale": "Hegel uses the rare Latinate verb perhorreszieren (from horresco, ‘to shudder at’) to mock Romantic intuitionists who treat logical mediation as a profanation of the Absolute."
+        }
+      ]
+    },
+    "33": {
+      "page": 33,
+      "title": "Preface: The Tremendous Power of the Negative & Tarrying with It",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Analyzing a representation, as practiced in the past, was already nothing other than sublating the form of its mere familiarity. Dismantling a representation into its original elements returns to its moments, which at least shed the given shape of familiarity and become the immediate property of the self. Such analysis, to be sure, arrives only at thoughts that are themselves familiar, fixed, and static determinations. Yet this separated, non-actual element is itself an essential moment: solely because the concrete splits itself apart and makes itself non-actual does it become self-moving. The activity of separating is the energy and labor of the Understanding — the most astonishing and mightiest, or rather the absolute power. A circle resting self-enclosed, holding its moments together as substance, is an immediate and therefore unastonishing relation. But that the accidental, torn away from its circuit — what is bound and actual only in its connection with others — should win a determinate existence and separate freedom of its own: that is the tremendous power of the negative; it is the energy of thought, of the pure I. Death, if we wish to name that non-actuality so, is the most terrifying thing, and holding fast to what is dead demands the greatest strength. Powerless beauty hates the Understanding because Understanding asks of it what it cannot perform. Yet the life of Spirit is not the life that shrinks from death and keeps itself untouched by devastation, but the life that endures death and sustains itself within it. Spirit wins its truth solely by finding itself in absolute dismemberment. It wields this power not as the positive that looks away from the negative — as when we say of something, ‘this is nothing’ or ‘false’, and then, done with it, move on to something else; rather, Spirit is this power solely by looking the negative squarely in the face and tarrying with it. This tarrying is the magical power that converts the negative back into Being. It is the very same power earlier called the Subject, which by granting determinacy existence within its own element sublates abstract immediacy — mere bare being — and is thereby genuine substance: the being or immediacy that does not have mediation outside itself, but is mediation itself."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 32",
+          "germanTerm": "die ungeheure Macht des Negativen",
+          "rendering2026": "the tremendous power of the negative",
+          "rationale": "Hegel rehabilitates analytic Understanding (Verstand): far from dismissing it, he credits its power to sever living wholes into isolated abstractions as the very engine of freedom and thought."
+        },
+        {
+          "marker": "AG 33",
+          "germanTerm": "Dieses Verweilen ist die Zauberkraft, die es in das Sein umkehrt",
+          "rendering2026": "This tarrying is the magical power that converts the negative back into Being",
+          "rationale": "Verweilen (‘tarrying’, ‘lingering’, ‘dwelling with’) captures the patience of determinate negation: refusing to brush past failure or contradiction until its hidden conceptual truth emerges."
+        }
+      ]
+    },
+    "146": {
+      "page": 146,
+      "title": "A. Independence and Dependence of Self-Consciousness: Lordship and Bondage",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "A. Independence and Dependence of Self-Consciousness; Lordship and Bondage"
+        },
+        {
+          "startLine": 3,
+          "kind": "p",
+          "en": "Self-consciousness exists in and for itself when, and by virtue of the fact that, it exists in and for itself for another — that is, it exists solely as something recognized. The concept of this unity within its own doubling — infinity realizing itself in self-consciousness — is a multifaceted and ambiguous interlacing, such that its moments must be both held sharply apart and, within that very distinction, grasped simultaneously as undistinguished, or always taken in their opposite sense. The double meaning of what is distinguished belongs to the essence of self-consciousness: to be infinite, or immediately the reverse of the determinacy in which it is posited. Unfolding the concept of this spiritual unity in its doubling displays the movement of recognition (Anerkennen)."
+        },
+        {
+          "startLine": 17,
+          "kind": "p",
+          "en": "Self-consciousness faces another self-consciousness: it has stepped outside itself. This carries a twofold significance: first, it has lost itself, since it discovers itself as another being; second, it has thereby sublated the other, for it does not see the other as essential being either, but sees itself in the other."
+        },
+        {
+          "startLine": 23,
+          "kind": "p",
+          "en": "It must sublate this otherness of its own. That is the sublation of the first double meaning, and is therefore itself a second double meaning: first, it must set out to sublate the other independent being in order to become certain of itself as essential being; second, it thereby sets out to sublate itself, because this other is itself."
+        },
+        {
+          "startLine": 29,
+          "kind": "p",
+          "en": "This ambiguous sublation of its ambiguous otherness is equally an ambiguous return into itself. First, through sublation it regains itself, becoming equal to itself once more by canceling its own otherness; second, however, it equally restores the other self-consciousness to itself, for it was present to itself in the other, sublates this being-of-its-own in the other, and thus releases the other free."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 21",
+          "germanTerm": "nur als ein Anerkanntes",
+          "rendering2026": "solely as something recognized",
+          "rationale": "The foundational thesis of Hegelian intersubjectivity: self-consciousness is not a private Cartesian interiority that later discovers other minds; its very being is constituted through reciprocal recognition."
+        },
+        {
+          "marker": "AG 22",
+          "germanTerm": "entläßt also das andere wieder frei",
+          "rendering2026": "releases the other free",
+          "rationale": "Echoes the verb entlassen at the close of the Science of Logic (where the Absolute Idea freely releases itself as Nature): mature recognition never absorbs the other, it lets the other stand free."
+        }
+      ]
+    },
+    "147": {
+      "page": 147,
+      "title": "The Double Action of Both Self-Consciousnesses",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Up to now, this movement of self-consciousness relating to another self-consciousness has been pictured as the deed of one alone. Yet the deed of the one itself carries a double meaning: it is equally its own deed and the deed of the other. For the other is just as independent, self-enclosed, and contains nothing within it that is not through itself. The first does not stand before a passive object of bare desire, but before an independent being-for-self over which it can accomplish nothing on its own unless the other performs upon itself what the first performs upon it. The movement is therefore strictly the doubled movement of both self-consciousnesses. Each sees the other doing the very same thing it does; each itself performs what it demands of the other, and performs its deed solely insofar as the other does the same. One-sided action would be futile, because what must come about can be achieved only through both together."
+        },
+        {
+          "startLine": 17,
+          "kind": "p",
+          "en": "The action is therefore twofold not only because it is directed equally against oneself and against the other, but equally because it is indivisibly the deed of the one and the deed of the other."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 23",
+          "germanTerm": "das einseitige Tun wäre unnütz",
+          "rendering2026": "one-sided action would be futile",
+          "rationale": "Anticipates the structural collapse of Lordship in advance: coerced, asymmetrical recognition cannot satisfy the concept of recognition."
+        }
+      ]
+    },
+    "148": {
+      "page": 148,
+      "title": "Mutual Recognition — They Recognize Themselves as Mutually Recognizing One Another",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "In this movement we watch the process earlier displayed as the Play of Forces repeat itself — now inside consciousness. What existed only for us (the philosophical observers) there now exists for the extremes themselves. The middle term is self-consciousness splitting into extremes, and each extreme is this exchange of its determinacy and absolute passage into its opposite. As consciousness it certainly steps outside itself, yet within its being-outside-itself it remains held back within itself, for itself, and its externality is present to it. It knows that it immediately is and is not another consciousness — and equally that this other exists for itself only by sublating itself as isolated being-for-self, existing for itself solely inside the being-for-self of the other. Each serves the other as the middle term through which each mediates and unites with itself; each is to itself and to the other an immediate self-standing being that simultaneously exists thus for itself only through this mediation. They recognize themselves as mutually recognizing one another."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 24",
+          "germanTerm": "Sie anerkennen sich als gegenseitig sich anerkennend",
+          "rendering2026": "They recognize themselves as mutually recognizing one another",
+          "rationale": "Hegel’s compressed formula for symmetrical recognition — the normative horizon against which the asymmetry of Lordship and Bondage will be measured and found wanting."
+        }
+      ]
+    },
+    "154": {
+      "page": 154,
+      "title": "The Reversal of Lordship — Truth of Independence Lies in the Bondsman",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Across both moments, the lord attains his being-recognized through another consciousness; for in both — working upon the thing and remaining tied to a determinate existence — that other consciousness posits itself as unessential, unable to master being or attain absolute negation. Here, indeed, one moment of recognition is present: the other consciousness sublates itself as being-for-self and thereby performs on itself what the lord does to it. The second moment is also present: what the bondsman does is really the lord’s own deed, since for the lord alone is being-for-self the essence; he is the pure negative power to whom the thing counts as nothing, whereas the bondsman’s activity is unessential. Yet genuine recognition misses the decisive moment: that what the lord does to the other he should equally do to himself, and what the bondsman does to himself he should equally do to the other. What has emerged is therefore a one-sided, unequal recognition."
+        },
+        {
+          "startLine": 19,
+          "kind": "p",
+          "en": "The unessential consciousness is here, for the lord, the object constituting the truth of his self-certainty. Yet manifestly this object fails to match its concept: precisely where the lord has achieved his mastery, something wholly other than an independent consciousness has become his truth. Not an independent consciousness confronts him, but a dependent one; he is thus not assured of being-for-self as truth — rather, his truth turns out to be the unessential consciousness and its unessential action."
+        },
+        {
+          "startLine": 28,
+          "kind": "p",
+          "en": "The truth of independent consciousness is accordingly the servile consciousness. Initially, to be sure, this appears outside itself rather than as the truth of self-consciousness. Yet just as lordship proved that its essence is the exact reverse of what it aims to be, so too bondage, in working itself out, will turn into the opposite of what it immediately is: pushed back into itself, it will enter into itself and invert into genuine independence."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 25",
+          "germanTerm": "einseitiges und ungleiches Anerkennen",
+          "rendering2026": "one-sided, unequal recognition",
+          "rationale": "The lord’s existential trap: by forcing the bondsman into servitude, the lord degrades the only witness whose recognition could validate his freedom."
+        }
+      ]
+    },
+    "155": {
+      "page": 155,
+      "title": "Dread of Death, the Absolute Lord — Inner Dissolution and Service",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "So far we have seen only what bondage is in relation to lordship. Yet bondage is self-consciousness, and we must now consider what it is in and for itself. At first, for bondage, the lord stands as essence; thus independent consciousness existing for itself is its truth — a truth, however, not yet realized within it. Yet in fact it already holds this truth of pure negativity and being-for-self within itself, because it has lived through this essence in its own being. For this consciousness has not felt anxiety merely over this or that particular thing, or for this or that passing moment, but over its entire being: it has felt the fear of death — the absolute lord. In that dread it has been inwardly dissolved, has trembled through and through, and everything fixed within it has quaked. This pure universal movement, the absolute liquefying of every stable support, is the simple essence of self-consciousness — absolute negativity, pure being-for-self — which is thereby present within this consciousness. This moment of pure being-for-self also exists for it, because in the lord it stands before it as its object. Moreover, it is not merely this general dissolution in the abstract; through service it enacts that dissolution in reality, sublating in every single detail its attachment to natural existence and working it away."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 26",
+          "germanTerm": "Furcht des Todes, des absoluten Herrn",
+          "rendering2026": "fear of death — the absolute lord",
+          "rationale": "Mortal dread shatters naive immersion in natural life; by experiencing the utter fragility of every finite attachment, the bondsman undergoes the ‘absolute liquefying’ (Flüssigwerden) that prepares genuine freedom."
+        }
+      ]
+    },
+    "156": {
+      "page": 156,
+      "title": "Formative Labor — Desire Held in Check",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Yet the feeling of absolute power in general, and in the particulars of service, remains dissolution only in itself; and although the fear of the lord is the beginning of wisdom, consciousness therein exists for itself rather than as realized being-for-self. Through labor, however, it comes to itself. In the moment corresponding to desire in the lord’s consciousness, the serving consciousness seemed assigned only the unessential relation to the thing, because the thing retains its independence. Desire reserved for itself pure negation of the object and thereby unmixed self-feeling — yet for that very reason its satisfaction is merely a vanishing, lacking the objective side of permanence. Labor, by contrast, is desire held in check, fleetingness staved off — in other words, labor forms and shapes (bildet). The negative relation to the object becomes the object’s own form and something enduring, precisely because to the worker the object has independence. This negative middle term — formative action — is simultaneously the individuality or pure being-for-self of consciousness, which now through labor steps outside itself into the element of permanence. Working consciousness thus arrives at an intuition of independent being as itself."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 27",
+          "germanTerm": "gehemmte Begierde, aufgehaltenes Verschwinden, oder sie bildet",
+          "rendering2026": "desire held in check, fleetingness staved off — labor forms and shapes (bildet)",
+          "rationale": "Bilden carries the full resonance of German Bildung (shaping, crafting, cultivating): unlike consumption, which destroys its object and vanishes, work stamps human agency durably into the world."
+        }
+      ]
+    },
+    "157": {
+      "page": 157,
+      "title": "A Mind of One’s Own (eigner Sinn) vs. Stubborn Self-Will (Eigensinn)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Forming the object carries not only this positive meaning — that serving consciousness becomes an actual being as pure being-for-self — but also a negative meaning directed against its first moment, fear. For in shaping the thing, its own negativity, its being-for-self, becomes an object to it only by sublating the opposing existing form. Yet that objective negative is the very alien power before which it trembled. Now, however, it destroys that alien negative, posits itself as such in the element of permanence, and thereby becomes for itself a being-for-self. In the lord, being-for-self appeared as an other, or merely for it; in fear, being-for-self exists implicitly within it; in formative labor, being-for-self becomes its own for it, and it awakens to the awareness that it itself exists in and for itself. Because the form is externalized, it does not become something alien to the worker; it is precisely the worker’s own pure being-for-self becoming truth. Through this rediscovery of itself by itself, it acquires a mind of its own (eigner Sinn) — precisely within the labor where it seemed to be only an alien mind. Both moments — fear and service in general, as well as formative labor — are indispensable for this reflection, and both in a universal way. Without the discipline of service and obedience, fear remains merely formal and does not permeate the conscious actuality of existence. Without formative labor, fear stays inward and mute, and consciousness never becomes explicit to itself. Conversely, if consciousness shapes things without having undergone that first absolute fear, it attains only a vain mind of its own: its form is not negativity in itself, and its shaping cannot give it awareness of itself as essence. Having endured not absolute fear but only minor anxiety, the negative essence remains external to it, leaving its substance uninfected. Because not every content of its natural consciousness was shaken loose, it still belongs implicitly to determinate being: its own mind is mere stubbornness (Eigensinn) — a freedom that still remains trapped within bondage. Just as pure form cannot become its essence, so its work yields not universal cultivation (Bildung) and absolute Concept, but a mere local knack — skilled over a few particulars rather than over the universal power and the whole of objective reality."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 28",
+          "germanTerm": "eigner Sinn vs. Eigensinn",
+          "rendering2026": "a mind of one’s own vs. mere stubbornness (self-will)",
+          "rationale": "Hegel’s celebrated pun: genuine autonomy (eigner Sinn — literally ‘own sense/mind’) requires both mortal dread (shattering egoistic attachment) and formative labor; without that radical decentering, skill collapses into petty Eigensinn (‘obstinacy’ — literally ‘own-sense’ fused into one word)."
+        },
+        {
+          "marker": "AG 29",
+          "germanTerm": "Geschicklichkeit",
+          "rendering2026": "mere local knack / technical skill",
+          "rationale": "Contrasts narrow craft cleverness with philosophical Bildung (universal self-cultivation)."
+        }
+      ]
+    }
+  }
+}

@@ -4,18 +4,181 @@
   "translators": "Petri Autio & Gemini",
   "year": 2026,
   "pages": {
+    "52": {
+      "page": 52,
+      "title": "Book One: Doctrine of Being — With What Must the Beginning of Science Be Made?",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Logic divides in general into Objective and Subjective Logic; more determinately, however, it comprises three parts:"
+        },
+        {
+          "startLine": 3,
+          "kind": "heading",
+          "en": "I. The Logic of Being,"
+        },
+        {
+          "startLine": 4,
+          "kind": "heading",
+          "en": "II. The Logic of Essence, and"
+        },
+        {
+          "startLine": 5,
+          "kind": "heading",
+          "en": "III. The Logic of the Concept."
+        },
+        {
+          "startLine": 6,
+          "kind": "heading",
+          "en": "Book One. The Doctrine of Being."
+        },
+        {
+          "startLine": 7,
+          "kind": "p",
+          "en": "With What Must the Beginning of Science Be Made?"
+        },
+        {
+          "startLine": 8,
+          "kind": "p",
+          "en": "Only in modern times has consciousness awakened to the difficulty of finding a beginning in philosophy, and both the source of this difficulty and the means of resolving it have been extensively debated. The beginning of philosophy must be either something mediated or something immediate, and it is easy to show that it can be neither the one nor the other; thus either mode of beginning meets its refutation."
+        },
+        {
+          "startLine": 16,
+          "kind": "p",
+          "en": "The principle of a philosophy certainly names a beginning too, yet an objective rather than a subjective one — the origin of all things. A principle is some determinate content: water, the One, Nous, Idea, substance, monad, and so forth; or when it bears on the nature of knowing and serves more as a criterion than an objective ground — thinking, intuiting, feeling, the I, subjectivity itself — attention still centers on that determinate content. The act of beginning as such, by contrast, remained disregarded and indifferent, treated as a merely subjective, contingent way of opening an exposition; hence the need to ask where one should begin seemed trivial beside the quest for the principle itself, in which alone the real concern appeared to lie: what is true, what is the absolute ground of everything."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 9",
+          "germanTerm": "Princip vs. Anfang",
+          "rendering2026": "principle (objective origin) vs. beginning (methodological start)",
+          "rationale": "Hegel distinguishes ancient philosophy’s search for an ontological archē (water, Nous, substance) from the modern epistemological dilemma of how rigorous science can begin without arbitrary presuppositions."
+        }
+      ]
+    },
+    "53": {
+      "page": 53,
+      "title": "The Modern Dilemma of the Beginning & Shot from a Pistol",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Yet modern perplexity over the beginning springs from a deeper demand — one still unknown to dogmatists bent on proving a principle, or skeptics hunting for a subjective criterion against dogmatism, and flatly disavowed by those who open as if shot from a pistol out of private revelation, faith, or intellectual intuition, hoping to dispense with method and logic altogether. Whereas earlier abstract thought focused solely on the principle as content, advancing philosophical culture drives attention to the opposite side — the conduct of cognition itself. Subjective activity is then grasped as an essential moment of objective truth, awakening the requirement that method unite with content, form with principle. Accordingly, the principle must simultaneously be the beginning, and what stands logically first (prius) for thought must also be the first step in the movement of thinking."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 10",
+          "germanTerm": "wie aus der Pistole",
+          "rendering2026": "as if shot from a pistol",
+          "rationale": "A famous polemical jab (repeating Phenomenology § 27) aimed at Schellingian intellectual intuition and Jacobi’s immediate faith, which announce the Absolute abruptly without dialectical derivation."
+        }
+      ]
+    },
+    "54": {
+      "page": 54,
+      "title": "Immediacy and Mediation Everywhere Inseparable",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Here we consider solely how the logical beginning presents itself; its two possible sides have already been named — either mediated as a result, or immediate as a genuine opening. The question so prominent in contemporary culture — whether knowledge of truth is immediate, utterly self-starting faith, or mediated knowledge — need not be settled here; insofar as a preliminary review is appropriate, I have provided it elsewhere (Encyclopedia, 3rd ed., Preliminary Conception, § 61 ff.). Suffice it here to cite one result: there is nothing — nothing in heaven, in nature, in spirit, or anywhere else — that does not contain immediacy and mediation alike, so that these two determinations prove unseparated and inseparable, and their stark opposition proves null and void. Scientifically, every logical proposition exhibits immediacy and mediation and thus examines their contrast and truth. Where this opposition takes the more concrete shape of immediate versus mediated knowing, the nature of cognition is investigated both within the Science of Logic and, in its fuller concrete form, in the Science of Spirit and its Phenomenology. To insist on settling cognition prior to science is to demand that it be examined outside science — and outside science it certainly cannot be accomplished scientifically, which is our sole concern here."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 11",
+          "germanTerm": "als ein Nichtiges [OCR: Richtiges] zeigt",
+          "rendering2026": "proves null and void (textual emendation)",
+          "rationale": "Critical apparatus note: The Projekt-DE source text prints an OCR error ‘Richtiges’ (‘correct’); Hegel’s 1832 original (GW 21:54) reads ‘Nichtiges’ (‘null/void’). Our translation restores Hegel’s genuine text."
+        },
+        {
+          "marker": "AG 12",
+          "germanTerm": "nichts im Himmel oder in der Natur oder im Geiste",
+          "rendering2026": "nothing in heaven, in nature, in spirit, or anywhere else",
+          "rationale": "One of Hegel’s most sweeping anti-foundationalist theses: pure unmediated givens (the ‘Myth of the Given’, as Wilfrid Sellars later called it) do not exist anywhere."
+        }
+      ]
+    },
+    "55": {
+      "page": 55,
+      "title": "Pure Knowing as Result of the Phenomenology & Threshold of Logic",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "The beginning is logical insofar as it is made within the element of thought existing freely for itself — within pure knowing. It is thereby mediated, because pure knowing is the final, absolute truth of consciousness. As noted in the Introduction, the Phenomenology of Spirit is the science of consciousness, demonstrating that consciousness yields the concept of science — pure knowing — as its result. In this respect Logic presupposes the science of appearing spirit, which contains and proves the necessity and truth of the standpoint of pure knowing and of its mediation generally. That science of appearing spirit opens with empirical, sensuous consciousness — genuine immediate knowing — and investigates what such immediate knowing actually amounts to. Other candidates, such as faith in divine truths, inner experience, or private revelation, reveal on brief reflection how improperly they are classed as immediate knowledge. In the Phenomenology, immediate consciousness stands as what is first and immediate, hence the presupposition; in Logic, however, the presupposition is what emerged from that journey as its result — the Idea as pure knowing. Logic is pure science, that is, pure knowing across the entire expanse of its development. In that result, the Idea defined itself as certainty become truth: certainty that on one side no longer faces the object externally, but has internalized it and knows it as itself; and on the other side has surrendered any self-knowledge that stood merely opposed to objectivity as its negation, relinquishing that private subjectivity to achieve unity with its own externalization."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 13",
+          "germanTerm": "dieser Subjektivität entäußert und Einheit mit seiner Entäußerung",
+          "rendering2026": "relinquishing that private subjectivity to achieve unity with its own externalization",
+          "rationale": "Entäußerung carries both legal relinquishment and creative externalization: pure knowing overcomes the subject-object dualism not by erasing objectivity, but by recognizing thought’s own structure within it."
+        }
+      ]
+    },
+    "56": {
+      "page": 56,
+      "title": "The Decision to Think Purely — Pure Being as Presuppositionless Start",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "To keep the beginning of science immanent from this standpoint of pure knowing, nothing is required except to look on — or rather, setting aside all external reflections and private opinions, simply to take up what is immediately before us."
+        },
+        {
+          "startLine": 6,
+          "kind": "p",
+          "en": "Having collapsed into this unity, pure knowing has sublated every reference to an other and to mediation; it is wholly undifferentiated. Being undifferentiated, it thereby ceases to be knowing at all: only simple immediacy remains."
+        },
+        {
+          "startLine": 11,
+          "kind": "p",
+          "en": "Yet ‘simple immediacy’ is itself an expression of reflection, pointing to its contrast with what is mediated. In its genuine expression, therefore, this simple immediacy is pure Being. Just as pure knowing means nothing beyond knowing as such, wholly abstract, so pure Being means nothing beyond Being in general: Being and nothing else, devoid of all further determination and filling."
+        },
+        {
+          "startLine": 18,
+          "kind": "p",
+          "en": "Here Being is presented as the beginning that has arisen through mediation — specifically a mediation that simultaneously sublates itself — presupposing pure knowing as the result of finite consciousness. Yet if no presupposition at all is to be made, and the beginning is taken directly on its own, it is determined solely by being the beginning of the logic of thought for itself. All that is present is the sheer resolve — which one may even view as a free decision — to consider thinking as such. The beginning must therefore be an absolute, or equivalently an abstract, beginning: it may presuppose nothing, be mediated by nothing, and rest on no prior ground; rather, it must itself become the ground of the entire science. It must consequently be purely immediate, or rather sheer immediacy itself. Just as it can hold no determination toward anything outside, it can hold none within itself — no content, since any content would introduce distinction and mutual relation, and hence mediation. The beginning is therefore pure Being."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 14",
+          "germanTerm": "Entschluß (Willkür)",
+          "rendering2026": "sheer resolve (free decision)",
+          "rationale": "Stephen Houlgate and modern commentators highlight this crucial sentence: Logic does not strictly require reading the Phenomenology first; anyone can enter Logic simply by resolving to think without presuppositions."
+        }
+      ]
+    },
     "71": {
       "page": 71,
       "title": "Chapter 1: Being — A. Being · B. Nothing",
       "paragraphs": [
-        { "startLine": 1, "kind": "heading", "en": "Chapter One. Being." },
-        { "startLine": 2, "kind": "heading", "en": "A. Being." },
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "Chapter One. Being."
+        },
+        {
+          "startLine": 2,
+          "kind": "heading",
+          "en": "A. Being."
+        },
         {
           "startLine": 3,
           "kind": "p",
           "en": "Being — sheer, bare Being — stripped of every additional determination. Taken in its utterly indeterminate immediacy, it coincides solely with itself and stands in no inequality toward anything else; it contains no internal differentiation and faces nothing external. Introducing any trait or content that could be distinguished within it, or that would mark it off from something other, would forfeit its purity. What remains is sheer indeterminacy and void. Nothing offers itself to intuition here (if one may speak of intuiting at all), or rather it is simply that bare, empty act of intuiting itself. Equally little offers itself to thought; it is merely empty thinking itself. Being, this indeterminate immediate, turns out in fact to be Nothing — neither more nor less than Nothing."
         },
-        { "startLine": 15, "kind": "heading", "en": "B. Nothing." },
+        {
+          "startLine": 15,
+          "kind": "heading",
+          "en": "B. Nothing."
+        },
         {
           "startLine": 16,
           "kind": "p",
@@ -41,14 +204,26 @@
       "page": 72,
       "title": "C. Becoming — 1. Unity of Being and Nothing · Remark 1",
       "paragraphs": [
-        { "startLine": 1, "kind": "heading", "en": "C. Becoming." },
-        { "startLine": 2, "kind": "p", "en": "1. The Unity of Being and Nothing." },
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "C. Becoming."
+        },
+        {
+          "startLine": 2,
+          "kind": "p",
+          "en": "1. The Unity of Being and Nothing."
+        },
         {
           "startLine": 3,
           "kind": "p",
           "en": "Pure Being and pure Nothing are thus the same. Yet the truth is neither Being nor Nothing, but that Being does not merely transition into Nothing, nor Nothing into Being — each has always already transitioned into the other. Just as decisively, however, their truth is not bare indistinguishability: they are not the same, they are utterly distinct, yet equally unseparated and inseparable, each immediately vanishing into its opposite. Their truth is therefore this dynamic of each immediately vanishing into the other: Becoming — a movement in which both are distinguished, yet through a difference that dissolves just as immediately."
         },
-        { "startLine": 14, "kind": "heading", "en": "Remark 1." },
+        {
+          "startLine": 14,
+          "kind": "heading",
+          "en": "Remark 1."
+        },
         {
           "startLine": 15,
           "kind": "p",
@@ -73,7 +248,11 @@
       "page": 107,
       "title": "Remark: The Concept of Sublation (Aufheben)",
       "paragraphs": [
-        { "startLine": 1, "kind": "heading", "en": "Remark." },
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "Remark."
+        },
         {
           "startLine": 2,
           "kind": "p",
@@ -123,13 +302,21 @@
           "kind": "p",
           "en": "The richer sense and expression acquired by Being and Nothing once they become moments emerges when we examine Determinate Being (Dasein) as the unity holding them in preservation. Being counts as Being and Nothing as Nothing solely while held apart; in their truth — their unity — they have vanished as isolated determinations and become something new. Being and Nothing are the same; precisely because they are the same, they are no longer bare Being and Nothing, but carry altered roles: inside Becoming they operated as coming-to-be and ceasing-to-be; inside Determinate Being, a differently shaped unity, they reappear as differently determined moments. This unity remains their lasting foundation, from which they never again relapse into the abstract isolation of pure Being and Nothing."
         },
-        { "startLine": 14, "kind": "heading", "en": "Chapter Two. Determinate Being (Dasein)." },
+        {
+          "startLine": 14,
+          "kind": "heading",
+          "en": "Chapter Two. Determinate Being (Dasein)."
+        },
         {
           "startLine": 15,
           "kind": "p",
           "en": "Determinate Being (Dasein) is being endowed with determinacy; its determinacy is a being-determinacy — Quality. Through its quality, Something stands over against an Other, proves alterable and finite, and is negatively determined not merely against an external other but thoroughly within itself. This negation initially confronting the finite Something is the Infinite; the abstract clash in which these two determinations first appear resolves itself into oppositionless infinity — into Being-for-Self (Fürsichsein)."
         },
-        { "startLine": 23, "kind": "p", "en": "The exposition of Determinate Being thus unfolds across three divisions:" }
+        {
+          "startLine": 23,
+          "kind": "p",
+          "en": "The exposition of Determinate Being thus unfolds across three divisions:"
+        }
       ],
       "annotations": [
         {
@@ -144,19 +331,51 @@
       "page": 110,
       "title": "A. Determinate Being as Such · a. Determinate Being in General",
       "paragraphs": [
-        { "startLine": 1, "kind": "heading", "en": "A. Determinate Being as such," },
-        { "startLine": 2, "kind": "heading", "en": "B. Something and Other; Finitude," },
-        { "startLine": 3, "kind": "heading", "en": "C. Qualitative Infinity." },
-        { "startLine": 4, "kind": "heading", "en": "A. Determinate Being as Such." },
-        { "startLine": 5, "kind": "p", "en": "Within Determinate Being" },
-        { "startLine": 6, "kind": "heading", "en": "a. as such, we first distinguish its determinacy" },
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "A. Determinate Being as such,"
+        },
+        {
+          "startLine": 2,
+          "kind": "heading",
+          "en": "B. Something and Other; Finitude,"
+        },
+        {
+          "startLine": 3,
+          "kind": "heading",
+          "en": "C. Qualitative Infinity."
+        },
+        {
+          "startLine": 4,
+          "kind": "heading",
+          "en": "A. Determinate Being as Such."
+        },
+        {
+          "startLine": 5,
+          "kind": "p",
+          "en": "Within Determinate Being"
+        },
+        {
+          "startLine": 6,
+          "kind": "heading",
+          "en": "a. as such, we first distinguish its determinacy"
+        },
         {
           "startLine": 7,
           "kind": "p",
           "en": "b. as Quality — taken equally under both aspects of Determinate Being, as Reality and as Negation. Yet within these determinacies Determinate Being is equally reflected back into itself; posited in this way it is"
         },
-        { "startLine": 12, "kind": "heading", "en": "c. Something — a determinate existent." },
-        { "startLine": 13, "kind": "heading", "en": "a. Determinate Being in General." },
+        {
+          "startLine": 12,
+          "kind": "heading",
+          "en": "c. Something — a determinate existent."
+        },
+        {
+          "startLine": 13,
+          "kind": "heading",
+          "en": "a. Determinate Being in General."
+        },
         {
           "startLine": 14,
           "kind": "p",
@@ -174,6 +393,134 @@
           "germanTerm": "Seyn an einem gewissen Orte",
           "rendering2026": "literally 'being-there' in a specific place",
           "rationale": "Hegel playfully unpacks the literal German Da-sein ('there-being') only to strip away its spatial metaphor and keep its purely logical core: determinacy."
+        }
+      ]
+    },
+    "167": {
+      "page": 167,
+      "title": "c. Affirmative Infinity — The Circle vs. The Straight Line",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "This determination of the truly infinite cannot be squeezed into the already criticized formula of a static ‘unity of the finite and the infinite’; unity implies an abstract, motionless self-sameness in which the moments likewise sit as frozen beings. The infinite, however, like both of its moments, exists essentially as Becoming — yet a Becoming now further specified in its moments. Initially Becoming took abstract Being and Nothing as its determinations; as alteration it took determinate beings, Something and Other; now, as the infinite, it takes the finite and the infinite themselves as moments in becoming."
+        },
+        {
+          "startLine": 11,
+          "kind": "p",
+          "en": "This infinite — as a having-returned-into-itself, a relation of itself to itself — is Being, yet no longer indeterminate, abstract Being, since it is posited as negating negation; it is therefore also Determinate Being (Dasein), containing negation and thus determinacy. It is, and it is here — present, actual, at hand. Only the spurious infinite dwells in a ‘beyond’, because it is merely the first, abstract negation of a finite assumed to be real; defined purely negatively, it lacks the affirmation of determinate presence, and clung to as mere negation it is even supposed to be unreachable. Yet this unattainability is not its sublimity — it is its defect, rooted ultimately in clinging to the finite as something fixed and real. The untrue is the unattainable; and we must recognize that such an infinite is untrue. The image of infinite progression is the straight line, at whose two limits alone the infinite lurks — always solely where the line (which is determinate being) is not, stretching outward into its own non-being, into the indeterminate. As true infinity, bent back into itself, its image becomes the circle: the line that has reached itself, closed and wholly present, without starting point or end."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 15",
+          "germanTerm": "Das Unwahre ist das Unerreichbare",
+          "rendering2026": "The untrue is the unattainable",
+          "rationale": "A direct polemic against Kant’s and Fichte’s asymptotic ‘infinite task’ (Sollen / Ought). For Hegel, an ideal defined as permanently unreachable is logically defective, not sublime."
+        },
+        {
+          "marker": "AG 16",
+          "germanTerm": "der Kreis, die sich erreicht habende Linie",
+          "rendering2026": "the circle: the line that has reached itself",
+          "rationale": "This geometric figure anchors Hegel’s entire systematic architecture (compare Encyclopedia § 15, ‘a circle of circles’) and his concept of freedom as being-with-oneself in one’s other."
+        }
+      ]
+    },
+    "168": {
+      "page": 168,
+      "title": "c. Affirmative Infinity — Higher Reality & Ideality (Idealität)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "True infinity, taken thus generally as Determinate Being posited affirmatively over against abstract negation, is reality in a higher sense than the simple reality defined earlier; here it has gained concrete content. It is not the finite that is real, but the infinite. In the same way reality will later be specified further as Essence, Concept, Idea, and so on. Still, it is superfluous to repeat such earlier, more abstract categories like ‘reality’ when dealing with richer determinations. Saying that Essence or the Idea is ‘the real’ happens simply because uncultivated thinking feels most comfortable with the most abstract categories — Being, Dasein, reality, finitude."
+        },
+        {
+          "startLine": 14,
+          "kind": "p",
+          "en": "Here, however, recalling the category of reality has a specific point: because the negation against which it is affirmative is the negation of negation, it stands directly opposed to that earlier ‘reality’ which is finite determinate being. Negation is thus determined as ideality (Idealität): the ideal (das Ideelle) is the finite as it exists inside the truly infinite — as a distinguished determination or content that is not independently subsisting, but exists as a moment. Ideality carries this richer meaning, which ‘negation of finite being’ does not fully express. Whenever people contrast reality and ideality by treating the finite as ‘real’ and the infinite (or the Concept) as ‘merely ideal’, having a distinct word for ideality achieves nothing: that contrast slips straight back into the one-sided abstract negative of the spurious infinite, clinging doggedly to the affirmative existence of the finite."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 17",
+          "germanTerm": "Idealität / das Ideelle",
+          "rendering2026": "ideality / the ideal (as non-self-subsistent moment)",
+          "rationale": "Essential for understanding Hegelian ‘idealism’: calling finite things ‘ideal’ does not mean they are figments inside a mind (subjective idealism), but that they lack self-sufficient independence apart from the whole."
+        }
+      ]
+    },
+    "562": {
+      "page": 562,
+      "title": "Book Two (Essence) · C. Contradiction — Self-Excluding Independence",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "C. Contradiction."
+        },
+        {
+          "startLine": 2,
+          "kind": "p",
+          "en": "1. Difference as such holds its two sides as moments; in diversity they fall indifferently apart; in opposition as such they are sides of difference — each determined solely through the other, hence merely moments — yet equally determined in themselves, indifferent toward each other and mutually excluding: self-subsistent determinations of reflection."
+        },
+        {
+          "startLine": 9,
+          "kind": "p",
+          "en": "One is the positive, the other the negative — the former positive in itself, the latter negative in itself. Each possesses its indifferent self-subsistence for itself precisely by carrying within itself its reference to its other moment; each is thus the entire self-enclosed opposition. As this whole, each is mediated with itself through its other and contains that other. Yet it is equally mediated with itself through the non-being of its other; thus it is a unity existing for itself that excludes the other from itself."
+        },
+        {
+          "startLine": 18,
+          "kind": "p",
+          "en": "Insofar as the self-subsistent determination of reflection excludes the other in the very same respect in which it contains the other — and is self-subsistent precisely through containing it — in its self-subsistence it excludes its own self-subsistence from itself. For that self-subsistence consists in containing its opposite determination within itself (thereby avoiding merely external relation), yet equally and immediately in being itself and shutting out its negative determination. It is thus Contradiction."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 18",
+          "germanTerm": "selbstständige Reflexions-Bestimmungen",
+          "rendering2026": "self-subsistent determinations of reflection",
+          "rationale": "Hegel derives contradiction rigorously: a pole (like Positive or Negative) needs its opposite to be what it is, yet simultaneously expels that opposite to remain independent — thereby undermining its own independence."
+        }
+      ]
+    },
+    "574": {
+      "page": 574,
+      "title": "Remark 3: All Things Are in Themselves Contradictory",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "Remark 3."
+        },
+        {
+          "startLine": 2,
+          "kind": "p",
+          "en": "If the opening determinations of reflection — identity, diversity, and opposition — have been formulated as laws, then all the more ought the determination into which they pass as their truth — namely, Contradiction — be stated as a law: All things are in themselves contradictory, in the sense that this proposition, above all others, expresses the truth and essence of things. The contradiction emerging out of opposition is simply the developed nothing already implicit in identity — which surfaced in the remark that the law of identity says nothing. That negation specifies itself further into diversity and opposition, which is now posited contradiction."
+        },
+        {
+          "startLine": 14,
+          "kind": "p",
+          "en": "Yet it is one of the deepest prejudices of traditional logic and ordinary representation that contradiction is not as essential and immanent a determination as identity; indeed, if one had to rank them while holding them apart, contradiction would be the deeper and more essential. For compared to it, identity is merely the determination of the simple immediate, of dead being; contradiction, however, is the root of all movement and vitality. Only insofar as something contains a contradiction within itself does it move, possess drive, and act."
+        },
+        {
+          "startLine": 24,
+          "kind": "p",
+          "en": "Ordinarily, contradiction is first banished from things, from what is and what is true — it is claimed that nothing contradictory exists. Next it is pushed off into subjective reflection, which supposedly generates it through comparison. Yet even inside reflection it is not really supposed to exist, since the contradictory can allegedly neither be represented nor thought. Whether in actuality or in thinking reflection, it is dismissed as an accident — an abnormality, a passing paroxysm of illness."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 19",
+          "germanTerm": "Wurzel aller Bewegung und Lebendigkeit",
+          "rendering2026": "the root of all movement and vitality",
+          "rationale": "Hegel is not endorsing logical trivialism (‘anything goes’); he argues that every finite, living, or historical structure evolves precisely through internal structural tensions it cannot statically contain."
+        },
+        {
+          "marker": "AG 20",
+          "germanTerm": "vorübergehenden Krankheitsparoxysmus",
+          "rendering2026": "a passing paroxysm of illness",
+          "rationale": "A vintage Hegelian metaphor mocking formal logic’s attempt to pathologize contradiction as a freak glitch rather than the engine of life and thought."
         }
       ]
     }
