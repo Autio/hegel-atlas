@@ -4,6 +4,7 @@ import { AtlasProvider, useAtlas } from './context/AtlasContext';
 import { TopNav } from './components/TopNav';
 import { HomeView } from './views/HomeView';
 import { ReaderView } from './views/ReaderView';
+import { FullCorpusReaderView } from './views/FullCorpusReaderView';
 import { SynopticView } from './views/SynopticView';
 import { SystemAtlasView } from './views/SystemAtlasView';
 import { TimelineView } from './views/TimelineView';
@@ -22,6 +23,7 @@ const AtlasShell: React.FC = () => {
 
       {view === 'home' && <HomeView />}
       {view === 'reader' && <ReaderView />}
+      {view === 'volumes' && <FullCorpusReaderView />}
       {view === 'synoptic' && <SynopticView />}
       {view === 'system' && <SystemAtlasView />}
       {view === 'timeline' && <TimelineView />}

@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-14T11:25:45.502Z",
+  "totalVolumes": 7,
+  "totalPages": 3243,
+  "totalWords": 912421,
+  "volumes": [
+    {
+      "id": "phg-1807-de",
+      "siglum": "PhG",
+      "titleDe": "Phänomenologie des Geistes (Volltext)",
+      "titleEn": "Phenomenology of Spirit (Complete German Text)",
+      "year": 1807,
+      "lang": "de",
+      "editionRef": "Erstausgabe 1807 · Project Gutenberg #6698",
+      "pageCount": 642,
+      "wordCount": 173540,
+      "chapterCount": 75
+    },
+    {
+      "id": "wdl-1-de",
+      "siglum": "WdL I",
+      "titleDe": "Wissenschaft der Logik · Band 1: Objektive Logik (Volltext)",
+      "titleEn": "Science of Logic · Vol. 1: Objective Logic (Complete German Text)",
+      "year": 1812,
+      "lang": "de",
+      "editionRef": "Sein & Wesen · Project Gutenberg #6729",
+      "pageCount": 772,
+      "wordCount": 196435,
+      "chapterCount": 140
+    },
+    {
+      "id": "wdl-2-de",
+      "siglum": "WdL II",
+      "titleDe": "Wissenschaft der Logik · Band 2: Subjektive Logik (Volltext)",
+      "titleEn": "Science of Logic · Vol. 2: Subjective Logic (Complete German Text)",
+      "year": 1816,
+      "lang": "de",
+      "editionRef": "Die Lehre vom Begriff · Project Gutenberg #6834",
+      "pageCount": 371,
+      "wordCount": 102825,
+      "chapterCount": 67
+    },
+    {
+      "id": "rede-1809-de",
+      "siglum": "Rede",
+      "titleDe": "Nürnberger Gymnasialrede (29. Sept. 1809)",
+      "titleEn": "Nuremberg Gymnasium Address (1809, German)",
+      "year": 1809,
+      "lang": "de",
+      "editionRef": "Nürnberg 1809 · Project Gutenberg #6728",
+      "pageCount": 19,
+      "wordCount": 4154,
+      "chapterCount": 0
+    },
+    {
+      "id": "enz-logic-en",
+      "siglum": "Enz I (EN)",
+      "titleDe": "The Logic of Hegel (Enzyklopädie I · Wallace)",
+      "titleEn": "The Logic of Hegel (Encyclopedia Part I · trans. Wallace)",
+      "year": 1892,
+      "lang": "en",
+      "editionRef": "Encyclopedia Logic (Wallace 1892) · Project Gutenberg #55108",
+      "pageCount": 526,
+      "wordCount": 151164,
+      "chapterCount": 60
+    },
+    {
+      "id": "enz-mind-en",
+      "siglum": "Enz III (EN)",
+      "titleDe": "Hegel’s Philosophy of Mind (Enzyklopädie III · Wallace)",
+      "titleEn": "Hegel’s Philosophy of Mind (Encyclopedia Part III · trans. Wallace)",
+      "year": 1894,
+      "lang": "en",
+      "editionRef": "Encyclopedia Spirit (Wallace 1894) · Project Gutenberg #39064",
+      "pageCount": 374,
+      "wordCount": 116425,
+      "chapterCount": 18
+    },
+    {
+      "id": "vgp-1-en",
+      "siglum": "VGP I (EN)",
+      "titleDe": "Lectures on the History of Philosophy · Vol. 1 (Haldane)",
+      "titleEn": "Lectures on the History of Philosophy · Vol. 1 (trans. Haldane)",
+      "year": 1892,
+      "lang": "en",
+      "editionRef": "History of Philosophy Vol. 1 (Haldane 1892) · Project Gutenberg #51635",
+      "pageCount": 539,
+      "wordCount": 167878,
+      "chapterCount": 70
+    }
+  ]
+}

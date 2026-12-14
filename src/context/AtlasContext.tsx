@@ -38,6 +38,12 @@ interface AtlasContextValue {
   setActiveTabId: (tabId: string) => void;
   closeTab: (tabId: string) => void;
 
+  // Full-volume unabridged corpus reader state
+  fullVolumeId: string;
+  fullVolumePage: number;
+  fullVolumeHighlight: string;
+  openFullVolumePage: (volumeId: string, page: number, highlight?: string) => void;
+
   // Cross-view params
   searchInitialQuery: string;
   setSearchInitialQuery: (q: string) => void;
@@ -126,6 +132,10 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   ]);
   const [activeTabId, setActiveTabId] = useState<string>('tab-phg-hk-1');
   const [splitPassageId, setSplitPassageId] = useState<string | null>(null);
+
+  const [fullVolumeId, setFullVolumeId] = useState<string>('phg-1807-de');
+  const [fullVolumePage, setFullVolumePage] = useState<number>(1);
+  const [fullVolumeHighlight, setFullVolumeHighlight] = useState<string>('');
 
   const [searchInitialQuery, setSearchInitialQuery] = useState<string>('');
   const [selectedLexiconId, setSelectedLexiconId] = useState<string | null>('aufhebung');
@@ -275,6 +285,15 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     [activeTabId]
   );
 
+  const openFullVolumePage = useCallback((volumeId: string, page: number, highlight = '') => {
+    setFullVolumeId(volumeId);
+    setFullVolumePage(Math.max(1, page));
+    setFullVolumeHighlight(highlight);
+    setView('volumes');
+    window.location.hash = `#/volumes/${encodeURIComponent(volumeId)}/${page}`;
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+  }, []);
+
   const navigate = useCallback(
     (nextView: RouteView, param?: string) => {
       if (nextView === 'reader' && param && PASSAGES_BY_ID[param]) {
@@ -308,10 +327,14 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const syncFromHash = () => {
       const hash = window.location.hash.replace(/^#\/?/, '');
       if (!hash) return;
-      const [seg, rawParam] = hash.split('/');
+      const [seg, rawParam, rawSub] = hash.split('/');
       const param = rawParam ? decodeURIComponent(rawParam) : undefined;
       if (seg === 'read' && param && PASSAGES_BY_ID[param]) {
         openPassage(param, false);
+      } else if (seg === 'volumes') {
+        if (param) setFullVolumeId(param);
+        if (rawSub && !Number.isNaN(Number(rawSub))) setFullVolumePage(Number(rawSub));
+        setView('volumes');
       } else if (
         seg === 'home' ||
         seg === 'reader' ||
@@ -400,6 +423,10 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         closeSplitPane,
         setActiveTabId,
         closeTab,
+        fullVolumeId,
+        fullVolumePage,
+        fullVolumeHighlight,
+        openFullVolumePage,
         searchInitialQuery,
         setSearchInitialQuery,
         selectedLexiconId,

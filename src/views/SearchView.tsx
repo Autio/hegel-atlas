@@ -1,15 +1,32 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { BookOpen, Columns2, RotateCcw, Search } from 'lucide-react';
+import { BookOpen, Columns2, Database, RotateCcw, Search } from 'lucide-react';
 import { WORKS } from '../data/corpus';
 import { defaultSearchOptions, searchCorpus } from '../engines/searchEngine';
+import {
+  loadCorpusManifest,
+  searchFullCorpus,
+  type FullCorpusManifest,
+  type FullCorpusSearchResult,
+} from '../engines/fullCorpusEngine';
 import { useAtlas } from '../context/AtlasContext';
 import type { HegelPeriod, SearchQueryOptions, TextLayer } from '../types/hegel';
 
 export const SearchView: React.FC = () => {
-  const { searchInitialQuery, openPassage, openInSplitPane, t } = useAtlas();
+  const { searchInitialQuery, openPassage, openInSplitPane, openFullVolumePage, t } = useAtlas();
+  const [searchScope, setSearchScope] = useState<'full' | 'curated'>('full');
   const [opts, setOpts] = useState<SearchQueryOptions>(() =>
-    defaultSearchOptions(searchInitialQuery || 'Freiheit')
+    defaultSearchOptions(searchInitialQuery || 'Aufheben')
   );
+
+  // Full 912,421-word corpus search state
+  const [manifest, setManifest] = useState<FullCorpusManifest | null>(null);
+  const [selectedFullVols, setSelectedFullVols] = useState<string[]>([]);
+  const [fullResult, setFullResult] = useState<FullCorpusSearchResult | null>(null);
+  const [fullSearching, setFullSearching] = useState(false);
+
+  useEffect(() => {
+    loadCorpusManifest().then(setManifest).catch(console.error);
+  }, []);
 
   useEffect(() => {
     if (searchInitialQuery) {
@@ -17,8 +34,42 @@ export const SearchView: React.FC = () => {
     }
   }, [searchInitialQuery]);
 
+  useEffect(() => {
+    if (searchScope !== 'full') return;
+    let cancelled = false;
+    setFullSearching(true);
+    const timer = window.setTimeout(() => {
+      searchFullCorpus(opts.query, {
+        volumeIds: selectedFullVols,
+        normalizeSpelling: opts.normalizeSpelling,
+        caseSensitive: opts.caseSensitive,
+        maxHits: 120,
+      })
+        .then((res) => {
+          if (!cancelled) {
+            setFullResult(res);
+            setFullSearching(false);
+          }
+        })
+        .catch(() => {
+          if (!cancelled) setFullSearching(false);
+        });
+    }, 140);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, [searchScope, opts.query, opts.normalizeSpelling, opts.caseSensitive, selectedFullVols]);
+
   const result = useMemo(() => searchCorpus(opts), [opts]);
   const maxHeat = Math.max(1, ...Object.values(result.countsByWork));
+  const maxFullHeat = Math.max(1, ...Object.values(fullResult?.countsByVolume ?? { _: 1 }));
+
+  const toggleFullVol = (volId: string) => {
+    setSelectedFullVols((prev) =>
+      prev.includes(volId) ? prev.filter((id) => id !== volId) : [...prev, volId]
+    );
+  };
 
   const toggleWork = (workId: string) => {
     setOpts((prev) => ({
@@ -66,39 +117,72 @@ export const SearchView: React.FC = () => {
         {/* Volume Hit-Density Heatmap */}
         <div>
           <div className="division-label" style={{ marginBottom: '0.35rem' }}>
-            {t('Werke (Treffer-Heatmap)', 'Works (Hit Heatmap)')}
+            {searchScope === 'full'
+              ? t('Volltext-Bände (Treffer-Heatmap)', 'Full Volumes (Hit Heatmap)')
+              : t('Werke (Treffer-Heatmap)', 'Works (Hit Heatmap)')}
           </div>
           <p style={{ fontSize: '0.74rem', color: 'var(--ink-muted)', margin: '0 0 0.45rem' }}>
             {t('Je heller/goldener, desto mehr Treffer.', 'Brighter gold indicates higher hit density.')}
           </p>
-          <div className="heatmap-grid">
-            {WORKS.map((w) => {
-              const count = result.countsByWork[w.id] ?? 0;
-              const intensity = count > 0 ? 0.14 + (count / maxHeat) * 0.42 : 0;
-              const active = opts.workIds.includes(w.id);
-              return (
-                <button
-                  key={w.id}
-                  type="button"
-                  className={`heatmap-cell${active ? ' active' : ''}`}
-                  style={
-                    count > 0
-                      ? { background: `rgba(216, 173, 86, ${intensity.toFixed(2)})` }
-                      : undefined
-                  }
-                  onClick={() => toggleWork(w.id)}
-                  title={`${w.titleDe}: ${count}`}
-                >
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', fontWeight: 700 }}>
-                    {w.siglum}
-                  </span>
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', color: 'var(--ink-secondary)' }}>
-                    {count}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
+          {searchScope === 'full' && manifest ? (
+            <div className="heatmap-grid" style={{ gridTemplateColumns: 'repeat(2, 1fr)' }}>
+              {manifest.volumes.map((v) => {
+                const count = fullResult?.countsByVolume[v.id] ?? 0;
+                const intensity = count > 0 ? 0.14 + (count / maxFullHeat) * 0.45 : 0;
+                const active = selectedFullVols.includes(v.id);
+                return (
+                  <button
+                    key={v.id}
+                    type="button"
+                    className={`heatmap-cell${active ? ' active' : ''}`}
+                    style={
+                      count > 0
+                        ? { background: `rgba(216, 173, 86, ${intensity.toFixed(2)})` }
+                        : undefined
+                    }
+                    onClick={() => toggleFullVol(v.id)}
+                    title={`${v.titleDe}: ${count}`}
+                  >
+                    <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.74rem', fontWeight: 700 }}>
+                      {v.siglum}
+                    </span>
+                    <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--ink-secondary)' }}>
+                      {count.toLocaleString()}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          ) : (
+            <div className="heatmap-grid">
+              {WORKS.map((w) => {
+                const count = result.countsByWork[w.id] ?? 0;
+                const intensity = count > 0 ? 0.14 + (count / maxHeat) * 0.42 : 0;
+                const active = opts.workIds.includes(w.id);
+                return (
+                  <button
+                    key={w.id}
+                    type="button"
+                    className={`heatmap-cell${active ? ' active' : ''}`}
+                    style={
+                      count > 0
+                        ? { background: `rgba(216, 173, 86, ${intensity.toFixed(2)})` }
+                        : undefined
+                    }
+                    onClick={() => toggleWork(w.id)}
+                    title={`${w.titleDe}: ${count}`}
+                  >
+                    <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', fontWeight: 700 }}>
+                      {w.siglum}
+                    </span>
+                    <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.68rem', color: 'var(--ink-secondary)' }}>
+                      {count}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
 
         {/* Period Presets */}
@@ -156,9 +240,31 @@ export const SearchView: React.FC = () => {
         </div>
       </aside>
 
-      {/* CENTER COLUMN: Query Bar + 4 Display Modes + Results */}
+      {/* CENTER COLUMN: Scope Switch + Query Bar + 4 Display Modes + Results */}
       <section style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
         <div className="atlas-card" style={{ padding: '1rem 1.15rem' }}>
+          {/* Corpus Scope Switcher: Full 912k-word corpus vs Curated Parallel Passages */}
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
+            <button
+              type="button"
+              className={`btn btn-sm${searchScope === 'full' ? ' btn-primary' : ''}`}
+              onClick={() => setSearchScope('full')}
+            >
+              <Database size={14} />
+              {t(
+                `Gesamtkorpus (${manifest ? `${manifest.totalPages.toLocaleString()} S. · ${manifest.totalWords.toLocaleString()} Wörter` : '7 Volltext-Bände'})`,
+                `Full Corpus (${manifest ? `${manifest.totalPages.toLocaleString()} pp. · ${manifest.totalWords.toLocaleString()} words` : '7 Complete Volumes'})`
+              )}
+            </button>
+            <button
+              type="button"
+              className={`btn btn-sm${searchScope === 'curated' ? ' btn-primary' : ''}`}
+              onClick={() => setSearchScope('curated')}
+            >
+              {t('Kuratierte Edition (DE+EN Parallel)', 'Curated Edition (DE+EN Parallel)')}
+            </button>
+          </div>
+
           <div className="omnibox-input-row" style={{ borderRadius: 'var(--radius-md)' }}>
             <Search size={17} style={{ color: 'var(--ink-muted)' }} />
             <input
@@ -204,34 +310,95 @@ export const SearchView: React.FC = () => {
             </div>
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.82rem', color: 'var(--ink-secondary)' }}>
-              <span>
-                <strong>{result.hits.length}</strong> {t('Stellen', 'passages')} ·{' '}
-                <strong>{result.totalOccurrences}</strong> {t('Treffer', 'hits')}
-              </span>
-              <select
-                value={opts.sortBy}
-                onChange={(e) =>
-                  setOpts((p) => ({ ...p, sortBy: e.target.value as SearchQueryOptions['sortBy'] }))
-                }
-                aria-label={t('Sortierung', 'Sort order')}
-                style={{
-                  background: 'var(--bg-elevated)',
-                  border: '1px solid var(--border-strong)',
-                  borderRadius: 'var(--radius-sm)',
-                  padding: '0.2rem 0.45rem',
-                  fontSize: '0.8rem',
-                }}
-              >
-                <option value="edition">{t('Werkfolge (GW/TWA)', 'Edition order')}</option>
-                <option value="year">{t('Chronologisch (Jahr)', 'Year')}</option>
-                <option value="relevance">{t('Relevanz', 'Relevance')}</option>
-              </select>
+              {searchScope === 'full' ? (
+                <span>
+                  {fullSearching ? (
+                    t('Durchsuche 912.421 Wörter…', 'Searching 912,421 words…')
+                  ) : (
+                    <>
+                      <strong>{(fullResult?.totalOccurrences ?? 0).toLocaleString()}</strong>{' '}
+                      {t('Treffer im Gesamtkorpus', 'hits across full corpus')}
+                      {fullResult?.truncated && ` (${t('erste 120 angezeigt', 'showing first 120')})`}
+                    </>
+                  )}
+                </span>
+              ) : (
+                <>
+                  <span>
+                    <strong>{result.hits.length}</strong> {t('Stellen', 'passages')} ·{' '}
+                    <strong>{result.totalOccurrences}</strong> {t('Treffer', 'hits')}
+                  </span>
+                  <select
+                    value={opts.sortBy}
+                    onChange={(e) =>
+                      setOpts((p) => ({ ...p, sortBy: e.target.value as SearchQueryOptions['sortBy'] }))
+                    }
+                    aria-label={t('Sortierung', 'Sort order')}
+                    style={{
+                      background: 'var(--bg-elevated)',
+                      border: '1px solid var(--border-strong)',
+                      borderRadius: 'var(--radius-sm)',
+                      padding: '0.2rem 0.45rem',
+                      fontSize: '0.8rem',
+                    }}
+                  >
+                    <option value="edition">{t('Werkfolge (GW/TWA)', 'Edition order')}</option>
+                    <option value="year">{t('Chronologisch (Jahr)', 'Year')}</option>
+                    <option value="relevance">{t('Relevanz', 'Relevance')}</option>
+                  </select>
+                </>
+              )}
             </div>
           </div>
         </div>
 
         {/* Results List */}
-        {result.hits.length === 0 ? (
+        {searchScope === 'full' ? (
+          !fullResult || fullResult.hits.length === 0 ? (
+            <div className="atlas-card" style={{ textAlign: 'center', color: 'var(--ink-muted)' }}>
+              {fullSearching
+                ? t('Lade Volltext-Bände…', 'Loading full-text volumes…')
+                : t('Geben Sie mindestens 2 Zeichen ein (z. B. Aufheben, Seyn, Geist, Bewußtsein).', 'Enter at least 2 characters (e.g. Aufheben, Seyn, Geist, Freedom).')}
+            </div>
+          ) : (
+            fullResult.hits.map((hit, idx) => (
+              <article
+                key={`${hit.volumeId}-${hit.page}-${hit.startLine}-${idx}`}
+                className="atlas-card"
+                style={{ padding: '0.9rem 1.1rem', display: 'flex', flexDirection: 'column', gap: '0.45rem' }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.45rem' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                    <span className="work-siglum">{hit.siglum}</span>
+                    <span className="omnibox-item-sub">
+                      S. {hit.page}, Z. {hit.startLine} · {hit.chapter}
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-primary"
+                    onClick={() => openFullVolumePage(hit.volumeId, hit.page, opts.query)}
+                  >
+                    <BookOpen size={13} />
+                    {t('Auf Seite lesen ›', 'Read on page ›')}
+                  </button>
+                </div>
+
+                {opts.displayMode === 'kwic' ? (
+                  <div className="kwic-row">
+                    <span className="kwic-left">{hit.kwicLeft}</span>
+                    <span className="kwic-match">{hit.kwicMatch}</span>
+                    <span className="kwic-right">{hit.kwicRight}</span>
+                  </div>
+                ) : (
+                  <p style={{ margin: 0, fontFamily: 'var(--font-reading)', fontSize: '0.94rem', color: 'var(--ink-secondary)' }}>
+                    {hit.paragraph}
+                  </p>
+                )}
+              </article>
+            ))
+          )
+        ) : result.hits.length === 0 ? (
           <div className="atlas-card" style={{ textAlign: 'center', color: 'var(--ink-muted)' }}>
             {t('Keine Treffer für diese Filterkombination.', 'No matching passages for these filters.')}
           </div>

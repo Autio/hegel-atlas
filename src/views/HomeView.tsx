@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { Columns2, Compass, Library, MessageSquareText, RefreshCw } from 'lucide-react';
+import { Columns2, Compass, Database, Library, MessageSquareText, RefreshCw } from 'lucide-react';
 import { MOTTOS, WORKS } from '../data/corpus';
 import { useAtlas } from '../context/AtlasContext';
 import { Omnibox } from '../components/Omnibox';
 
 export const HomeView: React.FC = () => {
-  const { navigate, openPassage, t } = useAtlas();
+  const { navigate, openPassage, openFullVolumePage, t } = useAtlas();
   const [mottoIdx, setMottoIdx] = useState(0);
   const motto = MOTTOS[mottoIdx];
 
@@ -46,7 +46,7 @@ export const HomeView: React.FC = () => {
 
       <section className="home-hero">
         <div className="hero-crest-badge">
-          <span>52°31′ N · BERLIN · GW / TWA / §</span>
+          <span>52°31′ N · BERLIN · 7 VOLLTEXT-BÄNDE · 3.243 SEITEN · 912.421 WÖRTER</span>
         </div>
 
         <h1 className="hero-title">Hegel Atlas</h1>
@@ -108,6 +108,24 @@ export const HomeView: React.FC = () => {
           </div>
 
           <div className="feature-cards-grid">
+            <button
+              type="button"
+              className="feature-card"
+              onClick={() => openFullVolumePage('phg-1807-de', 1)}
+            >
+              <span className="feature-badge gold">3.243 SEITEN · 912.421 WÖRTER</span>
+              <h3>
+                <Database size={17} style={{ verticalAlign: '-3px', marginInlineEnd: '0.4rem' }} />
+                {t('Ungekürzte Volltext-Bände', 'Unabridged Full-Text Volumes')}
+              </h3>
+              <p>
+                {t(
+                  'Blättern & durchsuchen Sie die vollständigen gemeinfreien Ausgaben: Phänomenologie (1807), Große Logik I & II, Enzyklopädie & Vorlesungen.',
+                  'Read and search 7 complete unabridged public-domain volumes: Phenomenology (1807), Science of Logic I & II, Encyclopedia & Lectures.'
+                )}
+              </p>
+            </button>
+
             <button
               type="button"
               className="feature-card"

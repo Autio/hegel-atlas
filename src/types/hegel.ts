@@ -10,6 +10,7 @@ export type TextLayer = 'haupttext' | 'anmerkung' | 'zusatz' | 'vorrede';
 export type RouteView =
   | 'home'
   | 'reader'
+  | 'volumes'
   | 'synoptic'
   | 'system'
   | 'timeline'
