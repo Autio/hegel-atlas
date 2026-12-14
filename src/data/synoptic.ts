@@ -152,4 +152,74 @@ export const SYNOPTIC_UNITS: SynopticUnit[] = [
       },
     ],
   },
+  {
+    id: 'syn-kant-moral',
+    datasetId: 'kant-hegel',
+    titleDe: 'Kant (Grundlegung AA 4:421) ↔ Hegel (Rechtsphilosophie § 135 & § 142)',
+    titleEn: 'Kant (Groundwork AA 4:421) ↔ Hegel (Philosophy of Right § 135 & § 142)',
+    commentaryDe:
+      'Die berühmte Auseinandersetzung zwischen Kants Moralität (formaler kategorischer Imperativ) und Hegels Sittlichkeit: Hegel rühmt Kants Entdeckung der Autonomie des Willens, zeigt aber, daß die bloße Widerspruchsfreiheit einer Maxime ohne vorausgesetzte soziale Institutionen (Eigentum, Familie, Staat) leer bleibt.',
+    commentaryEn:
+      'The landmark dialogue between Kantian Morality (formal Categorical Imperative) and Hegelian Ethical Life (Sittlichkeit): Hegel celebrates Kant’s principle of autonomy, yet argues that testing maxims for bare non-contradiction produces concrete duties only when social institutions are already presupposed.',
+    linkedPassageId: 'pr-135',
+    columns: [
+      {
+        editionLabel: 'Immanuel Kant · Grundlegung (1785)',
+        year: '1785',
+        ref: 'AA 4:421 (Kant Atlas)',
+        accent: 'terracotta',
+        layerNote: 'Standpunkt der Moralität',
+        textDe:
+          'Der kategorische Imperativ ist also nur ein einziger und zwar dieser: handle nur nach derjenigen Maxime, durch die du zugleich wollen kannst, daß sie ein allgemeines Gesetz werde. Die Autonomie des Willens ist das alleinige Prinzip aller moralischen Gesetze — unabhängig von aller empirischen Neigung oder gegebenen Ordnung.',
+        textEn:
+          'There is therefore only a single categorical imperative, and it is this: act only according to that maxim whereby you can at the same time will that it should become a universal law. Autonomy of the will is the sole principle of all moral laws, independent of empirical inclination.',
+      },
+      {
+        editionLabel: 'G. W. F. Hegel · Philosophie des Rechts (1820)',
+        year: '1820',
+        ref: 'GW 14,1:118 & 137 · PR § 135, § 142',
+        accent: 'prussian',
+        layerNote: 'Aufhebung in die Sittlichkeit',
+        textDe:
+          'So wesentlich es ist, die reine unbedingte Selbstbestimmung des Willens als Wurzel der Pflicht hervorzuheben, so sehr wird das Festhalten des bloß moralischen Standpunkts zu einem leeren Formalismus. Erst in der Sittlichkeit — Familie, bürgerliche Gesellschaft und Staat — wird die Freiheit zur lebendigen Welt und zur Natur des Selbstbewußtseins.',
+        textEn:
+          'Vital as it is to elevate pure self-determination of the will as the root of duty, clinging to the merely moral standpoint lapses into empty formalism. Only in Sittlichkeit—family, civil society, and the state—does freedom become a living world and the concrete nature of self-consciousness.',
+      },
+    ],
+  },
+  {
+    id: 'syn-kant-erkennen',
+    datasetId: 'kant-hegel',
+    titleDe: 'Kant (Kritik der reinen Vernunft) ↔ Hegel (Enzyklopädie § 10 & PhG § 73)',
+    titleEn: 'Kant (Critique of Pure Reason) ↔ Hegel (Encyclopedia § 10 & PhG § 73)',
+    commentaryDe:
+      'Gegen Kants erkenntniskritische Vorprüfung der Vernunftgrenzen und das unerkennbare „Ding an sich“ wendet Hegel sein berühmtes Bild ein: das Erkenntnisvermögen vor dem Erkennen prüfen zu wollen, sei wie der Vorsatz, schwimmen zu lernen, ehe man ins Wasser geht.',
+    commentaryEn:
+      'Against Kant’s preliminary boundary-policing of reason and the unknowable thing-in-itself, Hegel deploys his famous retort: examining the faculty of cognition before knowing anything is like resolving to learn to swim before entering the water.',
+    linkedPassageId: 'vgp-2',
+    columns: [
+      {
+        editionLabel: 'Immanuel Kant · Kritik der reinen Vernunft',
+        year: '1781/87',
+        ref: 'KrV B 75 · B xxvi',
+        accent: 'terracotta',
+        layerNote: 'Transzendentale Grenzziehung',
+        textDe:
+          'Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind. Unsere Erkenntnis reicht nicht weiter als mögliche Erfahrung; Dinge an sich selbst können wir zwar denken, aber niemals erkennen. Zuvor muß die Kritik das Vermögen der Vernunft selbst ausmessen.',
+        textEn:
+          'Thoughts without content are empty; intuitions without concepts are blind. Our cognition cannot reach beyond possible experience; things in themselves may be thought, yet never known. First, Critique must measure the boundaries of reason itself.',
+      },
+      {
+        editionLabel: 'G. W. F. Hegel · Enzyklopädie § 10 & PhG',
+        year: '1807/30',
+        ref: 'GW 20:51 · GW 9:53',
+        accent: 'prussian',
+        layerNote: 'Immanente Erfahrung des Wissens',
+        textDe:
+          'Erkennen wollen aber, ehe man erkenne, ist ebenso ungereimt als der weise Vorsatz jenes Scholastikus, schwimmen zu lernen, ehe er sich ins Wasser wage. Das vermeintliche „Ding an sich“ ist selbst bloß eine leere Abstraktion des Verstandes — was eine Grenze als Grenze weiß, ist schon über sie hinaus.',
+        textEn:
+          'Wanting to know before knowing is as absurd as the Scholastic who vowed to learn to swim before entering the water. The supposed “thing-in-itself” is itself an empty abstraction of understanding—whatever recognizes a limit as a limit has already passed beyond it.',
+      },
+    ],
+  },
 ];

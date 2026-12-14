@@ -2,9 +2,11 @@ import React, { useEffect, useRef } from 'react';
 import {
   BookOpen,
   BookMarked,
+  Clock,
   Columns2,
   Compass,
   FileText,
+  Keyboard,
   Library,
   MessageSquareText,
   Search,
@@ -32,12 +34,30 @@ export const TopNav: React.FC = () => {
   } = useAtlas();
 
   const dialogRef = useRef<HTMLDialogElement | null>(null);
+  const shortcutsRef = useRef<HTMLDialogElement | null>(null);
+
+  // Global '?' shortcut for keyboard shortcuts modal
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const isTyping =
+        target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable);
+      if (!isTyping && e.key === '?') {
+        e.preventDefault();
+        shortcutsRef.current?.showModal();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   // Mandatory light-dismiss fallback for browsers without <dialog closedby="any"> (Safari)
   useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const dialogs = [dialogRef.current, shortcutsRef.current].filter(
+      (d): d is HTMLDialogElement => Boolean(d)
+    );
+    if ('closedBy' in HTMLDialogElement.prototype) return;
+    const cleanups = dialogs.map((dialog) => {
       const onClick = (event: MouseEvent) => {
         if (event.target !== dialog) return;
         const rect = dialog.getBoundingClientRect();
@@ -50,13 +70,15 @@ export const TopNav: React.FC = () => {
       };
       dialog.addEventListener('click', onClick);
       return () => dialog.removeEventListener('click', onClick);
-    }
+    });
+    return () => cleanups.forEach((fn) => fn());
   }, []);
 
   const navItems: Array<{ id: RouteView; labelDe: string; labelEn: string; icon: React.ReactNode }> = [
     { id: 'reader', labelDe: 'Text', labelEn: 'Text', icon: <BookOpen size={15} /> },
     { id: 'synoptic', labelDe: 'Synoptik', labelEn: 'Synoptic', icon: <Columns2 size={15} /> },
     { id: 'system', labelDe: 'System-Atlas', labelEn: 'System Atlas', icon: <Compass size={15} /> },
+    { id: 'timeline', labelDe: 'Zeitleiste', labelEn: 'Timeline', icon: <Clock size={15} /> },
     { id: 'search', labelDe: 'Suche', labelEn: 'Search', icon: <Search size={15} /> },
     { id: 'lexicon', labelDe: 'Lexikon', labelEn: 'Lexicon', icon: <Library size={15} /> },
     { id: 'ask', labelDe: 'Fragen', labelEn: 'Ask', icon: <MessageSquareText size={15} /> },
@@ -114,6 +136,16 @@ export const TopNav: React.FC = () => {
               EN
             </button>
           </div>
+
+          <button
+            type="button"
+            className="chrome-pill-btn"
+            onClick={() => shortcutsRef.current?.showModal()}
+            title={t('Tastenkürzel (?)', 'Keyboard shortcuts (?)')}
+            aria-label={t('Tastenkürzel anzeigen', 'Show keyboard shortcuts')}
+          >
+            <Keyboard size={15} />
+          </button>
 
           <button
             type="button"
@@ -256,6 +288,56 @@ export const TopNav: React.FC = () => {
               </button>
             </div>
           </div>
+        </div>
+      </dialog>
+
+      {/* Keyboard Shortcuts Modal */}
+      <dialog
+        ref={shortcutsRef}
+        className="atlas-dialog"
+        aria-labelledby="shortcuts-dialog-title"
+        {...({ closedby: 'any' } as Record<string, string>)}
+      >
+        <div className="dialog-header">
+          <h2 id="shortcuts-dialog-title">
+            <Keyboard size={17} style={{ verticalAlign: '-2px', marginInlineEnd: '0.4rem' }} />
+            {t('Tastenkürzel', 'Keyboard Shortcuts')}
+          </h2>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={() => shortcutsRef.current?.close()}
+            aria-label={t('Schließen', 'Close')}
+          >
+            <X size={18} />
+          </button>
+        </div>
+        <div className="dialog-body" style={{ gap: '0.55rem' }}>
+          {[
+            { kbd: '⌘K / /', de: 'Omnibox (Suche & Zitationssprung) fokussieren', en: 'Focus Omnibox (Search & Citation Jump)' },
+            { kbd: '← / →', de: 'Im Textleser: Vorherige / Nächste Passage', en: 'In Reader: Previous / Next passage' },
+            { kbd: 'f', de: 'Im Textleser: Fokus-Modus umschalten', en: 'In Reader: Toggle distraction-free Focus mode' },
+            { kbd: '?', de: 'Diese Tastenkürzel-Übersicht öffnen', en: 'Open this keyboard shortcuts reference' },
+            { kbd: 'Esc', de: 'Dialog, Menü oder Satzauswahl schließen', en: 'Close dialog, drawer, or sentence selection' },
+          ].map((row) => (
+            <div
+              key={row.kbd}
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                gap: '1rem',
+                padding: '0.45rem 0',
+                borderBottom: '1px solid var(--border-subtle)',
+                fontSize: '0.88rem',
+              }}
+            >
+              <span>{t(row.de, row.en)}</span>
+              <span className="omnibox-kbd" style={{ fontSize: '0.8rem', padding: '0.18rem 0.5rem' }}>
+                {row.kbd}
+              </span>
+            </div>
+          ))}
         </div>
       </dialog>
     </>

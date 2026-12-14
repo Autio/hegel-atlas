@@ -12,6 +12,7 @@ export type RouteView =
   | 'reader'
   | 'synoptic'
   | 'system'
+  | 'timeline'
   | 'search'
   | 'lexicon'
   | 'ask'
@@ -120,7 +121,7 @@ export interface SynopticColumn {
 
 export interface SynopticUnit {
   id: string;
-  datasetId: 'wdl-1812-1832' | 'enz-1817-1827-1830' | 'herrschaft-knechtschaft';
+  datasetId: 'wdl-1812-1832' | 'enz-1817-1827-1830' | 'herrschaft-knechtschaft' | 'kant-hegel';
   titleDe: string;
   titleEn: string;
   commentaryDe: string;

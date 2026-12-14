@@ -199,7 +199,7 @@ export const SystemAtlasView: React.FC = () => {
                 </text>
 
                 <rect x="24" y="328" width="812" height="122" rx="12" fill="var(--accent-gold-soft)" opacity="0.45" />
-                <text x="380" y="348" fill="var(--accent-gold)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
+                <text x="310" y="348" fill="var(--accent-gold)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
                   III. OBJEKTIVER &amp; ABSOLUTER GEIST (RECHT · SITTLICHKEIT · PHILOSOPHIE)
                 </text>
               </>

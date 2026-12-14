@@ -1,11 +1,12 @@
 import { PASSAGES_PART_1 } from './passagesPart1';
 import { PASSAGES_PART_2 } from './passagesPart2';
+import { PASSAGES_PART_3 } from './passagesPart3';
 import { WORKS, WORKS_BY_ID } from './works';
 import type { Passage } from '../types/hegel';
 
 export { WORKS, WORKS_BY_ID };
 
-export const PASSAGES: Passage[] = [...PASSAGES_PART_1, ...PASSAGES_PART_2];
+export const PASSAGES: Passage[] = [...PASSAGES_PART_1, ...PASSAGES_PART_2, ...PASSAGES_PART_3];
 
 export const PASSAGES_BY_ID: Record<string, Passage> = Object.fromEntries(
   PASSAGES.map((p) => [p.id, p])

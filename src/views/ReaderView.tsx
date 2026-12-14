@@ -1,6 +1,7 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Bookmark,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Columns2,
@@ -72,6 +73,91 @@ export const ReaderView: React.FC = () => {
   const [showRight, setShowRight] = useState(true);
   const [focusMode, setFocusMode] = useState(false);
   const [zoomPct, setZoomPct] = useState(100);
+  const [volumesOpen, setVolumesOpen] = useState(false);
+  const [highlightTerms, setHighlightTerms] = useState(true);
+  const volumesWrapRef = useRef<HTMLDivElement | null>(null);
+
+  // Auto-collapse left TOC when entering split-pane on narrower viewports for comfortable reading width
+  useEffect(() => {
+    if (splitPassageId && window.innerWidth < 1440) {
+      setShowLeft(false);
+    }
+  }, [splitPassageId]);
+
+  // Close Volumes drawer on outside click
+  useEffect(() => {
+    if (!volumesOpen) return;
+    const onOutside = (e: MouseEvent) => {
+      if (volumesWrapRef.current && !volumesWrapRef.current.contains(e.target as Node)) {
+        setVolumesOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onOutside);
+    return () => document.removeEventListener('mousedown', onOutside);
+  }, [volumesOpen]);
+
+  // Reader keyboard shortcuts: ArrowLeft / ArrowRight / f (Focus) / Escape
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const isTyping =
+        target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable);
+      if (isTyping) return;
+      if (e.key === 'ArrowLeft' && prev) {
+        e.preventDefault();
+        openPassage(prev.id, false);
+        setSelectedSentenceIdx(null);
+      } else if (e.key === 'ArrowRight' && next) {
+        e.preventDefault();
+        openPassage(next.id, false);
+        setSelectedSentenceIdx(null);
+      } else if (e.key.toLowerCase() === 'f' && !e.metaKey && !e.ctrlKey) {
+        e.preventDefault();
+        setFocusMode((v) => !v);
+      } else if (e.key === 'Escape') {
+        setVolumesOpen(false);
+        setSelectedSentenceIdx(null);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [prev, next, openPassage]);
+
+  // Speculative terms regex for inline dotted underline lookup
+  const speculativeTermRegex = useMemo(() => {
+    const terms = LEXICON.flatMap((e) => e.variants)
+      .filter((v) => v.length >= 4 && !v.includes(' '))
+      .sort((a, b) => b.length - a.length);
+    const unique = Array.from(new Set([...terms, 'Selbstbewußtsein', 'Anerkanntes'])).slice(0, 64);
+    return new RegExp(`\\b(${unique.map((u) => u.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'gi');
+  }, []);
+
+  const renderSentenceWithTerms = (sentence: string) => {
+    if (!highlightTerms || readingLang === 'en' || profile === 'historisch') {
+      return sentence;
+    }
+    const parts = sentence.split(speculativeTermRegex);
+    return parts.map((part, idx) =>
+      idx % 2 === 1 ? (
+        <span
+          key={idx}
+          className="speculative-term"
+          title={t(`„${part}“ nachschlagen`, `Lookup “${part}”`)}
+          onClick={(ev) => {
+            ev.stopPropagation();
+            setLookupWord(part);
+            setRightTab('lookup');
+            setShowRight(true);
+            setFocusMode(false);
+          }}
+        >
+          {part}
+        </span>
+      ) : (
+        part
+      )
+    );
+  };
 
   const [leftTab, setLeftTab] = useState<'toc' | 'about'>('toc');
   const [rightTab, setRightTab] = useState<'apparatus' | 'parallels' | 'lookup' | 'notes'>('apparatus');
@@ -171,6 +257,99 @@ export const ReaderView: React.FC = () => {
     <div className="reader-workspace">
       {/* Sub-toolbar matching Kant Atlas precision */}
       <div className="reader-subtoolbar">
+        {/* Volumes Quick-Switcher Drawer (Bände ▾) */}
+        <div ref={volumesWrapRef} style={{ position: 'relative' }}>
+          <button
+            type="button"
+            className={`btn btn-sm${volumesOpen ? ' active-pill' : ''}`}
+            onClick={() => setVolumesOpen((v) => !v)}
+            aria-expanded={volumesOpen}
+          >
+            {t('Bände', 'Volumes')}
+            <ChevronDown size={14} />
+          </button>
+          {volumesOpen && (
+            <div className="volumes-drawer" role="dialog" aria-label={t('Bände-Schnellauswahl', 'Volumes quick switcher')}>
+              <div>
+                <div className="division-label" style={{ marginBottom: '0.4rem' }}>
+                  {t('Werke (GW / TWA)', 'Works (GW / TWA)')}
+                </div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.28rem' }}>
+                  {WORKS.map((w) => (
+                    <button
+                      key={w.id}
+                      type="button"
+                      className="work-row-btn"
+                      style={{ padding: '0.4rem 0.6rem', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}
+                      onClick={() => {
+                        openPassage(w.sections[0].passageIds[0], false);
+                        setVolumesOpen(false);
+                      }}
+                    >
+                      <span style={{ fontSize: '0.82rem', fontWeight: 600 }}>
+                        <span className="work-siglum" style={{ marginInlineEnd: '0.4rem' }}>{w.siglum}</span>
+                        {t(w.shortTitleDe, w.shortTitleEn)}
+                      </span>
+                      <span className="work-vols">{w.twaVol}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <div className="division-label" style={{ marginBottom: '0.4rem' }}>
+                  {t('Synoptik & Werkzeuge', 'Synoptic & Tools')}
+                </div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    style={{ justifyContent: 'flex-start' }}
+                    onClick={() => {
+                      setVolumesOpen(false);
+                      navigate('synoptic', 'wdl-1812-1832');
+                    }}
+                  >
+                    WdL · 1812 vs. 1832
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    style={{ justifyContent: 'flex-start' }}
+                    onClick={() => {
+                      setVolumesOpen(false);
+                      navigate('synoptic', 'enz-1817-1827-1830');
+                    }}
+                  >
+                    Enz · 1817 / 1827 / 1830
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    style={{ justifyContent: 'flex-start' }}
+                    onClick={() => {
+                      setVolumesOpen(false);
+                      navigate('synoptic', 'kant-hegel');
+                    }}
+                  >
+                    Kant ↔ Hegel (AA 4:421 / PR)
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    style={{ justifyContent: 'flex-start' }}
+                    onClick={() => {
+                      setVolumesOpen(false);
+                      navigate('system');
+                    }}
+                  >
+                    {t('System-Atlas öffnen', 'Open System Atlas')}
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
+
         <div className="stepper-group">
           <button
             type="button"
@@ -214,6 +393,17 @@ export const ReaderView: React.FC = () => {
               </button>
             ))}
           </div>
+
+          {/* Speculative terms inline underline toggle */}
+          <button
+            type="button"
+            className={`btn btn-sm${highlightTerms ? ' active-pill' : ''}`}
+            onClick={() => setHighlightTerms((v) => !v)}
+            title={t('Spekulative Grundbegriffe im Text markieren', 'Underline speculative terms inline')}
+          >
+            <Sparkles size={13} />
+            {t('Begriffe', 'Terms')}
+          </button>
 
           {/* Zusatz layer toggle */}
           <button
@@ -503,6 +693,23 @@ export const ReaderView: React.FC = () => {
 
         {/* CENTER READING CANVAS (Single or Split View) */}
         <main className="reader-canvas">
+          {/* Subtle Archival Concentric Circle Watermark (Kreis von Kreisen) */}
+          <svg
+            className="reader-canvas-watermark"
+            viewBox="0 0 400 400"
+            fill="none"
+            aria-hidden="true"
+          >
+            <g stroke="currentColor" strokeWidth="1">
+              <circle cx="200" cy="200" r="180" />
+              <circle cx="200" cy="200" r="128" strokeDasharray="3 5" />
+              <circle cx="200" cy="200" r="76" />
+              <path d="M200 20 L356 290 L44 290 Z" />
+              <line x1="200" y1="0" x2="200" y2="400" />
+              <line x1="0" y1="200" x2="400" y2="200" />
+            </g>
+          </svg>
+
           <article
             className={`reader-sheet${splitPassage ? ' split' : ''}`}
             style={{ fontSize: `${zoomPct}%` }}
@@ -581,7 +788,7 @@ export const ReaderView: React.FC = () => {
                       }
                     }}
                   >
-                    {sent}{' '}
+                    {renderSentenceWithTerms(sent)}{' '}
                   </span>
                 );
               })}

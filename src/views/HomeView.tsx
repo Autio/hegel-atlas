@@ -79,9 +79,10 @@ export const HomeView: React.FC = () => {
         <div className="hero-quick-chips">
           {[
             { label: 'GW 9:109 · Herrschaft & Knechtschaft', action: () => openPassage('phg-hk-1') },
+            { label: 'Kant ↔ Hegel (AA 4:421 / PR)', action: () => navigate('synoptic', 'kant-hegel') },
             { label: 'WdL 1812 vs. 1832', action: () => navigate('synoptic', 'wdl-1812-1832') },
             { label: 'Enz § 88 Z · Werden', action: () => openPassage('enz-88-z') },
-            { label: 'PR § 142 · Sittlichkeit', action: () => openPassage('pr-142') },
+            { label: t('Zeitleiste 1770–1831', 'Timeline 1770–1831'), action: () => navigate('timeline') },
             { label: t('Aufhebung (Lexikon)', 'Aufhebung (Lexicon)'), action: () => navigate('lexicon', 'aufhebung') },
           ].map((chip) => (
             <button key={chip.label} type="button" className="chip-btn" onClick={chip.action}>

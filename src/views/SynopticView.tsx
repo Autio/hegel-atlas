@@ -14,8 +14,10 @@ export const SynopticView: React.FC = () => {
     t,
   } = useAtlas();
 
-  const [showDiff, setShowDiff] = useState(true);
+  const [showDiff, setShowDiff] = useState(selectedSynopticDataset !== 'kant-hegel');
   const [textLang, setTextLang] = useState<'de' | 'en'>('de');
+
+  const isDiffActive = showDiff && selectedSynopticDataset !== 'kant-hegel';
 
   const units = useMemo(
     () => SYNOPTIC_UNITS.filter((u) => u.datasetId === selectedSynopticDataset),
@@ -87,6 +89,11 @@ export const SynopticView: React.FC = () => {
               de: 'Herrschaft & Knechtschaft · PhG 1807 vs. Enz 1830',
               en: 'Lordship & Bondage · PhG 1807 vs. Enz 1830',
             },
+            {
+              id: 'kant-hegel' as const,
+              de: 'Kant ↔ Hegel · Dialog (AA 4:421 / KrV vs. PR / Enz)',
+              en: 'Kant ↔ Hegel · Dialogue (AA 4:421 / KrV vs. PR / Enz)',
+            },
           ].map((ds) => (
             <button
               key={ds.id}
@@ -102,7 +109,7 @@ export const SynopticView: React.FC = () => {
 
       {units.map((unit) => {
         const pairDiff =
-          showDiff && unit.columns.length >= 2
+          isDiffActive && unit.columns.length >= 2
             ? computeWordDiff(
                 renderColumnText(
                   textLang === 'de' ? unit.columns[0].textDe : unit.columns[0].textEn

@@ -6,6 +6,7 @@ import { HomeView } from './views/HomeView';
 import { ReaderView } from './views/ReaderView';
 import { SynopticView } from './views/SynopticView';
 import { SystemAtlasView } from './views/SystemAtlasView';
+import { TimelineView } from './views/TimelineView';
 import { SearchView } from './views/SearchView';
 import { LexiconView } from './views/LexiconView';
 import { AskView } from './views/AskView';
@@ -23,6 +24,7 @@ const AtlasShell: React.FC = () => {
       {view === 'reader' && <ReaderView />}
       {view === 'synoptic' && <SynopticView />}
       {view === 'system' && <SystemAtlasView />}
+      {view === 'timeline' && <TimelineView />}
       {view === 'search' && <SearchView />}
       {view === 'lexicon' && <LexiconView />}
       {view === 'ask' && <AskView />}

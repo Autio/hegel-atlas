@@ -883,7 +883,20 @@ dialog.atlas-dialog::backdrop {
   position: relative;
 }
 
+.reader-canvas-watermark {
+  position: absolute;
+  right: 1.5rem;
+  top: 1.5rem;
+  width: 30rem;
+  height: 30rem;
+  pointer-events: none;
+  color: var(--accent-gold);
+  opacity: 0.07;
+  z-index: 0;
+}
+
 .reader-sheet {
+  z-index: 1;
   width: 100%;
   max-width: 47rem;
   background: var(--bg-sheet);
@@ -892,6 +905,34 @@ dialog.atlas-dialog::backdrop {
   box-shadow: var(--shadow-sheet);
   padding: clamp(1.5rem, 1rem + 2vw, 2.8rem) clamp(1.4rem, 1rem + 2.6vw, 3.2rem);
   position: relative;
+}
+
+.volumes-drawer {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  z-index: 55;
+  width: min(36rem, calc(100vw - 2rem));
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-popover);
+  padding: 0.9rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+}
+
+.speculative-term {
+  text-decoration: underline dotted var(--accent-gold);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  cursor: pointer;
+}
+
+.speculative-term:hover {
+  background: var(--accent-gold-soft);
+  border-radius: 2px;
 }
 
 .reader-sheet.split {
