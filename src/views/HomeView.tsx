@@ -197,9 +197,9 @@ export const HomeView: React.FC = () => {
               className="feature-card"
               onClick={() => openFullVolumePage('wdl-1-de', 71)}
             >
-              <span className="card-meta-mono">{t('24 Seiten · 33 Anmerkungen', '24 Pages · 33 Translator Notes')}</span>
+              <span className="card-meta-mono">{t('27 Seiten · 39 Anmerkungen', '27 Pages · 39 Translator Notes')}</span>
               <h3>Autio–Gemini (2026)</h3>
-              <p>{t('Neue kommentierte Übersetzung: WdL & PhG (DE ↔ EN).', 'New annotated translation: Logic & Phenomenology (DE ↔ EN).')}</p>
+              <p>{t('Neue kommentierte Übersetzung: WdL I–II & PhG (DE ↔ EN).', 'New annotated translation: Logic I–II & Phenomenology (DE ↔ EN).')}</p>
             </button>
 
             <button

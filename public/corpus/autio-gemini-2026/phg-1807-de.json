@@ -233,6 +233,56 @@
           "rationale": "Contrasts narrow craft cleverness with philosophical Bildung (universal self-cultivation)."
         }
       ]
+    },
+    "468": {
+      "page": 468,
+      "title": "III. Absolute Freedom and Terror — Death Like Slicing Off a Cabbage",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Yet the highest actuality most directly opposed to universal freedom — or rather the sole object still left standing before it — is the freedom and individuality of actual self-consciousness itself. For that universality, which refuses to allow the reality of organic institutional articulation and aims to preserve itself in unbroken continuity, simultaneously differentiates itself within itself precisely because it is movement or consciousness. Because of its own abstraction, it splits into equally abstract extremes: sheer, unbending, cold universality on one side, and the discrete, hard brittleness and stubborn punctuality of actual individual self-consciousness on the other. Having finished annihilating all real social organization and now standing solely for itself, this is its sole remaining object — an object stripped of all other content, property, determinate existence, and outer expanse, nothing more than this bare awareness of itself as an utterly pure, free individual self. The only handle by which it can be seized is its bare abstract existence as such. Because both extremes are indivisibly absolute for themselves and can send no mediating part into the middle to connect them, their sole relation is wholly unmediated, pure negation — specifically the negation of the individual as an existing being within the universal. The sole work and deed of universal freedom is therefore death — and indeed a death devoid of inner scope or fulfillment, since what is negated is the unfulfilled point of the absolutely free self. It is thus the coldest, flattest death, carrying no more meaning than slicing off a head of cabbage or swallowing a draught of water."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 36",
+          "germanTerm": "harte Sprödigkeit und eigensinnige Punktualität",
+          "rendering2026": "hard brittleness and stubborn punctuality",
+          "rationale": "Hegel’s anatomy of the Jacobin Terror (1793–94): when revolutionary universality destroys every mediating institution (guilds, courts, estates, civil society), the state confronts the naked individual atom — making every private difference look like treason."
+        },
+        {
+          "marker": "AG 37",
+          "germanTerm": "Durchhauen eines Kohlhaupts oder ein Schluck Wassers",
+          "rendering2026": "slicing off a head of cabbage or swallowing a draught of water",
+          "rationale": "One of the most haunting images in modern political philosophy: mechanized execution under the Guillotine strips death of tragic dignity."
+        }
+      ]
+    },
+    "641": {
+      "page": 641,
+      "title": "VIII. Absolute Knowing — Gallery of Images & Calvary of Absolute Spirit (Closing Page)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "The other side of its becoming, History, is knowing, self-mediating becoming — Spirit externalized into time; yet this externalization is equally the externalization of itself: the negative is the negative of itself. This becoming unfolds a slow-moving succession of spirits, a gallery of images, each endowed with the complete wealth of Spirit — moving so slowly precisely because the Self must penetrate and digest this entire wealth of its substance. Since its fulfillment consists in knowing completely what it is — its own substance — this knowing is its turning-inward (In-sich-gehen), in which it forsakes its outer existence and hands its shape over to recollection. In turning inward it sinks into the night of its self-consciousness; yet its vanished existence is preserved within that night, and this sublated existence — the previous one, reborn out of knowing — becomes the new existence, a new world and shape of Spirit. Inside it Spirit must begin afresh from its immediacy just as unselfconsciously, and raise itself up again, as though everything prior were lost and it had learned nothing from the experience of earlier spirits. Yet inwardizing recollection (Er-Innerung) has preserved them; it is the inner core and in fact the higher form of substance. Thus when this Spirit seems to start over from itself alone, it simultaneously begins on a higher level. The realm of spirits formed in existence constitutes a succession in which one relieved another and each inherited the kingdom of the world from its predecessor. Their goal is the revelation of depth, and this is the absolute Concept; this revelation is thereby the sublation of its depth, or its extension — the negativity of this inward-dwelling I, which is its externalization or substance — and its time, whereby this externalization externalizes itself and so dwells in its depth, the Self, even within its extension. The goal — Absolute Knowing, or Spirit knowing itself as Spirit — has as its path the recollection of spirits as they are in themselves and accomplish the organization of their realm. Their preservation on the side of their free existence appearing in the guise of contingency is History; on the side of their comprehended organization, however, it is the Science of Appearing Knowledge. Both together — comprehended history — form the recollection and the Calvary (Schädelstätte) of absolute Spirit: the actuality, truth, and certainty of its throne, without which it would be lifeless solitude; only—"
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 38",
+          "germanTerm": "Er-Innerung",
+          "rendering2026": "inwardizing recollection (Er-Innerung)",
+          "rationale": "Hegel’s hyphenation splits Erinnerung (‘memory/recollection’) into Er-Innerung (‘making-inward’, internalization): history is not archived externally on a shelf, but digested into the living depth of Spirit."
+        },
+        {
+          "marker": "AG 39",
+          "germanTerm": "Schädelstätte des absoluten Geistes",
+          "rendering2026": "Calvary (Golgotha / Place of the Skull) of absolute Spirit",
+          "rationale": "Schädelstätte is Luther’s German translation of Golgotha (Matthew 27:33). Hegel closes the Phenomenology by refusing a painless triumphalism: absolute Spirit’s throne is built on the remembered suffering and collapse of every historical shape — followed immediately by his modified closing lines from Schiller’s poem ‘Die Freundschaft’."
+        }
+      ]
     }
   }
 }

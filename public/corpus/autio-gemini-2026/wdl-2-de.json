@@ -1,0 +1,33 @@
+{
+  "volumeId": "wdl-2-de",
+  "edition": "The Autio–Gemini Translation (2026)",
+  "translators": "Petri Autio & Gemini",
+  "year": 2026,
+  "pages": {
+    "371": {
+      "page": 371,
+      "title": "Chapter 3: The Absolute Idea — Free Release into Nature (Closing Page of the Logic)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "For in positing itself as the absolute unity of the pure Concept and its reality — thereby gathering itself back into the immediacy of Being — the Idea, as the totality in this form, is Nature. Yet this determination is no mere ‘having-become’ or external transition, like the earlier passage from subjective purpose into life. The pure Idea, in which the determinacy or reality of the Concept has itself been elevated into the Concept, is rather absolute liberation: for it, no immediate determination remains that is not equally posited and itself the Concept. Within this freedom, therefore, no blind transition occurs; the simple Being to which the Idea determines itself stays completely transparent to it, remaining the Concept at home with itself inside its own determination. The passage must accordingly be grasped here as the Idea freely releasing itself — utterly assured of itself and resting within itself. By virtue of this freedom, the form of its determinacy is equally utterly free: the externality of space and time existing wholly on its own without subjectivity. Insofar as this externality is taken solely according to the abstract immediacy of Being and apprehended by consciousness, it appears as bare objectivity and external life; yet within the Idea it remains in and for itself the totality of the Concept, and science stands in the relation of divine cognition to nature. This next resolve of the pure Idea — to determine itself as external Idea — merely sets up for itself the mediation out of which the Concept rises again as free existence returned out of externality into itself, completes its self-liberation in the Science of Spirit, and discovers the highest concept of itself in logical science as the pure Concept comprehending itself."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 34",
+          "germanTerm": "absolute Befreiung … daß die Idee sich selbst frei entläßt",
+          "rendering2026": "absolute liberation … the Idea freely releasing itself",
+          "rationale": "The famous closing gesture of the entire Science of Logic: Logic does not deductively ‘force’ Nature into existence; like mature recognition in the Phenomenology (entläßt das andere frei), the completed Idea freely lets Nature stand on its own in space and time."
+        },
+        {
+          "marker": "AG 35",
+          "germanTerm": "ihrer absolut sicher und in sich ruhend",
+          "rendering2026": "utterly assured of itself and resting within itself",
+          "rationale": "Echoes Aristotle’s noēsis noēseōs (thought thinking itself) — self-confidence so complete that encountering radical otherness (Nature) poses no threat to its unity."
+        }
+      ]
+    }
+  }
+}
