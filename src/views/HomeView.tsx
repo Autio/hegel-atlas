@@ -65,10 +65,14 @@ export const HomeView: React.FC = () => {
             type="button"
             className="icon-btn"
             onClick={() => setMottoIdx((i) => (i + 1) % MOTTOS.length)}
-            title={t('Nächstes Motto', 'Next motto')}
-            aria-label={t('Nächstes Motto', 'Next motto')}
+            title={t(`Nächstes Motto (${mottoIdx + 1}/${MOTTOS.length})`, `Next quote (${mottoIdx + 1}/${MOTTOS.length})`)}
+            aria-label={t('Nächstes Motto', 'Next quote')}
+            style={{ gap: '0.25rem', fontSize: '0.72rem', fontFamily: 'var(--font-mono)', padding: '0.3rem 0.45rem' }}
           >
-            <RefreshCw size={14} />
+            <RefreshCw size={13} />
+            <span>
+              {mottoIdx + 1}/{MOTTOS.length}
+            </span>
           </button>
         </div>
 
