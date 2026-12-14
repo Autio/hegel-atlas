@@ -245,9 +245,20 @@ export const EditionView: React.FC = () => {
         </p>
         <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--ink-muted)', lineHeight: 1.6 }}>
           {t(
-            'Typographie: Literata, Old Standard TT, UnifrakturMaguntia, Atkinson Hyperlegible Next, Source Sans 3 und IBM Plex Mono (SIL OFL 1.1). Inspiriert von der philologischen Ästhetik von Kant Atlas (unabhängiges Open-Source-Projekt).',
-            'Typography: Literata, Old Standard TT, UnifrakturMaguntia, Atkinson Hyperlegible Next, Source Sans 3, and IBM Plex Mono (SIL OFL 1.1). Inspired by the scholarly craft of Kant Atlas (independent open-source project).'
+            'Typographie: Literata, Old Standard TT, UnifrakturMaguntia, Atkinson Hyperlegible Next, Source Sans 3 und IBM Plex Mono (SIL OFL 1.1). Inspiriert von Kant Atlas. Verwandte Projekte: ',
+            'Typography: Literata, Old Standard TT, UnifrakturMaguntia, Atkinson Hyperlegible Next, Source Sans 3, and IBM Plex Mono (SIL OFL 1.1). Inspired by Kant Atlas. Companion projects: '
           )}
+          <a href="https://autio.github.io/projects/scienceoflogic/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-gold)' }}>
+            Hegel Wheel (Logic) ↗
+          </a>
+          {' · '}
+          <a href="https://autio.github.io/projects/phenomenologyofspirit/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-gold)' }}>
+            Phenomenology Diagram ↗
+          </a>
+          {' · '}
+          <a href="https://autio.github.io/projects/encyclopaediadiagram/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-gold)' }}>
+            Encyclopedia Diagram ↗
+          </a>
         </p>
       </section>
     </main>

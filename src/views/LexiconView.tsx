@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { BookOpen, Library, Search } from 'lucide-react';
+import { BookOpen, Search } from 'lucide-react';
 import { LEXICON, LEXICON_BY_ID } from '../data/lexicon';
 import { PASSAGES_BY_ID, WORKS_BY_ID } from '../data/corpus';
 import { computeWordFrequency } from '../engines/searchEngine';
@@ -36,15 +36,14 @@ export const LexiconView: React.FC = () => {
 
   return (
     <main className="synoptic-view">
-      <div className="atlas-card" style={{ padding: '1.15rem 1.4rem' }}>
-        <h1 style={{ fontSize: '1.55rem', marginBottom: '0.2rem' }}>
-          <Library size={20} style={{ verticalAlign: '-3px', marginInlineEnd: '0.45rem' }} />
-          {t('Spekulatives Lexikon · Hegels Grundbegriffe', 'Speculative Lexicon · Core Hegelian Concepts')}
+      <div className="atlas-card" style={{ padding: '1rem 1.3rem' }}>
+        <h1 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
+          {t('Spekulatives Lexikon', 'Speculative Lexicon')}
         </h1>
-        <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--ink-secondary)' }}>
+        <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
           {t(
-            '24 zentrale Begriffe mit spekulativer Bestimmung, Abgrenzungen, Übersetzer-Matrix (Miller · Pinkard · di Giovanni · Nisbet) und Korpus-Häufigkeit.',
-            '24 core speculative terms with conceptual definitions, key distinctions, translator comparison matrix (Miller · Pinkard · di Giovanni · Nisbet), and live corpus frequency charts.'
+            '24 Grundbegriffe · Übersetzer-Matrix (Miller, Pinkard, di Giovanni, Nisbet) · Korpus-Häufigkeit.',
+            '24 core terms · translator matrix (Miller, Pinkard, di Giovanni, Nisbet) · corpus frequency.'
           )}
         </p>
       </div>

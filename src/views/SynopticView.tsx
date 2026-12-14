@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { BookOpen, Columns2, Diff, Languages } from 'lucide-react';
+import { BookOpen, Diff, Languages } from 'lucide-react';
 import { SYNOPTIC_UNITS } from '../data/synoptic';
 import { useAtlas } from '../context/AtlasContext';
 import { computeWordDiff } from '../engines/diffEngine';
@@ -40,14 +40,13 @@ export const SynopticView: React.FC = () => {
           }}
         >
           <div>
-            <h1 style={{ fontSize: '1.55rem', marginBottom: '0.25rem' }}>
-              <Columns2 size={20} style={{ verticalAlign: '-3px', marginInlineEnd: '0.45rem' }} />
-              {t('Synoptischer Editionsvergleich', 'Synoptic Multi-Edition Comparator')}
+            <h1 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
+              {t('Synoptik', 'Synoptic Comparator')}
             </h1>
-            <p style={{ margin: 0, color: 'var(--ink-secondary)', fontSize: '0.92rem' }}>
+            <p style={{ margin: 0, color: 'var(--ink-secondary)', fontSize: '0.88rem' }}>
               {t(
-                'Offene Doppelseite für Hegels mehrfach überarbeitete Hauptwerke — mit automatischer Wort-Differenzmarkierung.',
-                'Open-book spread comparing Hegel’s major revised editions side-by-side with live word-level diff highlighting.'
+                'Auflagenvergleich mit Wort-Diff.',
+                'Multi-edition spreads with word-level diff.'
               )}
             </p>
           </div>

@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowRight, BookOpen, Compass, Library, Play, Route } from 'lucide-react';
+import { ArrowRight, BookOpen, ExternalLink, Library, Play, Route } from 'lucide-react';
 import { SYSTEM_NODES, SYSTEM_NODES_BY_ID } from '../data/systemGraph';
 import { findDialecticalPath } from '../engines/askEngine';
 import { useAtlas } from '../context/AtlasContext';
@@ -53,19 +53,18 @@ export const SystemAtlasView: React.FC = () => {
       <div className="atlas-card" style={{ padding: '1.15rem 1.4rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.85rem' }}>
           <div>
-            <h1 style={{ fontSize: '1.55rem', marginBottom: '0.2rem' }}>
-              <Compass size={20} style={{ verticalAlign: '-3px', marginInlineEnd: '0.45rem' }} />
-              {t('Dialektischer System-Atlas', 'Dialectical System Atlas')}
+            <h1 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
+              {t('System-Atlas', 'System Atlas')}
             </h1>
-            <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--ink-secondary)' }}>
+            <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
               {t(
-                'Interaktive Architektur von Hegels „Kreis von Kreisen“ — klicken Sie einen Knoten an, um seine Triade (Unmittelbarkeit → Negation → Aufhebung) zu durchlaufen.',
-                'Interactive architecture of Hegel’s “circle of circles” — click any node to inspect its triad (Immediacy → Negation → Sublation) and jump directly into the text.'
+                'Triaden (An sich → Für sich → Aufhebung) & dialektischer Pfadfinder.',
+                'Triads (In Itself → For Itself → Sublation) & dialectical pathfinder.'
               )}
             </p>
           </div>
 
-          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center' }}>
             <button
               type="button"
               className={`btn btn-sm${mapMode === 'encyclopedia' ? ' active-pill' : ''}`}
@@ -75,7 +74,7 @@ export const SystemAtlasView: React.FC = () => {
                 setShowPath(false);
               }}
             >
-              {t('Enzyklopädie (Logik · Natur · Geist)', 'Encyclopedia (Logic · Nature · Spirit)')}
+              {t('Enzyklopädie', 'Encyclopedia')}
             </button>
             <button
               type="button"
@@ -86,8 +85,17 @@ export const SystemAtlasView: React.FC = () => {
                 setShowPath(false);
               }}
             >
-              {t('Phänomenologie-Weg (1807)', 'Phenomenology Journey (1807)')}
+              {t('Phänomenologie (1807)', 'Phenomenology (1807)')}
             </button>
+            <a
+              href="https://autio.github.io/projects/scienceoflogic/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-sm"
+              style={{ textDecoration: 'none' }}
+            >
+              Hegel Wheel <ExternalLink size={12} />
+            </a>
           </div>
         </div>
 

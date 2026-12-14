@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BookOpen, Columns2, MessageSquareText, Send } from 'lucide-react';
+import { BookOpen, Columns2, Send } from 'lucide-react';
 import { WORKS } from '../data/corpus';
 import { answerHegelQuestion, type AskResult } from '../engines/askEngine';
 import { useAtlas } from '../context/AtlasContext';
@@ -48,15 +48,14 @@ export const AskView: React.FC = () => {
 
   return (
     <main className="synoptic-view">
-      <div className="atlas-card" style={{ padding: '1.15rem 1.4rem' }}>
-        <h1 style={{ fontSize: '1.55rem', marginBottom: '0.2rem' }}>
-          <MessageSquareText size={20} style={{ verticalAlign: '-3px', marginInlineEnd: '0.45rem' }} />
-          {t('Fragen · Quellengestützte Auskunft & Erörterung', 'Ask · Citation-Grounded Inquiry')}
+      <div className="atlas-card" style={{ padding: '1rem 1.3rem' }}>
+        <h1 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
+          {t('Fragen', 'Ask')}
         </h1>
-        <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--ink-secondary)' }}>
+        <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
           {t(
-            'Jede Antwort stützt sich strikt auf die abgerufenen Primärstellen rechts („Die Stellen“) — 100 % lokal, kostenlos und ohne Anmeldung.',
-            'Every answer is strictly grounded in the retrieved primary passages on the right (“The Passages”) — 100% local, open, and zero login friction.'
+            'Stellengestützte Auskunft & Erörterung · lokal ohne Anmeldung.',
+            'Passage-grounded answers · local, no account required.'
           )}
         </p>
 

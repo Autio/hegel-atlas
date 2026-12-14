@@ -463,6 +463,57 @@ dialog.atlas-dialog::backdrop {
   gap: 1.2rem;
 }
 
+.hero-coord-line {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.home-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.division-col.flat {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--border-strong);
+  border-radius: 0;
+  padding: 0.9rem 0 0;
+}
+
+.card-meta-mono {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-gold);
+  letter-spacing: 0.02em;
+}
+
+.home-footer {
+  margin-top: 1.5rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.home-footer a {
+  text-decoration: none;
+  color: var(--ink-secondary);
+}
+
+.home-footer a:hover {
+  color: var(--accent-gold);
+  text-decoration: underline;
+}
+
 .hero-crest-badge {
   display: inline-flex;
   align-items: center;

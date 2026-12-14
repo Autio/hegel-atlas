@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BookOpen, Clock, Library, MapPin, Users } from 'lucide-react';
+import { BookOpen, Library, MapPin, Users } from 'lucide-react';
 import { HEGEL_TIMELINE } from '../data/timeline';
 import { LEXICON_BY_ID } from '../data/lexicon';
 import { useAtlas } from '../context/AtlasContext';
@@ -12,16 +12,12 @@ export const TimelineView: React.FC = () => {
 
   return (
     <main className="synoptic-view">
-      <div className="atlas-card" style={{ padding: '1.15rem 1.4rem' }}>
-        <h1 style={{ fontSize: '1.55rem', marginBottom: '0.2rem' }}>
-          <Clock size={20} style={{ verticalAlign: '-3px', marginInlineEnd: '0.45rem' }} />
-          {t('Werk- & Lebenszeitleiste (1770–1831)', 'Intellectual Life & Works Timeline (1770–1831)')}
+      <div className="atlas-card" style={{ padding: '1rem 1.3rem' }}>
+        <h1 style={{ fontSize: '1.5rem', marginBottom: '0.2rem' }}>
+          {t('Zeitleiste (1770–1831)', 'Timeline (1770–1831)')}
         </h1>
-        <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--ink-secondary)' }}>
-          {t(
-            'Verfolgen Sie Hegels philosophische Entwicklung von Stuttgart und dem Tübinger Stift über Jena, Nürnberg und Heidelberg bis nach Berlin.',
-            'Trace Hegel’s philosophical evolution from Stuttgart and the Tübingen Seminary through Jena, Nuremberg, and Heidelberg to Berlin.'
-          )}
+        <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
+          {t('Stuttgart · Tübingen · Bern · Frankfurt · Jena · Nürnberg · Heidelberg · Berlin.', 'Stuttgart · Tübingen · Bern · Frankfurt · Jena · Nuremberg · Heidelberg · Berlin.')}
         </p>
 
         {/* Horizontal Interactive Station Rail */}
