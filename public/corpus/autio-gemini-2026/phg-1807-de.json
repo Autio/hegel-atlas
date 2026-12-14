@@ -54,6 +54,36 @@
         }
       ]
     },
+    "78": {
+      "page": 78,
+      "title": "I. Sense-Certainty — The Now Is Night (Written Down, It Goes Stale)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Sense-certainty itself must therefore be asked: What is the This? Taking it in the twofold shape of its being — as the Now (Itzt) and the Here — gives the dialectic inherent in it a form as lucid as sense-certainty itself. Asked ‘What is the Now?’, we answer, for example: ‘The Now is night.’ A simple experiment suffices to test the truth of this sense-certainty. We write this truth down; a truth can lose nothing by being written down, nor by being preserved. If we look again Now — this noon — at the written truth, we shall have to admit that it has gone stale."
+        },
+        {
+          "startLine": 12,
+          "kind": "p",
+          "en": "The Now that is night is preserved — that is, treated as what it claims to be, something existent; yet it proves instead to be a non-existent. The Now itself indeed preserves itself, yet as a Now that is not night; equally it preserves itself against the day that it now is, as something that is not day either — in short, as a negative in general. This self-preserving Now is therefore not something immediate, but something mediated: as what endures and preserves itself, it is determined precisely by the fact that something else — day and night — is not. Yet it remains just as simple as before — Now — and in that simplicity wholly indifferent to whatever plays alongside it; just as little as night and day constitute its being, it is equally day and night, utterly unaffected by this otherness. Something simple like this, which exists through negation — neither this nor that, a non-this, and equally indifferent to being this or that — we call a Universal. The Universal is therefore in fact the truth of sense-certainty."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 40",
+          "germanTerm": "das Itzt (archaic Jena spelling of Jetzt)",
+          "rendering2026": "the Now (Itzt)",
+          "rationale": "The 1807 Bamberg/Jena first edition uses the older Swabian/Upper-German form ‘Itzt’ rather than modern ‘Jetzt’. Hegel’s deictic experiment (writing ‘Now is night’ on paper) demonstrates that indexicals already function as universals mediated by negation."
+        },
+        {
+          "marker": "AG 41",
+          "germanTerm": "schal geworden",
+          "rendering2026": "gone stale",
+          "rationale": "Schal evokes flat beer or stale bread — a deliberately earthy, ironic contrast to sense-certainty’s boast of being the richest, freshest knowledge."
+        }
+      ]
+    },
     "146": {
       "page": 146,
       "title": "A. Independence and Dependence of Self-Consciousness: Lordship and Bondage",
@@ -234,6 +264,36 @@
         }
       ]
     },
+    "367": {
+      "page": 367,
+      "title": "b. Ethical Action — Antigone: Because We Suffer, We Acknowledge We Have Erred",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "It may happen that the right lying in ambush is not present in its proper shape to acting consciousness, but exists only implicitly in the inward guilt of resolve and deed. Yet ethical consciousness is more complete, its guilt purer, when it knows beforehand the law and power it opposes — taking them for mere violence and injustice, an ethical contingency — and knowingly, like Antigone, commits the crime. The accomplished deed overturns its view: fulfillment itself pronounces that what is ethical must be actual, since the actuality of the end is the very purpose of action. Action directly pronounces the unity of actuality and substance; it declares that actuality is not accidental to essence, but in league with it is granted to nothing that is not true right. Because of this actuality, and because of its own deed, ethical consciousness must acknowledge its opposite as its own — it must acknowledge its guilt: ‘because we suffer, we acknowledge that we have erred.’"
+        },
+        {
+          "startLine": 19,
+          "kind": "p",
+          "en": "This acknowledgment expresses the sublated rift between ethical purpose and actuality; it expresses the return to ethical disposition, which knows that nothing counts except what is right. Yet thereby the agent surrenders its own character and the actuality of its self, and has perished. Its very being consists in belonging to its ethical law as its substance; in acknowledging the opposite law, however, that law has ceased to be its substance, and instead of actuality it has reached non-actuality — mere inward disposition. Substance indeed appears in individuality as its pathos, with individuality seemingly animating and standing above it; yet it is a pathos that is simultaneously its very character. Ethical individuality is immediately and inherently one with this its universal, holds its existence solely within it, and cannot survive the downfall that this ethical power suffers at the hands of its opposite."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 42",
+          "germanTerm": "weil wir leiden, anerkennen wir, daß wir gefehlt",
+          "rendering2026": "because we suffer, we acknowledge that we have erred",
+          "rationale": "Hegel’s compressed German rendering of Sophocles, Antigone, line 926 (παθόντες ἂν ξυγγνοῖμεν ἡμαρτηκότες). For Hegel, Antigone is the supreme tragedy because both Antigone (divine/familial law) and Creon (human/civic law) embody valid one-sided ethical powers."
+        },
+        {
+          "marker": "AG 43",
+          "germanTerm": "Pathos",
+          "rendering2026": "pathos (essential ethical passion)",
+          "rationale": "Not pity or melodrama, but the Greek tragic sense of an all-consuming ethical power animating a hero’s character."
+        }
+      ]
+    },
     "468": {
       "page": 468,
       "title": "III. Absolute Freedom and Terror — Death Like Slicing Off a Cabbage",
@@ -256,6 +316,31 @@
           "germanTerm": "Durchhauen eines Kohlhaupts oder ein Schluck Wassers",
           "rendering2026": "slicing off a head of cabbage or swallowing a draught of water",
           "rationale": "One of the most haunting images in modern political philosophy: mechanized execution under the Guillotine strips death of tragic dignity."
+        }
+      ]
+    },
+    "528": {
+      "page": 528,
+      "title": "c. Conscience, the Beautiful Soul & Forgiveness — Wounds of Spirit Heal Without Scars",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "True reconciliation — namely self-conscious, actually existing reconciliation — is already contained in its necessity within what preceded. The breaking of the hard heart and its elevation to universality is the very same movement already expressed in the consciousness that confessed itself. The wounds of Spirit heal, and leave no scars behind; the deed is not something imperishable, but is taken back by Spirit into itself, and the side of singularity present in it — whether as private intention or as existing negativity and limitation — is what immediately vanishes. The actualizing self, the form of its action, is merely a moment of the whole, and equally so is the knowledge that judges and fixes the divide between the singular and universal sides of action. The acting ‘evil’ consciousness posits this relinquishment of itself — positing itself as a moment — drawn forth into confessing existence by beholding itself in the other. Yet in that other as well, just as the actor’s one-sided, unrecognized particular being-for-self had to break, so too must the judge’s one-sided, unrecognized judgment break; and just as the former displays Spirit’s power over its actuality, the latter displays Spirit’s power over its own determinate concept."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 44",
+          "germanTerm": "Die Wunden des Geistes heilen, ohne daß Narben bleiben",
+          "rendering2026": "The wounds of Spirit heal, and leave no scars behind",
+          "rationale": "One of the most famous lines in the Phenomenology: forgiveness is not forgetting the past, nor excusing wrongdoing, but Spirit’s capacity to reintegrate ruptured agency into mutual recognition."
+        },
+        {
+          "marker": "AG 45",
+          "germanTerm": "Das Brechen des harten Herzens",
+          "rendering2026": "The breaking of the hard heart",
+          "rationale": "The moralizing judge (‘beautiful soul’) who refuses to act lest it get its hands dirty is just as one-sided and hypocritical as the flawed actor; reconciliation requires both to surrender their rigidity."
         }
       ]
     },

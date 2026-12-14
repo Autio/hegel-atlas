@@ -4,6 +4,36 @@
   "translators": "Petri Autio & Gemini",
   "year": 2026,
   "pages": {
+    "347": {
+      "page": 347,
+      "title": "Chapter 3: The Absolute Idea — Opening: Imperishable Life & Self-Knowing Truth",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "heading",
+          "en": "Chapter Three. The Absolute Idea."
+        },
+        {
+          "startLine": 2,
+          "kind": "p",
+          "en": "The Absolute Idea, as has emerged, is the identity of the theoretical and the practical Idea — each of which, taken on its own, remains one-sided, holding the Idea itself merely as a sought-after beyond and unattained goal. Each is therefore a synthesis of striving, simultaneously possessing and lacking the Idea, passing from one to the other without bringing both thoughts together, stuck inside their contradiction. As the rational Concept that in its reality coincides solely with itself, the Absolute Idea is on one side a return to Life by virtue of the immediacy of its objective identity; yet it has equally sublated that form of immediacy and harbors the highest opposition within itself. The Concept is not merely soul, but the free subjective Concept that exists for itself and therefore possesses personality — the practical, in-and-for-itself determined objective Concept which, as a person, is impenetrable, atomic subjectivity, yet equally is not excluding singularity, but universality and cognition for itself, taking its own objectivity as its object within its other. Everything else is error, murkiness, opinion, striving, caprice, and transience; the Absolute Idea alone is Being, imperishable Life, self-knowing Truth, and is all Truth."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 46",
+          "germanTerm": "Synthese des Strebens",
+          "rendering2026": "synthesis of striving",
+          "rationale": "Both pure theory (trying to conform to an alien world) and pure practice (trying to force an alien world to conform to the Good) remain trapped in endless Fichtean striving until united in the Absolute Idea."
+        },
+        {
+          "marker": "AG 47",
+          "germanTerm": "undurchdringliche, atome Subjektivität … Persönlichkeit",
+          "rendering2026": "impenetrable, atomic subjectivity … personality",
+          "rationale": "Countering the caricature that Hegel’s Absolute erases individuality: the highest logical category explicitly preserves ‘impenetrable, atomic’ personality within universal self-knowing."
+        }
+      ]
+    },
     "371": {
       "page": 371,
       "title": "Chapter 3: The Absolute Idea — Free Release into Nature (Closing Page of the Logic)",
