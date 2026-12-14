@@ -77,7 +77,7 @@ export const TopNav: React.FC = () => {
 
   const navItems: Array<{ id: RouteView; labelDe: string; labelEn: string; icon: React.ReactNode }> = [
     { id: 'reader', labelDe: 'Text', labelEn: 'Text', icon: <BookOpen size={15} /> },
-    { id: 'volumes', labelDe: 'Volltext (1,2M)', labelEn: 'Full Corpus', icon: <Database size={15} /> },
+    { id: 'volumes', labelDe: 'Volltext (1,6M)', labelEn: 'Full Corpus', icon: <Database size={15} /> },
     { id: 'synoptic', labelDe: 'Synoptik', labelEn: 'Synoptic', icon: <Columns2 size={15} /> },
     { id: 'system', labelDe: 'System-Atlas', labelEn: 'System Atlas', icon: <Compass size={15} /> },
     { id: 'timeline', labelDe: 'Zeitleiste', labelEn: 'Timeline', icon: <Clock size={15} /> },

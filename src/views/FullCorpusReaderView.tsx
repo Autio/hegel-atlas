@@ -34,6 +34,7 @@ export const FullCorpusReaderView: React.FC = () => {
 
   const [manifest, setManifest] = useState<FullCorpusManifest | null>(null);
   const [volume, setVolume] = useState<FullCorpusVolume | null>(null);
+  const [volLangFilter, setVolLangFilter] = useState<'all' | 'de' | 'en'>('all');
   const [loading, setLoading] = useState(true);
   const [pageInput, setPageInput] = useState(String(fullVolumePage));
   const [showToc, setShowToc] = useState(true);
@@ -163,6 +164,27 @@ export const FullCorpusReaderView: React.FC = () => {
           </button>
         )}
 
+        {/* Language filter for Full Volumes (All / DE / EN) */}
+        <div className="stepper-group" role="group" aria-label={t('Sprachfilter', 'Volume language')}>
+          {(['all', 'de', 'en'] as const).map((lf) => (
+            <button
+              key={lf}
+              type="button"
+              className={`btn btn-sm${volLangFilter === lf ? ' active-pill' : ''}`}
+              style={{ border: 'none' }}
+              onClick={() => {
+                setVolLangFilter(lf);
+                const firstMatch = manifest?.volumes.find((v) => lf === 'all' || v.lang === lf);
+                if (firstMatch && firstMatch.id !== fullVolumeId) {
+                  openFullVolumePage(firstMatch.id, 1);
+                }
+              }}
+            >
+              {lf === 'all' ? t('Alle', 'All') : lf.toUpperCase()}
+            </button>
+          ))}
+        </div>
+
         {/* Volume Selector */}
         <select
           value={fullVolumeId}
@@ -178,11 +200,13 @@ export const FullCorpusReaderView: React.FC = () => {
             maxWidth: '22rem',
           }}
         >
-          {manifest?.volumes.map((v) => (
-            <option key={v.id} value={v.id}>
-              {v.siglum} — {t(v.titleDe, v.titleEn)} ({v.pageCount} S.)
-            </option>
-          ))}
+          {manifest?.volumes
+            .filter((v) => volLangFilter === 'all' || v.lang === volLangFilter)
+            .map((v) => (
+              <option key={v.id} value={v.id}>
+                [{v.lang.toUpperCase()}] {v.siglum} — {t(v.titleDe, v.titleEn)} ({v.pageCount} S.)
+              </option>
+            ))}
         </select>
 
         {/* Page Steppers matching Kant Atlas (< << S. 145 >> >) */}

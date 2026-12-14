@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T11:37:10.816Z",
-  "totalVolumes": 9,
-  "totalPages": 4268,
-  "totalWords": 1261034,
+  "generatedAt": "2026-12-14T12:42:37.539Z",
+  "totalVolumes": 11,
+  "totalPages": 5283,
+  "totalWords": 1598324,
   "volumes": [
     {
       "id": "phg-1807-de",
@@ -111,6 +111,30 @@
       "pageCount": 597,
       "wordCount": 192177,
       "chapterCount": 122
+    },
+    {
+      "id": "va-1-en",
+      "siglum": "VA I (EN)",
+      "titleDe": "The Philosophy of Fine Art · Vol. 1 (Osmaston)",
+      "titleEn": "The Philosophy of Fine Art · Vol. 1 (trans. Osmaston)",
+      "year": 1920,
+      "lang": "en",
+      "editionRef": "Aesthetics Vol. 1 (Osmaston 1920) · Project Gutenberg #55334",
+      "pageCount": 491,
+      "wordCount": 166044,
+      "chapterCount": 59
+    },
+    {
+      "id": "va-2-en",
+      "siglum": "VA II (EN)",
+      "titleDe": "The Philosophy of Fine Art · Vol. 2 (Osmaston)",
+      "titleEn": "The Philosophy of Fine Art · Vol. 2 (trans. Osmaston)",
+      "year": 1920,
+      "lang": "en",
+      "editionRef": "Aesthetics Vol. 2 (Osmaston 1920) · Project Gutenberg #55623",
+      "pageCount": 524,
+      "wordCount": 171246,
+      "chapterCount": 85
     }
   ]
 }

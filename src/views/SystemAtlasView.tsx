@@ -176,11 +176,11 @@ export const SystemAtlasView: React.FC = () => {
       </div>
 
       {/* Main Split: Interactive SVG System Graph + Triad Inspector */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.55fr) minmax(18rem, 1fr)', gap: '1.2rem', alignItems: 'start' }}>
+      <div className="system-atlas-grid">
         <div className="atlas-card" style={{ padding: '1rem', overflowX: 'auto' }}>
           <svg
             viewBox="0 0 860 470"
-            style={{ width: '100%', height: 'auto', minWidth: '34rem', display: 'block' }}
+            style={{ width: '100%', height: 'auto', display: 'block' }}
             role="img"
             aria-label={t('Interaktiver Systemgraph Hegels', 'Interactive Hegel System Graph')}
           >
@@ -193,38 +193,47 @@ export const SystemAtlasView: React.FC = () => {
               </marker>
             </defs>
 
-            {/* Domain Band Labels */}
+            {/* Domain Band Labels (localized DE / EN) */}
             {mapMode === 'encyclopedia' ? (
               <>
                 <rect x="24" y="42" width="812" height="122" rx="12" fill="var(--accent-prussian-soft)" opacity="0.45" />
                 <text x="38" y="64" fill="var(--accent-prussian)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
-                  I. WISSENSCHAFT DER LOGIK (SEIN · WESEN · BEGRIFF)
+                  {t('I. WISSENSCHAFT DER LOGIK (SEIN · WESEN · BEGRIFF)', 'I. SCIENCE OF LOGIC (BEING · ESSENCE · CONCEPT)')}
                 </text>
 
                 <rect x="24" y="184" width="812" height="124" rx="12" fill="var(--accent-sage-soft)" opacity="0.4" />
                 <text x="38" y="206" fill="var(--accent-sage)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
-                  II. NATURPHILOSOPHIE &amp; SUBJEKTIVER GEIST
+                  {t('II. NATURPHILOSOPHIE & SUBJEKTIVER GEIST', 'II. PHILOSOPHY OF NATURE & SUBJECTIVE SPIRIT')}
                 </text>
 
                 <rect x="24" y="328" width="812" height="122" rx="12" fill="var(--accent-gold-soft)" opacity="0.45" />
-                <text x="310" y="348" fill="var(--accent-gold)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
-                  III. OBJEKTIVER &amp; ABSOLUTER GEIST (RECHT · SITTLICHKEIT · PHILOSOPHIE)
+                <text x="300" y="348" fill="var(--accent-gold)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
+                  {t('III. OBJEKTIVER & ABSOLUTER GEIST (RECHT · SITTLICHKEIT · PHILOSOPHIE)', 'III. OBJECTIVE & ABSOLUTE SPIRIT (RIGHT · ETHICAL LIFE · PHILOSOPHY)')}
                 </text>
               </>
             ) : (
               <>
-                <rect x="24" y="110" width="812" height="175" rx="14" fill="var(--accent-terracotta-soft)" opacity="0.38" />
-                <text x="38" y="135" fill="var(--accent-terracotta)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
-                  PHÄNOMENOLOGIE DES GEISTES (1807) — ERFAHRUNGSWEG DES BEWUSSTSEINS
+                <rect x="24" y="64" width="812" height="156" rx="14" fill="var(--accent-terracotta-soft)" opacity="0.34" />
+                <text x="42" y="92" fill="var(--accent-terracotta)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
+                  {t('PHÄNOMENOLOGIE DES GEISTES (1807) — ERFAHRUNGSWEG DES BEWUSSTSEINS', 'PHENOMENOLOGY OF SPIRIT (1807) — PATHWAY OF CONSCIOUSNESS')}
+                </text>
+
+                <rect x="24" y="254" width="812" height="140" rx="14" fill="var(--accent-prussian-soft)" opacity="0.36" />
+                <text x="42" y="282" fill="var(--accent-prussian)" fontSize="11" fontFamily="var(--font-mono)" fontWeight="600">
+                  {t('ÜBERGANG IN DIE REINE WISSENSCHAFT DER LOGIK (1812)', 'THRESHOLD INTO THE PURE SCIENCE OF LOGIC (1812)')}
                 </text>
               </>
             )}
 
             {/* Edges */}
-            {visibleNodes.map((node) =>
-              node.nextIds.map((targetId) => {
+            {visibleNodes.map((node) => {
+              const nx = mapMode === 'phaenomenologie' && node.id === 'sys-sein' ? 730 : node.x;
+              const ny = mapMode === 'phaenomenologie' && node.id === 'sys-sein' ? 332 : mapMode === 'phaenomenologie' ? 156 : node.y;
+              return node.nextIds.map((targetId) => {
                 const target = visibleNodes.find((n) => n.id === targetId);
                 if (!target) return null;
+                const tx = mapMode === 'phaenomenologie' && target.id === 'sys-sein' ? 730 : target.x;
+                const ty = mapMode === 'phaenomenologie' && target.id === 'sys-sein' ? 332 : mapMode === 'phaenomenologie' ? 156 : target.y;
                 const onPath =
                   showPath &&
                   activePathSet.has(node.id) &&
@@ -235,7 +244,7 @@ export const SystemAtlasView: React.FC = () => {
                   return (
                     <path
                       key={`${node.id}-${target.id}`}
-                      d={`M ${node.x + 55} ${node.y} C 852 395, 852 20, ${target.x} 24 L ${target.x} ${target.y - 30}`}
+                      d={`M ${nx + 76} ${ny} C 852 395, 852 20, ${tx} 24 L ${tx} ${ty - 30}`}
                       fill="none"
                       stroke={onPath ? 'var(--accent-gold)' : 'var(--ink-muted)'}
                       strokeWidth={onPath ? 2.8 : 1.3}
@@ -248,28 +257,30 @@ export const SystemAtlasView: React.FC = () => {
                 return (
                   <line
                     key={`${node.id}-${target.id}`}
-                    x1={node.x}
-                    y1={node.y}
-                    x2={target.x}
-                    y2={target.y}
+                    x1={nx}
+                    y1={ny}
+                    x2={tx}
+                    y2={ty}
                     stroke={onPath ? 'var(--accent-gold)' : 'var(--ink-muted)'}
                     strokeWidth={onPath ? 3.2 : 1.5}
                     markerEnd={onPath ? 'url(#arrowGold)' : 'url(#arrowMuted)'}
                     opacity={onPath ? 1 : 0.55}
                   />
                 );
-              })
-            )}
+              });
+            })}
 
             {/* Nodes */}
             {visibleNodes.map((node) => {
               const isSelected = node.id === selectedNode?.id;
               const isOnPath = activePathSet.has(node.id);
               const strokeCol = isSelected || isOnPath ? 'var(--accent-gold)' : domainColor(node.domain);
+              const nx = mapMode === 'phaenomenologie' && node.id === 'sys-sein' ? 730 : node.x;
+              const ny = mapMode === 'phaenomenologie' && node.id === 'sys-sein' ? 332 : mapMode === 'phaenomenologie' ? 156 : node.y;
               return (
                 <g
                   key={node.id}
-                  transform={`translate(${node.x}, ${node.y})`}
+                  transform={`translate(${nx}, ${ny})`}
                   style={{ cursor: 'pointer' }}
                   onClick={() => {
                     setSelectedId(node.id);

@@ -1328,6 +1328,19 @@ dialog.atlas-dialog::backdrop {
   border-radius: 999px;
 }
 
+.system-atlas-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(17rem, 1fr);
+  gap: 1.2rem;
+  align-items: start;
+}
+
+@media (max-width: 980px) {
+  .system-atlas-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* ==================== MOBILE RESPONSIVE POLISH ==================== */
 @media (max-width: 720px) {
   .topbar {

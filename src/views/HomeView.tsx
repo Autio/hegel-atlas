@@ -44,7 +44,7 @@ export const HomeView: React.FC = () => {
 
       <section className="home-hero">
         <div className="hero-coord-line">
-          {t('52°31′ N · Berlin · 9 Bände · 1,26 Mio. Wörter', '52°31′ N · Berlin · 9 Volumes · 1.26M Words')}
+          {t('52°31′ N · Berlin · 11 Bände (DE & EN) · 1,6 Mio. Wörter', '52°31′ N · Berlin · 11 Volumes (DE & EN) · 1.6M Words')}
         </div>
 
         <h1 className="hero-title">Hegel Atlas</h1>
@@ -182,9 +182,9 @@ export const HomeView: React.FC = () => {
               className="feature-card"
               onClick={() => openFullVolumePage('phg-1807-de', 1)}
             >
-              <span className="card-meta-mono">{t('9 Bände · 4.268 S.', '9 Volumes · 4,268 pp.')}</span>
+              <span className="card-meta-mono">{t('11 Bände · 5.283 S.', '11 Volumes · 5,283 pp.')}</span>
               <h3>{t('Volltext-Ausgabe', 'Complete Volumes')}</h3>
-              <p>{t('PhG (1807), WdL I–II, Enz & VGP I–III.', 'PhG (1807), WdL I–II, Enz & VGP I–III.')}</p>
+              <p>{t('DE: PhG, WdL I–II · EN: Enz, Ästhetik I–II, VGP I–III.', 'DE: PhG, WdL I–II · EN: Enz, Aesthetics I–II, History of Phil. I–III.')}</p>
             </button>
 
             <button

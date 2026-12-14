@@ -114,6 +114,28 @@ const VOLUMES = [
     editionRef: 'History of Philosophy Vol. 3 (Haldane 1896) · Project Gutenberg #58169',
     charsPerPage: 2200,
   },
+  {
+    id: 'va-1-en',
+    file: 'pg_55334.txt',
+    siglum: 'VA I (EN)',
+    titleDe: 'The Philosophy of Fine Art · Vol. 1 (Osmaston)',
+    titleEn: 'The Philosophy of Fine Art · Vol. 1 (trans. Osmaston)',
+    year: 1920,
+    lang: 'en',
+    editionRef: 'Aesthetics Vol. 1 (Osmaston 1920) · Project Gutenberg #55334',
+    charsPerPage: 2200,
+  },
+  {
+    id: 'va-2-en',
+    file: 'pg_55623.txt',
+    siglum: 'VA II (EN)',
+    titleDe: 'The Philosophy of Fine Art · Vol. 2 (Osmaston)',
+    titleEn: 'The Philosophy of Fine Art · Vol. 2 (trans. Osmaston)',
+    year: 1920,
+    lang: 'en',
+    editionRef: 'Aesthetics Vol. 2 (Osmaston 1920) · Project Gutenberg #55623',
+    charsPerPage: 2200,
+  },
 ];
 
 function stripGutenbergBoilerplate(raw) {
