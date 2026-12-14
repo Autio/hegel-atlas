@@ -136,6 +136,28 @@ const VOLUMES = [
     editionRef: 'Aesthetics Vol. 2 (Osmaston 1920) · Project Gutenberg #55623',
     charsPerPage: 2200,
   },
+  {
+    id: 'wdl-1-1929-en',
+    file: 'ia_wdl_1929_v1.txt',
+    siglum: 'WdL I (1929)',
+    titleDe: 'Science of Logic · Vol. 1 (Johnston & Struthers 1929)',
+    titleEn: 'Science of Logic · Vol. 1: Objective Logic (Johnston & Struthers 1929)',
+    year: 1929,
+    lang: 'en',
+    editionRef: 'Johnston & Struthers (1929) · Internet Archive (US PD)',
+    charsPerPage: 2200,
+  },
+  {
+    id: 'wdl-2-1929-en',
+    file: 'ia_wdl_1929_v2.txt',
+    siglum: 'WdL II (1929)',
+    titleDe: 'Science of Logic · Vol. 2 (Johnston & Struthers 1929)',
+    titleEn: 'Science of Logic · Vol. 2: Subjective Logic (Johnston & Struthers 1929)',
+    year: 1929,
+    lang: 'en',
+    editionRef: 'Johnston & Struthers (1929) · Internet Archive (US PD)',
+    charsPerPage: 2200,
+  },
 ];
 
 function stripGutenbergBoilerplate(raw) {
@@ -148,6 +170,8 @@ function stripGutenbergBoilerplate(raw) {
   if (endMatch && endMatch.index !== undefined) {
     text = text.slice(0, endMatch.index);
   }
+  // Rejoin DjVu/OCR line-break hyphens before paragraph normalization
+  text = text.replace(/([a-zA-Z])-\n([a-z])/g, '$1$2');
   // Remove common Projekt-DE attribution lines at top
   text = text.replace(/Produced by[^\n]*\n/gi, '');
   text = text.replace(/This book content was graciously contributed[\s\S]*?erreichbar\.\s*/gi, '');

@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { BookOpen, Diff, Languages } from 'lucide-react';
 import { SYNOPTIC_UNITS } from '../data/synoptic';
+import { AUTIO_GEMINI_UNITS } from '../data/autioGeminiTranslation';
 import { useAtlas } from '../context/AtlasContext';
 import { computeWordDiff } from '../engines/diffEngine';
 import { toHistoricalFrakturText } from '../engines/citationEngine';
@@ -93,6 +94,11 @@ export const SynopticView: React.FC = () => {
               de: 'Kant ↔ Hegel · Dialog (AA 4:421 / KrV vs. PR / Enz)',
               en: 'Kant ↔ Hegel · Dialogue (AA 4:421 / KrV vs. PR / Enz)',
             },
+            {
+              id: 'autio-gemini-2026' as const,
+              de: 'Autio–Gemini (2026) vs. 1929 · Logik + Anmerkungen',
+              en: 'Autio–Gemini (2026) vs. 1929 · Logic + Translator Notes',
+            },
           ].map((ds) => (
             <button
               key={ds.id}
@@ -106,7 +112,73 @@ export const SynopticView: React.FC = () => {
         </div>
       </div>
 
-      {units.map((unit) => {
+      {selectedSynopticDataset === 'autio-gemini-2026' ? (
+        AUTIO_GEMINI_UNITS.map((unit) => (
+          <article key={unit.id} style={{ display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
+              <h2 style={{ fontSize: '1.2rem', margin: 0 }}>{unit.sectionLabel}</h2>
+              <span className="omnibox-item-sub">{unit.ref}</span>
+            </div>
+
+            <div className="open-book-spread">
+              <div className="open-book-page accent-terracotta">
+                <div style={{ fontWeight: 700, fontSize: '0.92rem', marginBottom: '0.5rem' }}>
+                  Original German (1812 / 1832)
+                </div>
+                <p lang="de" style={{ fontFamily: 'var(--font-reading)', fontSize: 'var(--reading-size)', lineHeight: 'var(--reading-leading)', margin: 0 }}>
+                  {profile === 'historisch' ? toHistoricalFrakturText(unit.germanOriginal) : unit.germanOriginal}
+                </p>
+              </div>
+
+              <div className="open-book-page accent-prussian">
+                <div style={{ fontWeight: 700, fontSize: '0.92rem', marginBottom: '0.5rem' }}>
+                  Johnston &amp; Struthers (1929)
+                </div>
+                <p lang="en" style={{ fontFamily: 'var(--font-reading)', fontSize: 'var(--reading-size)', lineHeight: 'var(--reading-leading)', margin: 0 }}>
+                  {unit.translation1929}
+                </p>
+              </div>
+
+              <div className="open-book-page accent-gold">
+                <div style={{ fontWeight: 700, fontSize: '0.92rem', marginBottom: '0.5rem', color: 'var(--accent-gold)' }}>
+                  Autio–Gemini Translation (2026)
+                </div>
+                <p lang="en" style={{ fontFamily: 'var(--font-reading)', fontSize: 'var(--reading-size)', lineHeight: 'var(--reading-leading)', margin: 0 }}>
+                  {unit.translation2026}
+                </p>
+              </div>
+            </div>
+
+            {/* Scholarly Translator Annotations */}
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(18rem, 1fr))', gap: '0.65rem' }}>
+              {unit.annotations.map((ann) => (
+                <div
+                  key={ann.id}
+                  style={{
+                    background: 'var(--bg-panel)',
+                    border: '1px solid var(--border-subtle)',
+                    borderInlineStart: '3px solid var(--accent-gold)',
+                    borderRadius: '0 var(--radius-sm) var(--radius-sm) 0',
+                    padding: '0.7rem 0.9rem',
+                    fontSize: '0.84rem',
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.25rem' }}>
+                    <span className="work-siglum">{ann.marker}</span>
+                    <strong>{ann.germanTerm}</strong>
+                    <span style={{ color: 'var(--accent-gold)', fontStyle: 'italic' }}>→ {ann.rendering2026}</span>
+                  </div>
+                  <div className="omnibox-item-sub" style={{ marginBottom: '0.3rem' }}>
+                    1929: {ann.rendering1929} · {ann.otherRenderings}
+                  </div>
+                  <p style={{ margin: 0, color: 'var(--ink-secondary)', lineHeight: 1.5 }}>{ann.rationale}</p>
+                </div>
+              ))}
+            </div>
+          </article>
+        ))
+      ) : (
+        units.map((unit) => {
         const pairDiff =
           isDiffActive && unit.columns.length >= 2
             ? computeWordDiff(
@@ -221,7 +293,8 @@ export const SynopticView: React.FC = () => {
             </div>
           </article>
         );
-      })}
+      })
+      )}
     </main>
   );
 };

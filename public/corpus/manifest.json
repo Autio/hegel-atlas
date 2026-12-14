@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T12:42:37.539Z",
-  "totalVolumes": 11,
-  "totalPages": 5283,
-  "totalWords": 1598324,
+  "generatedAt": "2026-12-14T12:53:12.908Z",
+  "totalVolumes": 13,
+  "totalPages": 6643,
+  "totalWords": 1934870,
   "volumes": [
     {
       "id": "phg-1807-de",
@@ -25,7 +25,7 @@
       "lang": "de",
       "editionRef": "Sein & Wesen · Project Gutenberg #6729",
       "pageCount": 772,
-      "wordCount": 196435,
+      "wordCount": 196428,
       "chapterCount": 140
     },
     {
@@ -37,7 +37,7 @@
       "lang": "de",
       "editionRef": "Die Lehre vom Begriff · Project Gutenberg #6834",
       "pageCount": 371,
-      "wordCount": 102825,
+      "wordCount": 102822,
       "chapterCount": 67
     },
     {
@@ -135,6 +135,30 @@
       "pageCount": 524,
       "wordCount": 171246,
       "chapterCount": 85
+    },
+    {
+      "id": "wdl-1-1929-en",
+      "siglum": "WdL I (1929)",
+      "titleDe": "Science of Logic · Vol. 1 (Johnston & Struthers 1929)",
+      "titleEn": "Science of Logic · Vol. 1: Objective Logic (Johnston & Struthers 1929)",
+      "year": 1929,
+      "lang": "en",
+      "editionRef": "Johnston & Struthers (1929) · Internet Archive (US PD)",
+      "pageCount": 599,
+      "wordCount": 151592,
+      "chapterCount": 140
+    },
+    {
+      "id": "wdl-2-1929-en",
+      "siglum": "WdL II (1929)",
+      "titleDe": "Science of Logic · Vol. 2 (Johnston & Struthers 1929)",
+      "titleEn": "Science of Logic · Vol. 2: Subjective Logic (Johnston & Struthers 1929)",
+      "year": 1929,
+      "lang": "en",
+      "editionRef": "Johnston & Struthers (1929) · Internet Archive (US PD)",
+      "pageCount": 761,
+      "wordCount": 184964,
+      "chapterCount": 140
     }
   ]
 }

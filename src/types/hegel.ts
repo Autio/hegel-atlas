@@ -122,7 +122,12 @@ export interface SynopticColumn {
 
 export interface SynopticUnit {
   id: string;
-  datasetId: 'wdl-1812-1832' | 'enz-1817-1827-1830' | 'herrschaft-knechtschaft' | 'kant-hegel';
+  datasetId:
+    | 'wdl-1812-1832'
+    | 'enz-1817-1827-1830'
+    | 'herrschaft-knechtschaft'
+    | 'kant-hegel'
+    | 'autio-gemini-2026';
   titleDe: string;
   titleEn: string;
   commentaryDe: string;

@@ -44,7 +44,7 @@ export const HomeView: React.FC = () => {
 
       <section className="home-hero">
         <div className="hero-coord-line">
-          {t('52°31′ N · Berlin · 11 Bände (DE & EN) · 1,6 Mio. Wörter', '52°31′ N · Berlin · 11 Volumes (DE & EN) · 1.6M Words')}
+          {t('52°31′ N · Berlin · 13 Bände (DE & EN) · 1,93 Mio. Wörter', '52°31′ N · Berlin · 13 Volumes (DE & EN) · 1.93M Words')}
         </div>
 
         <h1 className="hero-title">Hegel Atlas</h1>
@@ -77,6 +77,7 @@ export const HomeView: React.FC = () => {
         <div className="hero-quick-chips">
           {[
             { label: 'GW 9:109', action: () => openPassage('phg-hk-1') },
+            { label: 'Autio–Gemini 2026', action: () => navigate('synoptic', 'autio-gemini-2026') },
             { label: 'WdL 1812 / 1832', action: () => navigate('synoptic', 'wdl-1812-1832') },
             { label: 'Kant ↔ Hegel', action: () => navigate('synoptic', 'kant-hegel') },
             { label: 'Enz § 88 Z', action: () => openPassage('enz-88-z') },
@@ -182,9 +183,9 @@ export const HomeView: React.FC = () => {
               className="feature-card"
               onClick={() => openFullVolumePage('phg-1807-de', 1)}
             >
-              <span className="card-meta-mono">{t('11 Bände · 5.283 S.', '11 Volumes · 5,283 pp.')}</span>
+              <span className="card-meta-mono">{t('13 Bände · 6.643 S.', '13 Volumes · 6,643 pp.')}</span>
               <h3>{t('Volltext-Ausgabe', 'Complete Volumes')}</h3>
-              <p>{t('DE: PhG, WdL I–II · EN: Enz, Ästhetik I–II, VGP I–III.', 'DE: PhG, WdL I–II · EN: Enz, Aesthetics I–II, History of Phil. I–III.')}</p>
+              <p>{t('DE: PhG, WdL I–II · EN: WdL (1929), Enz, Ästhetik, VGP I–III.', 'DE: PhG, WdL I–II · EN: Logic (1929), Enz, Aesthetics, VGP I–III.')}</p>
             </button>
 
             <button

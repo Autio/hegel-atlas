@@ -53,9 +53,15 @@ interface AtlasContextValue {
     | 'wdl-1812-1832'
     | 'enz-1817-1827-1830'
     | 'herrschaft-knechtschaft'
-    | 'kant-hegel';
+    | 'kant-hegel'
+    | 'autio-gemini-2026';
   setSelectedSynopticDataset: (
-    ds: 'wdl-1812-1832' | 'enz-1817-1827-1830' | 'herrschaft-knechtschaft' | 'kant-hegel'
+    ds:
+      | 'wdl-1812-1832'
+      | 'enz-1817-1827-1830'
+      | 'herrschaft-knechtschaft'
+      | 'kant-hegel'
+      | 'autio-gemini-2026'
   ) => void;
 
   // User study persistence
@@ -140,7 +146,11 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [searchInitialQuery, setSearchInitialQuery] = useState<string>('');
   const [selectedLexiconId, setSelectedLexiconId] = useState<string | null>('aufhebung');
   const [selectedSynopticDataset, setSelectedSynopticDataset] = useState<
-    'wdl-1812-1832' | 'enz-1817-1827-1830' | 'herrschaft-knechtschaft' | 'kant-hegel'
+    | 'wdl-1812-1832'
+    | 'enz-1817-1827-1830'
+    | 'herrschaft-knechtschaft'
+    | 'kant-hegel'
+    | 'autio-gemini-2026'
   >('wdl-1812-1832');
 
   const [highlights, setHighlights] = useState<UserHighlight[]>(() =>
@@ -319,7 +329,8 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         (param === 'wdl-1812-1832' ||
           param === 'enz-1817-1827-1830' ||
           param === 'herrschaft-knechtschaft' ||
-          param === 'kant-hegel')
+          param === 'kant-hegel' ||
+          param === 'autio-gemini-2026')
       ) {
         setSelectedSynopticDataset(param);
       }
