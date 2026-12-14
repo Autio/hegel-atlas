@@ -46,7 +46,12 @@ export const HomeView: React.FC = () => {
 
       <section className="home-hero">
         <div className="hero-crest-badge">
-          <span>52°31′ N · BERLIN · 7 VOLLTEXT-BÄNDE · 3.243 SEITEN · 912.421 WÖRTER</span>
+          <span>
+            {t(
+              '52°31′ N · BERLIN · 9 VOLLTEXT-BÄNDE · 4.268 SEITEN · 1.261.034 WÖRTER',
+              '52°31′ N · BERLIN · 9 COMPLETE VOLUMES · 4,268 PAGES · 1,261,034 WORDS'
+            )}
+          </span>
         </div>
 
         <h1 className="hero-title">Hegel Atlas</h1>
@@ -113,15 +118,17 @@ export const HomeView: React.FC = () => {
               className="feature-card"
               onClick={() => openFullVolumePage('phg-1807-de', 1)}
             >
-              <span className="feature-badge gold">3.243 SEITEN · 912.421 WÖRTER</span>
+              <span className="feature-badge gold">
+                {t('4.268 SEITEN · 1.261.034 WÖRTER', '4,268 PAGES · 1,261,034 WORDS')}
+              </span>
               <h3>
                 <Database size={17} style={{ verticalAlign: '-3px', marginInlineEnd: '0.4rem' }} />
                 {t('Ungekürzte Volltext-Bände', 'Unabridged Full-Text Volumes')}
               </h3>
               <p>
                 {t(
-                  'Blättern & durchsuchen Sie die vollständigen gemeinfreien Ausgaben: Phänomenologie (1807), Große Logik I & II, Enzyklopädie & Vorlesungen.',
-                  'Read and search 7 complete unabridged public-domain volumes: Phenomenology (1807), Science of Logic I & II, Encyclopedia & Lectures.'
+                  'Blättern & durchsuchen Sie 9 vollständige gemeinfreie Ausgaben: Phänomenologie (1807), Große Logik I & II, Enzyklopädie & Geschichte der Philosophie I–III.',
+                  'Read and search 9 complete public-domain volumes: Phenomenology (1807), Science of Logic I & II, Encyclopedia & History of Philosophy I–III.'
                 )}
               </p>
             </button>

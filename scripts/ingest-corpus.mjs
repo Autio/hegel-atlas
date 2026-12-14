@@ -92,6 +92,28 @@ const VOLUMES = [
     editionRef: 'History of Philosophy Vol. 1 (Haldane 1892) · Project Gutenberg #51635',
     charsPerPage: 2200,
   },
+  {
+    id: 'vgp-2-en',
+    file: 'pg_51636.txt',
+    siglum: 'VGP II (EN)',
+    titleDe: 'Lectures on the History of Philosophy · Vol. 2 (Haldane)',
+    titleEn: 'Lectures on the History of Philosophy · Vol. 2 (trans. Haldane)',
+    year: 1894,
+    lang: 'en',
+    editionRef: 'History of Philosophy Vol. 2 (Haldane 1894) · Project Gutenberg #51636',
+    charsPerPage: 2200,
+  },
+  {
+    id: 'vgp-3-en',
+    file: 'pg_58169.txt',
+    siglum: 'VGP III (EN)',
+    titleDe: 'Lectures on the History of Philosophy · Vol. 3 (Haldane)',
+    titleEn: 'Lectures on the History of Philosophy · Vol. 3 (trans. Haldane)',
+    year: 1896,
+    lang: 'en',
+    editionRef: 'History of Philosophy Vol. 3 (Haldane 1896) · Project Gutenberg #58169',
+    charsPerPage: 2200,
+  },
 ];
 
 function stripGutenbergBoilerplate(raw) {
@@ -107,6 +129,15 @@ function stripGutenbergBoilerplate(raw) {
   // Remove common Projekt-DE attribution lines at top
   text = text.replace(/Produced by[^\n]*\n/gi, '');
   text = text.replace(/This book content was graciously contributed[\s\S]*?erreichbar\.\s*/gi, '');
+  // Clean known Projekt-DE OCR artifacts & missing punctuation spaces
+  text = text
+    .replace(/PhÄnomenologie/g, 'Phänomenologie')
+    .replace(/ErÖrterungen/g, 'Erörterungen')
+    .replace(/([a-zäöüß])Ä([a-zäöüß])/g, '$1ä$2')
+    .replace(/([a-zäöüß])Ö([a-zäöüß])/g, '$1ö$2')
+    .replace(/([a-zäöüß])Ü([a-zäöüß])/g, '$1ü$2')
+    .replace(/Unselbstständigkeitdes/g, 'Unselbstständigkeit des')
+    .replace(/;([A-Za-zÄÖÜäöüß])/g, '; $1');
   return text.trim();
 }
 

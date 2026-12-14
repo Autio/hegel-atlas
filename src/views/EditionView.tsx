@@ -231,6 +231,25 @@ export const EditionView: React.FC = () => {
           </button>
         </section>
       </div>
+
+      {/* Colophon, Sources & Attribution */}
+      <section className="atlas-card" style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+        <h2 style={{ fontSize: '1.2rem', margin: 0 }}>
+          {t('Kolophon, Quellen & Lizenzen', 'Colophon, Sources & Licenses')}
+        </h2>
+        <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--ink-secondary)', lineHeight: 1.65 }}>
+          {t(
+            'Alle Volltext-Ausgaben (9 Bände · 4.268 Seiten · 1.261.034 Wörter) stammen aus gemeinfreien historischen Ausgaben über Project Gutenberg und Projekt-DE (G. W. F. Hegel 1807–1832; englische Übersetzungen von William Wallace 1892/1894 und E. S. Haldane 1892–1896). Die parallelen englischen Kurzübertragungen im kuratierten Atlas-Modus sind eigenständige Übertragungen von Hegel Atlas.',
+            'All 9 unabridged full-text volumes (4,268 pages · 1,261,034 words) are ingested from public-domain editions via Project Gutenberg and Projekt-DE (G. W. F. Hegel 1807–1832; historical English translations by William Wallace 1892/1894 and E. S. Haldane 1892–1896). Curated parallel English renderings are original Hegel Atlas translations.'
+          )}
+        </p>
+        <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--ink-muted)', lineHeight: 1.6 }}>
+          {t(
+            'Typographie: Literata, Old Standard TT, UnifrakturMaguntia, Atkinson Hyperlegible Next, Source Sans 3 und IBM Plex Mono (SIL OFL 1.1). Inspiriert von der philologischen Ästhetik von Kant Atlas (unabhängiges Open-Source-Projekt).',
+            'Typography: Literata, Old Standard TT, UnifrakturMaguntia, Atkinson Hyperlegible Next, Source Sans 3, and IBM Plex Mono (SIL OFL 1.1). Inspired by the scholarly craft of Kant Atlas (independent open-source project).'
+          )}
+        </p>
+      </section>
     </main>
   );
 };

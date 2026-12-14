@@ -110,18 +110,33 @@ export const FullCorpusReaderView: React.FC = () => {
 
   const renderText = (raw: string, isGerman: boolean) => {
     const txt = isGerman && profile === 'historisch' ? toHistoricalFrakturText(raw) : raw;
-    if (!fullVolumeHighlight || fullVolumeHighlight.length < 2) return txt;
-    const escaped = fullVolumeHighlight.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const parts = txt.split(new RegExp(`(${escaped})`, 'gi'));
-    return parts.map((part, idx) =>
-      idx % 2 === 1 ? (
-        <mark key={idx} style={{ background: 'var(--hl-gold)', color: 'inherit', borderRadius: '2px', padding: '0 0.1rem' }}>
-          {part}
-        </mark>
-      ) : (
-        part
-      )
-    );
+    // Convert Project Gutenberg _italic_ spans into real <em> tags, and highlight search matches inside
+    const italicParts = txt.split(/(_[^_]+_)/g);
+
+    const renderWithHighlight = (segment: string, keyPrefix: string) => {
+      if (!fullVolumeHighlight || fullVolumeHighlight.length < 2) return segment;
+      const escaped = fullVolumeHighlight.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const parts = segment.split(new RegExp(`(${escaped})`, 'gi'));
+      return parts.map((part, idx) =>
+        idx % 2 === 1 ? (
+          <mark
+            key={`${keyPrefix}-m-${idx}`}
+            style={{ background: 'var(--hl-gold)', color: 'inherit', borderRadius: '2px', padding: '0 0.1rem' }}
+          >
+            {part}
+          </mark>
+        ) : (
+          part
+        )
+      );
+    };
+
+    return italicParts.map((chunk, i) => {
+      if (chunk.startsWith('_') && chunk.endsWith('_') && chunk.length > 2) {
+        return <em key={`em-${i}`}>{renderWithHighlight(chunk.slice(1, -1), `em-${i}`)}</em>;
+      }
+      return <React.Fragment key={`tx-${i}`}>{renderWithHighlight(chunk, `tx-${i}`)}</React.Fragment>;
+    });
   };
 
   const copyCitation = async (paraText: string, startLine: number) => {

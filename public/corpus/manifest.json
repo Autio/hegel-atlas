@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T11:25:45.502Z",
-  "totalVolumes": 7,
-  "totalPages": 3243,
-  "totalWords": 912421,
+  "generatedAt": "2026-12-14T11:37:10.816Z",
+  "totalVolumes": 9,
+  "totalPages": 4268,
+  "totalWords": 1261034,
   "volumes": [
     {
       "id": "phg-1807-de",
@@ -13,7 +13,7 @@
       "lang": "de",
       "editionRef": "Erstausgabe 1807 · Project Gutenberg #6698",
       "pageCount": 642,
-      "wordCount": 173540,
+      "wordCount": 173546,
       "chapterCount": 75
     },
     {
@@ -87,6 +87,30 @@
       "pageCount": 539,
       "wordCount": 167878,
       "chapterCount": 70
+    },
+    {
+      "id": "vgp-2-en",
+      "siglum": "VGP II (EN)",
+      "titleDe": "Lectures on the History of Philosophy · Vol. 2 (Haldane)",
+      "titleEn": "Lectures on the History of Philosophy · Vol. 2 (trans. Haldane)",
+      "year": 1894,
+      "lang": "en",
+      "editionRef": "History of Philosophy Vol. 2 (Haldane 1894) · Project Gutenberg #51636",
+      "pageCount": 428,
+      "wordCount": 156430,
+      "chapterCount": 38
+    },
+    {
+      "id": "vgp-3-en",
+      "siglum": "VGP III (EN)",
+      "titleDe": "Lectures on the History of Philosophy · Vol. 3 (Haldane)",
+      "titleEn": "Lectures on the History of Philosophy · Vol. 3 (trans. Haldane)",
+      "year": 1896,
+      "lang": "en",
+      "editionRef": "History of Philosophy Vol. 3 (Haldane 1896) · Project Gutenberg #58169",
+      "pageCount": 597,
+      "wordCount": 192177,
+      "chapterCount": 122
     }
   ]
 }

@@ -162,6 +162,14 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     return () => window.clearTimeout(id);
   }, [toast]);
 
+  // Privacy-first, cookie-free visitor count ping when deployed on Cloudflare Worker
+  useEffect(() => {
+    if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+      return;
+    }
+    fetch('/api/hit', { method: 'POST' }).catch(() => {});
+  }, []);
+
   // Apply typography profile & html lang
   useEffect(() => {
     document.documentElement.dataset.profile = profile;

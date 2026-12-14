@@ -161,11 +161,13 @@ export async function searchFullCorpus(
             page: pg.page,
             chapter: pg.chapter,
             startLine: para.startLine,
-            kwicLeft: (leftStart > 0 ? '…' : '') + para.text.slice(leftStart, idx),
-            kwicMatch: actualMatch,
-            kwicRight:
+            kwicLeft:
+              ((leftStart > 0 ? '…' : '') + para.text.slice(leftStart, idx)).replace(/_/g, ''),
+            kwicMatch: actualMatch.replace(/_/g, ''),
+            kwicRight: (
               para.text.slice(idx + actualMatch.length, rightEnd) +
-              (rightEnd < para.text.length ? '…' : ''),
+              (rightEnd < para.text.length ? '…' : '')
+            ).replace(/_/g, ''),
             paragraph: para.text,
           });
         } else {

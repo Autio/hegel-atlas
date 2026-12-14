@@ -12,7 +12,8 @@ import { useAtlas } from '../context/AtlasContext';
 import type { HegelPeriod, SearchQueryOptions, TextLayer } from '../types/hegel';
 
 export const SearchView: React.FC = () => {
-  const { searchInitialQuery, openPassage, openInSplitPane, openFullVolumePage, t } = useAtlas();
+  const { uiLang, searchInitialQuery, openPassage, openInSplitPane, openFullVolumePage, t } = useAtlas();
+  const fmtNum = (n: number) => n.toLocaleString(uiLang === 'de' ? 'de-DE' : 'en-US');
   const [searchScope, setSearchScope] = useState<'full' | 'curated'>('full');
   const [opts, setOpts] = useState<SearchQueryOptions>(() =>
     defaultSearchOptions(searchInitialQuery || 'Aufheben')
@@ -252,8 +253,8 @@ export const SearchView: React.FC = () => {
             >
               <Database size={14} />
               {t(
-                `Gesamtkorpus (${manifest ? `${manifest.totalPages.toLocaleString()} S. · ${manifest.totalWords.toLocaleString()} Wörter` : '7 Volltext-Bände'})`,
-                `Full Corpus (${manifest ? `${manifest.totalPages.toLocaleString()} pp. · ${manifest.totalWords.toLocaleString()} words` : '7 Complete Volumes'})`
+                `Gesamtkorpus (${manifest ? `${fmtNum(manifest.totalPages)} S. · ${fmtNum(manifest.totalWords)} Wörter` : '9 Volltext-Bände'})`,
+                `Full Corpus (${manifest ? `${fmtNum(manifest.totalPages)} pp. · ${fmtNum(manifest.totalWords)} words` : '9 Complete Volumes'})`
               )}
             </button>
             <button
@@ -313,10 +314,10 @@ export const SearchView: React.FC = () => {
               {searchScope === 'full' ? (
                 <span>
                   {fullSearching ? (
-                    t('Durchsuche 912.421 Wörter…', 'Searching 912,421 words…')
+                    t('Durchsuche 1,26 Mio. Wörter…', 'Searching 1.26M words…')
                   ) : (
                     <>
-                      <strong>{(fullResult?.totalOccurrences ?? 0).toLocaleString()}</strong>{' '}
+                      <strong>{fmtNum(fullResult?.totalOccurrences ?? 0)}</strong>{' '}
                       {t('Treffer im Gesamtkorpus', 'hits across full corpus')}
                       {fullResult?.truncated && ` (${t('erste 120 angezeigt', 'showing first 120')})`}
                     </>
@@ -367,16 +368,17 @@ export const SearchView: React.FC = () => {
                 className="atlas-card"
                 style={{ padding: '0.9rem 1.1rem', display: 'flex', flexDirection: 'column', gap: '0.45rem' }}
               >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.45rem' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.65rem' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', minWidth: 0, flexWrap: 'wrap' }}>
                     <span className="work-siglum">{hit.siglum}</span>
-                    <span className="omnibox-item-sub">
+                    <span className="omnibox-item-sub" style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
                       S. {hit.page}, Z. {hit.startLine} · {hit.chapter}
                     </span>
                   </div>
                   <button
                     type="button"
                     className="btn btn-sm btn-primary"
+                    style={{ flexShrink: 0, whiteSpace: 'nowrap' }}
                     onClick={() => openFullVolumePage(hit.volumeId, hit.page, opts.query)}
                   >
                     <BookOpen size={13} />
