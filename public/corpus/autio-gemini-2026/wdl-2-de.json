@@ -4,6 +4,25 @@
   "translators": "Petri Autio & Gemini",
   "year": 2026,
   "pages": {
+    "26": {
+      "page": 26,
+      "title": "Of the Concept in General — Immanent Refutation of Spinoza’s Substance",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Earlier, in the second book of the Objective Logic, we recalled that the philosophy which takes its stand on Substance and remains there is the system of Spinoza. Both the formal and material shortcomings of that system were pointed out there. Refuting it, however, is another matter. Regarding the refutation of any philosophical system, we must banish the crooked notion that a system should be exposed as utterly false, and that the true system stands merely opposed to the false one. From the context in which Spinoza’s system appears here, its genuine standpoint — and the answer to whether it is true or false — follows of itself. The relation of substantiality generated itself out of the nature of Essence; that relation, together with its systematic unfolding into a whole, is therefore a necessary standpoint upon which the Absolute places itself. Such a standpoint cannot be dismissed as mere opinion, an arbitrary private way of thinking, or a speculative aberration; on the contrary, speculation necessarily arrives at it along its path, and to that extent the system is completely true. Yet it is not the highest standpoint. Consequently, the system cannot be treated as simply false — as needing or admitting of bare refutation; what alone must be regarded as false in it is the claim that it is the highest standpoint. The true system therefore cannot stand merely in opposition to it, for what merely opposes it would itself be one-sided; rather, as the higher system, it must contain the subordinate one within itself."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 54",
+          "germanTerm": "Widerlegung eines philosophischen Systems (Spinoza)",
+          "rendering2026": "immanent refutation of a philosophical system (Spinoza)",
+          "rationale": "Hegel’s golden rule of philosophical criticism: you never refute a great philosopher like Spinoza from the outside by calling him ‘false’; you enter his standpoint, show its necessity, and sublate it into a higher, freer category (the Concept)."
+        }
+      ]
+    },
     "347": {
       "page": 347,
       "title": "Chapter 3: The Absolute Idea — Opening: Imperishable Life & Self-Knowing Truth",

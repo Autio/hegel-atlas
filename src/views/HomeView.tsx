@@ -81,7 +81,7 @@ export const HomeView: React.FC = () => {
         <div className="hero-quick-chips">
           {[
             { label: 'GW 9:109', action: () => openPassage('phg-hk-1') },
-            { label: 'Autio–Gemini 2026', action: () => navigate('synoptic', 'autio-gemini-2026') },
+            { label: 'Autio–Gemini 2026', action: () => navigate('autio-gemini') },
             { label: 'WdL 1812 / 1832', action: () => navigate('synoptic', 'wdl-1812-1832') },
             { label: 'Kant ↔ Hegel', action: () => navigate('synoptic', 'kant-hegel') },
             { label: 'Enz § 88 Z', action: () => openPassage('enz-88-z') },
@@ -195,9 +195,9 @@ export const HomeView: React.FC = () => {
             <button
               type="button"
               className="feature-card"
-              onClick={() => openFullVolumePage('wdl-1-de', 71)}
+              onClick={() => navigate('autio-gemini')}
             >
-              <span className="card-meta-mono">{t('31 Seiten · 47 Anmerkungen', '31 Pages · 47 Translator Notes')}</span>
+              <span className="card-meta-mono">{t('39 Seiten · 59 Anmerkungen', '39 Pages · 59 Translator Notes')}</span>
               <h3>Autio–Gemini (2026)</h3>
               <p>{t('Neue kommentierte Übersetzung: WdL I–II & PhG (DE ↔ EN).', 'New annotated translation: Logic I–II & Phenomenology (DE ↔ EN).')}</p>
             </button>

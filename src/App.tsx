@@ -8,6 +8,9 @@ const ReaderView = lazy(() => import('./views/ReaderView').then((m) => ({ defaul
 const FullCorpusReaderView = lazy(() =>
   import('./views/FullCorpusReaderView').then((m) => ({ default: m.FullCorpusReaderView }))
 );
+const AutioGeminiView = lazy(() =>
+  import('./views/AutioGeminiView').then((m) => ({ default: m.AutioGeminiView }))
+);
 const SynopticView = lazy(() => import('./views/SynopticView').then((m) => ({ default: m.SynopticView })));
 const SystemAtlasView = lazy(() =>
   import('./views/SystemAtlasView').then((m) => ({ default: m.SystemAtlasView }))
@@ -36,6 +39,7 @@ const AtlasShell: React.FC = () => {
         {view === 'home' && <HomeView />}
         {view === 'reader' && <ReaderView />}
         {view === 'volumes' && <FullCorpusReaderView />}
+        {view === 'autio-gemini' && <AutioGeminiView />}
         {view === 'synoptic' && <SynopticView />}
         {view === 'system' && <SystemAtlasView />}
         {view === 'timeline' && <TimelineView />}

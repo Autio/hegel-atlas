@@ -4,6 +4,79 @@
   "translators": "Petri Autio & Gemini",
   "year": 2026,
   "pages": {
+    "5": {
+      "page": 5,
+      "title": "Preface to the First Edition (1812) — A Temple Without a Holy of Holies",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "The exoteric doctrine of Kantian philosophy — that the understanding may not soar beyond experience, lest cognition turn into theoretical reason spinning nothing but chimeras — supplied a scientific justification for renouncing speculative thought. This popular doctrine was eagerly seconded by the clamor of modern pedagogy and the pressures of the times, which fix all eyes on immediate utility: just as experience comes first in knowledge, so in public and private life theoretical insight is deemed downright harmful, while practice and pragmatic training alone count as essential. With science and common sense thus working hand in hand to bring about the downfall of metaphysics, the strange spectacle seemed to arise of a cultivated people without metaphysics — like a temple richly adorned in every other respect, yet lacking a Holy of Holies. Theology, once the guardian of speculative mysteries and of a metaphysics (however dependent), had traded that science away for feelings, popular practicality, and historical erudition. Corresponding to this shift, those solitary figures elsewhere who were set apart by their people so that contemplation of the eternal and a life devoted solely to it might endure — not for utility, but for blessing — likewise vanished: a disappearance that in another context is essentially the same phenomenon. Thus, once these shadows — the colorless occupation of inward-turned spirit with itself — were driven away, existence seemed transformed into the cheerful world of flowers, among which, as everyone knows, there are no black ones."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 48",
+          "germanTerm": "Tempel ohne Allerheiligstes",
+          "rendering2026": "a temple richly adorned … yet lacking a Holy of Holies",
+          "rationale": "Hegel’s most famous opening indictment of post-Kantian empiricism and utilitarianism: stripping metaphysics from modern culture leaves dazzling surface ornament with an empty sanctuary."
+        },
+        {
+          "marker": "AG 49",
+          "germanTerm": "die heitere Welt der Blumen, unter denen es bekanntlich keine schwarze giebt",
+          "rendering2026": "the cheerful world of flowers, among which, as everyone knows, there are no black ones",
+          "rationale": "Biting Hegelian irony: an Enlightenment world purged of ‘dark’ speculative reflection becomes superficially pleasant yet philosophically shallow."
+        }
+      ]
+    },
+    "30": {
+      "page": 30,
+      "title": "Introduction: Logic as the Exposition of God Before the Creation of Nature",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "The concept of pure science and its deduction are therefore presupposed in the present treatise insofar as the Phenomenology of Spirit is nothing other than that very deduction. Absolute knowing is the truth of every shape of consciousness because, as that journey demonstrated, solely in absolute knowing has the rift between the object and self-certainty completely dissolved, so that truth has become equal to this certainty and certainty equal to truth."
+        },
+        {
+          "startLine": 10,
+          "kind": "p",
+          "en": "Pure science thus presupposes liberation from the opposition of consciousness. It contains thought insofar as thought is equally the thing itself (die Sache an sich selbst), or the thing itself insofar as it is equally pure thought. As science, truth is pure self-developing self-consciousness and possesses the shape of the Self: what exists in and for itself is comprehended Concept, while the Concept as such is what exists in and for itself. This objective thinking is accordingly the content of pure science. So far is Logic from being merely formal, or lacking the matter needed for genuine knowledge, that its content alone is the absolute truth — or, if one still wishes to use the word ‘matter’, the genuine matter: a matter to which form is nothing external, since this matter is pure thought and hence absolute form itself. Logic must therefore be grasped as the system of pure reason, as the realm of pure thought. This realm is truth as it is unveiled, in and for itself. One may accordingly say that its content is the exposition of God as he is in his eternal essence before the creation of nature and of a finite spirit."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 50",
+          "germanTerm": "die Darstellung Gottes … vor der Erschaffung der Natur",
+          "rendering2026": "the exposition of God … before the creation of nature",
+          "rationale": "One of the most debated sentences in Hegel’s oeuvre: rather than literal pre-cosmic theology, Hegel uses a bold metaphor to say that Logic exhibits the pure, presuppositionless intelligibility-structure of all reality prior to spatial nature and historical mind."
+        }
+      ]
+    },
+    "43": {
+      "page": 43,
+      "title": "Introduction: The System of Logic as the Realm of Shadows",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Logic must indeed be studied first as something one grasps and understands, yet whose scope, depth, and wider significance are initially missed. Only out of deeper familiarity with the other sciences does the logical rise for subjective spirit not as a merely abstract universal, but as the universal encompassing the wealth of the particular. Just as the same moral maxim on the lips of a youth — who understands it quite accurately — lacks the weight and range it carries in the mind of a life-seasoned adult, for whom the full power of its content rings through, so the logical wins its true estimation only when it becomes the result of the experience of the sciences: it then stands before spirit not as one special branch of knowledge alongside other materials, but as the essence of all that other content."
+        },
+        {
+          "startLine": 17,
+          "kind": "p",
+          "en": "Even though the logical is not yet present to spirit with this full conscious power at the outset of study, spirit nonetheless receives through it the strength that guides it into all truth. The system of Logic is the realm of shadows — the world of simple essentialities, freed from every sensuous concretion. The study of this science, dwelling and laboring within this realm of shadows, is the absolute cultivation and discipline of consciousness. Here consciousness conducts a business far removed from sensuous intuitions and aims, from feelings, and from the merely opined world of representation. Viewed negatively, this discipline consists in warding off the contingency of argumentative reasoning and the caprice of letting this or the opposite rationale occur to one and pass muster."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 51",
+          "germanTerm": "das Reich der Schatten",
+          "rendering2026": "the realm of shadows",
+          "rationale": "Logic strips concepts of sensory flesh so we can inspect their pure skeletal structure; Hegel calls laboring in this austere ‘shadow-realm’ the ultimate intellectual training (Zucht)."
+        }
+      ]
+    },
     "52": {
       "page": 52,
       "title": "Book One: Doctrine of Being — With What Must the Beginning of Science Be Made?",
@@ -447,6 +520,56 @@
           "germanTerm": "Idealität / das Ideelle",
           "rendering2026": "ideality / the ideal (as non-self-subsistent moment)",
           "rationale": "Essential for understanding Hegelian ‘idealism’: calling finite things ‘ideal’ does not mean they are figments inside a mind (subjective idealism), but that they lack self-sufficient independence apart from the whole."
+        }
+      ]
+    },
+    "500": {
+      "page": 500,
+      "title": "Book Two: The Doctrine of Essence — Essence Is Timelessly Past Being (gewesen)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "With this, Being in general — and the immediacy of distinct determinacies equally with being-in-itself — has vanished, and unity is now Being as immediate presupposed totality: it holds this simple self-relation solely through sublating that presupposition, so that its original independence and self-identity exist only as the resulting infinite coming-together with itself. Being is thus determined as Essence — Being that, through the sublation of Being, is simple Being with itself."
+        },
+        {
+          "startLine": 11,
+          "kind": "heading",
+          "en": "Book Two. The Doctrine of Essence."
+        },
+        {
+          "startLine": 12,
+          "kind": "p",
+          "en": "The truth of Being is Essence."
+        },
+        {
+          "startLine": 13,
+          "kind": "p",
+          "en": "Being is the immediate. When knowing seeks to grasp what is true — what Being is in and for itself — it does not halt at the immediate and its determinations, but penetrates right through it, supposing that behind this Being lies something other than Being itself, and that this background constitutes the truth of Being. This cognition is mediated knowing: it does not find itself immediately within Essence, but starts from something other — Being — and must traverse a preliminary path, going beyond Being or rather entering into it. Only when knowing inwardizes (erinnert) itself out of immediate Being does it discover Essence through that mediation. The German language has preserved Essence (Wesen) inside the past participle of the verb ‘to be’ (Sein → gewesen): for Essence is past Being — yet timelessly past Being."
+        },
+        {
+          "startLine": 28,
+          "kind": "p",
+          "en": "Pictured as a path of knowing, this beginning from Being and advance that sublates it to reach Essence as something mediated appears to be an activity of cognition external to Being and foreign to Being’s own nature."
+        },
+        {
+          "startLine": 33,
+          "kind": "p",
+          "en": "Yet this course is the movement of Being itself. Being proved through its own nature to turn inward (sich erinnert), and through this going-into-itself it becomes Essence."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 52",
+          "germanTerm": "Wesen … gewesen (zeitlos vergangene Seyn)",
+          "rendering2026": "Essence (Wesen) … past participle gewesen (timelessly past Being)",
+          "rationale": "Hegel’s untranslatable etymological gem: German gewesen (‘been’) preserves the stem of Wesen (‘essence’). Essence is not an earlier historical epoch, but Being logically ‘recollected’ into its inner ground."
+        },
+        {
+          "marker": "AG 53",
+          "germanTerm": "einfaches Seyn mit [OCR: nnt] sich",
+          "rendering2026": "simple Being with itself (textual emendation)",
+          "rationale": "Critical apparatus note: The Projekt-DE source prints an OCR typo ‘nnt sich’; Hegel’s text reads ‘mit sich’."
         }
       ]
     },

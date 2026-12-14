@@ -4,6 +4,50 @@
   "translators": "Petri Autio & Gemini",
   "year": 2026,
   "pages": {
+    "7": {
+      "page": 7,
+      "title": "Preface: Bud, Blossom, and Fruit — Organic Unity of Philosophical Systems",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Defining the relation a philosophical work imagines itself to hold toward other efforts on the same subject likewise drags in an extraneous concern and obscures what truly matters in the cognition of truth. As rigidly as ordinary opinion fixes the contrast between true and false, it expects either agreement or contradiction toward an existing philosophical system, seeing in any account of one solely the one or the other. It fails to grasp the diversity of philosophical systems as the progressive unfolding of truth, seeing in diversity nothing but contradiction. The bud vanishes in the bursting-forth of the blossom, and one might say that the former is refuted by the latter; likewise the fruit declares the blossom to be a false existence of the plant, stepping into its place as the plant’s truth. These forms not only differ; they displace one another as mutually incompatible. Yet their fluid nature simultaneously makes them moments of an organic unity in which they not only do not conflict, but one is just as necessary as the other — and this equal necessity alone constitutes the life of the whole. Contradiction against a philosophical system, however, usually neither understands itself in this way, nor does the apprehending consciousness generally know how to free it from one-sidedness and recognize mutually necessary moments inside what looks like strife and antagonism."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 55",
+          "germanTerm": "Die Knospe verschwindet in dem Hervorbrechen der Blüte",
+          "rendering2026": "The bud vanishes in the bursting-forth of the blossom",
+          "rationale": "Hegel’s most accessible illustration of Aufhebung: earlier stages of thought (or philosophical systems in history) are neither simply ‘true forever’ nor ‘refuted garbage’, but living organic moments necessary for the whole."
+        }
+      ]
+    },
+    "19": {
+      "page": 19,
+      "title": "Preface: The Night in Which All Cows Are Black",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Meanwhile he proclaims this monotony and abstract universality to be the Absolute, assuring us that dissatisfaction with it merely proves an inability to seize and hold fast to the absolute standpoint. Just as once the bare possibility of picturing something differently sufficed to refute a representation — while that same empty possibility, the abstract thought, claimed the entire positive value of real cognition — so here we see all value attributed to the general Idea in this form of non-actuality, while dissolving what is distinct and determinate, or rather hurling it undeveloped and unjustified into the abyss of emptiness, passes for the speculative way of viewing things. Considering any determinate existence as it is ‘in the Absolute’ consists here in nothing more than saying that although we just spoke of it as a something, inside the Absolute — the bare A = A — nothing of the kind exists, for there all is one. Pitting this single piece of knowledge — that in the Absolute everything is the same — against differentiating, fulfilled cognition (or cognition seeking and demanding fulfillment), or passing off one’s Absolute as the night in which, as the saying goes, all cows are black: that is the naivety of emptiness in cognition. The formalism that modern philosophy denounced and scorned, yet regenerated within itself, will not vanish from science — even once its inadequacy is widely felt — until cognition of absolute actuality grows completely clear about its own nature. Insofar as a general preview facilitates grasping an actual exposition, it is useful to sketch its rough contours here, while simultaneously clearing away certain habitual forms that obstruct philosophical cognition."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 56",
+          "germanTerm": "die Nacht … worin alle Kühe schwarz sind",
+          "rendering2026": "the night in which, as the saying goes, all cows are black",
+          "rationale": "Hegel’s famous break with his former Tübingen roommate Schelling (and Schelling’s followers): an Absolute that erases all determinate differences into a blank ‘A = A’ explains nothing."
+        },
+        {
+          "marker": "AG 57",
+          "germanTerm": "Naivität der Leere an Erkenntnis",
+          "rendering2026": "the naivety of emptiness in cognition",
+          "rationale": "A razor-sharp dismissal of mystical or formalist shortcuts that confuse vacuous uniformity with philosophical profundity."
+        }
+      ]
+    },
     "22": {
       "page": 22,
       "title": "Preface: The True is the Whole — The Absolute as Result",
@@ -51,6 +95,31 @@
           "germanTerm": "Dieses Verweilen ist die Zauberkraft, die es in das Sein umkehrt",
           "rendering2026": "This tarrying is the magical power that converts the negative back into Being",
           "rationale": "Verweilen (‘tarrying’, ‘lingering’, ‘dwelling with’) captures the patience of determinate negation: refusing to brush past failure or contradiction until its hidden conceptual truth emerges."
+        }
+      ]
+    },
+    "65": {
+      "page": 65,
+      "title": "Introduction: The Pathway of Doubt and Despair (Weg der Verzweiflung)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Natural consciousness will prove itself to be merely the concept of knowledge, not real knowledge. Yet because it immediately takes itself to be real knowledge, this path carries a negative meaning for it, and what is in truth the realization of the Concept counts for it rather as the loss of itself — for along this road it loses its truth. The road may therefore be regarded as the pathway of doubt, or more accurately as the pathway of despair (Weg der Verzweiflung). For what happens on it is not what is ordinarily called doubting — a brief rattling of this or that supposed truth followed by a neat vanishing of doubt and a return to that same truth, leaving everything just as before. Rather, it is conscious insight into the untruth of appearing knowledge, for which the most real thing is in truth merely the unrealized Concept. This thoroughgoing, self-completing skepticism is therefore also not what earnest zeal for truth and science fancies it has equipped itself with — namely, the resolve in science not to surrender on authority to the thoughts of others, but to examine everything oneself and follow only one’s own conviction, or better still, to produce everything oneself and hold only one’s own deed as true. The series of shapes that consciousness traverses along this path is rather the detailed history of the cultivation (Bildung) of consciousness itself to science. That mere resolve pictures cultivation as finished and settled in a single stroke; this pathway, against that untruth, is the actual carrying-out. Following one’s own conviction is certainly more than submitting to authority; yet swapping opinion held on authority for opinion held on personal conviction does not necessarily alter its content or replace error with truth. Remaining trapped in the system of opinion and prejudice on others’ authority or on one’s own conviction differs solely by the vanity attending the latter. Skepticism directed across the entire range of appearing consciousness, by contrast, first renders Spirit capable of testing what truth is — by bringing about a despair over all so-called natural representations, thoughts, and opinions (regardless of whether one calls them one’s own or another’s), with which a consciousness that marches straight into testing is still packed and saddled, and thereby rendered genuinely incapable of what it sets out to do."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 58",
+          "germanTerm": "Weg des Zweifels … Weg der Verzweiflung",
+          "rendering2026": "pathway of doubt … pathway of despair",
+          "rationale": "German links Zweifel (‘doubt’, literally ‘two-fold/split’) directly to Verzweiflung (‘despair’, utter breakdown of certainty). Unlike Descartes’s cozy armchair method of doubt, phenomenological despair shatters a worldview from within."
+        },
+        {
+          "marker": "AG 59",
+          "germanTerm": "Eitelkeit (der eigenen Überzeugung)",
+          "rendering2026": "vanity (of mere personal conviction)",
+          "rationale": "A timeless observation: replacing external authority with unexamined ‘do your own research’ conviction often changes nothing about the truth-value — it merely adds egoistic vanity."
         }
       ]
     },

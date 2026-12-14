@@ -357,6 +357,7 @@ export const AtlasProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       } else if (
         seg === 'home' ||
         seg === 'reader' ||
+        seg === 'autio-gemini' ||
         seg === 'synoptic' ||
         seg === 'system' ||
         seg === 'timeline' ||

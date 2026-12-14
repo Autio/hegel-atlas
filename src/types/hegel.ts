@@ -11,6 +11,7 @@ export type RouteView =
   | 'home'
   | 'reader'
   | 'volumes'
+  | 'autio-gemini'
   | 'synoptic'
   | 'system'
   | 'timeline'

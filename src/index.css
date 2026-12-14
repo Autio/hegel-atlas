@@ -1389,6 +1389,36 @@ dialog.atlas-dialog::backdrop {
   }
 }
 
+/* ==================== PRINT / PDF MONOGRAPH STYLESHEET ==================== */
+@media print {
+  .topbar,
+  .reader-subtoolbar,
+  .tab-bar,
+  .reader-sidebar,
+  .sentence-action-bar,
+  .toast-banner,
+  .reader-canvas-watermark,
+  .btn {
+    display: none !important;
+  }
+
+  body,
+  .reader-canvas,
+  .reader-sheet,
+  .atlas-card {
+    background: #ffffff !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+
+  .reader-sheet {
+    max-width: 100% !important;
+    page-break-inside: avoid;
+  }
+}
+
 /* ==================== PRINT & REDUCED MOTION ==================== */
 @media (prefers-reduced-motion: reduce) {
   *,
