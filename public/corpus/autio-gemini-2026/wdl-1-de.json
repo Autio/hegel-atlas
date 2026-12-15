@@ -29,6 +29,31 @@
         }
       ]
     },
+    "12": {
+      "page": 12,
+      "title": "Preface to the Second Edition (Nov. 1831) — Thought-Forms Deposited in Language",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "The forms of thought are first set out and deposited in human language; in our times one cannot remind oneself often enough that what distinguishes the human being from the animal is thinking. Into everything that becomes inward to a human being — into representation generally, into everything he makes his own — language has penetrated; and whatever he turns into language and utters within it contains, veiled, mixed, or worked out explicitly, a logical category. So natural is the logical to him — or rather, it is his very own peculiar nature. Yet if one contrasts nature as the physical with the spiritual, one would have to say that the logical is rather the supernatural element penetrating every natural behavior of humanity — feeling, intuiting, desiring, need, drive — and thereby making it human at all, turning it into representations and purposes. A language enjoys a decisive advantage when it possesses a wealth of logical expressions — distinct, dedicated terms for the determinations of thought themselves. Even more important is when thought-determinations are elevated in a language into nouns and verbs, stamped into objective form. German holds many advantages over other modern languages here; some of its words even exhibit the further quirk of carrying not merely different meanings, but opposite ones, so that one cannot fail to recognize a speculative spirit in the language itself. It delights thought to encounter such words and discover the union of opposites — a result of speculation absurd to bare understanding — already naively archived in the lexicon as a single word of opposed senses. Philosophy therefore needs no artificial jargon; foreign terms that have already earned citizenship through usage may certainly be kept, and affected purism is least in place where everything turns on the matter itself."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 66",
+          "germanTerm": "Die Denkformen sind zunächst in der Sprache … niedergelegt",
+          "rendering2026": "The forms of thought are first set out and deposited in human language",
+          "rationale": "Written in Berlin in November 1831 — just seven days before Hegel’s sudden death on November 14, 1831 — this Preface is Hegel’s final philosophical testament, highlighting how everyday language already embeds logical categories."
+        },
+        {
+          "marker": "AG 67",
+          "germanTerm": "ein spekulativer Geist der Sprache",
+          "rendering2026": "a speculative spirit in the language itself",
+          "rationale": "Refers to German ‘auto-antonyms’ like aufheben (cancel / preserve), Urteil (judgment / Ur-teilung = original division), and Sinn (bodily sense / conceptual meaning)."
+        }
+      ]
+    },
     "30": {
       "page": 30,
       "title": "Introduction: Logic as the Exposition of God Before the Creation of Nature",

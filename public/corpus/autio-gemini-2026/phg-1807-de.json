@@ -98,6 +98,25 @@
         }
       ]
     },
+    "57": {
+      "page": 57,
+      "title": "Preface: The Speculative Proposition & Its Counter-Thrust (Gegenstoß)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Insofar as such argumentative thinking has a content — whether of representations, thoughts, or a mixture of both — it displays another side that obstructs genuine comprehension. The remarkable nature of this obstacle is tightly bound up with the very essence of the Idea, expressing how the Idea appears as the movement of thinking apprehension. Just as in its negative conduct argumentative thought was itself the Self into which the content dissolved, so in its positive knowing the Self is a pictured Subject to which content attaches externally as accident and predicate. This subject serves as the fixed floor to which predicates are fastened and across which thought runs back and forth. Conceptual thinking behaves altogether differently. Because the Concept is the object’s own Self presenting itself as its becoming, it is no motionless subject passively bearing accidents, but the self-moving Concept that draws its determinations back into itself. Within this movement that motionless subject itself perishes; it enters into the differences and content and constitutes the determinacy — the differentiated content and its movement — instead of standing aloof opposite it. The solid ground that argumentative reasoning relies on in a fixed subject therefore gives way beneath it, and only this movement itself remains as the object. The subject fulfilling its content ceases to extend beyond it and cannot gather further random predicates. The content is consequently no longer a predicate of the subject, but is the substance — the essence and Concept of what is being discussed. Representational thought, whose nature is to run smoothly along accidents and predicates (and rightly so, when they are nothing more than accidents), is checked in its stride the moment what wears the grammatical shape of a predicate turns out to be the substance itself. It suffers, so to speak, a counter-thrust (Gegenstoß). Starting from the subject as though it stayed fixed underneath, it discovers — because the predicate is actually the substance — that the subject has passed over into the predicate and been sublated; and since what looked like a predicate has grown into the entire independent mass, thought can no longer roam freely, arrested by this weight."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 63",
+          "germanTerm": "Gegenstoß",
+          "rendering2026": "counter-thrust / recoil",
+          "rationale": "Hegel’s classic account of why reading Hegel feels disorienting: in a speculative proposition like ‘God is Being’ or ‘The Actual is the Rational’, the predicate absorbs the subject and throws the reader backward into a rhythmic re-reading."
+        }
+      ]
+    },
     "65": {
       "page": 65,
       "title": "Introduction: The Pathway of Doubt and Despair (Weg der Verzweiflung)",
@@ -150,6 +169,25 @@
           "germanTerm": "schal geworden",
           "rendering2026": "gone stale",
           "rationale": "Schal evokes flat beer or stale bread — a deliberately earthy, ironic contrast to sense-certainty’s boast of being the richest, freshest knowledge."
+        }
+      ]
+    },
+    "127": {
+      "page": 127,
+      "title": "Force and Understanding: The Inverted World (Die verkehrte Welt)",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "Through this principle, the first supersensible world — the tranquil realm of laws, the immediate copy of the perceived world — is inverted into its opposite. Law was previously what remained self-same, together with its differences; now, however, it is posited that both are rather the opposite of themselves: what is self-like repels itself from itself, and what is unlike posits itself as self-like. In truth, solely through this determination is difference truly inner difference — difference in itself — since the like is unlike itself and the unlike is like itself. This second supersensible world is in this way the Inverted World (die verkehrte Welt); and indeed, since one side is already present in the first supersensible world, it is the inversion of that first one. The inner is thereby completed as appearance. For the first supersensible world was merely the immediate elevation of the perceived world into the universal element, leaving its necessary counterpart in the perceived world, which still retained for itself the principle of change and alteration. The first calm realm of laws lacked that principle of change — and gains it precisely as the Inverted World."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 64",
+          "germanTerm": "die verkehrte Welt",
+          "rendering2026": "the Inverted World",
+          "rationale": "Hegel’s playful yet rigorous thought-experiment (inspired by Ludwig Tieck’s 1798 play Die verkehrte Welt): a static Platonic/Newtonian ‘tranquil realm of laws’ cannot explain dynamic change until it internalizes polarity and self-inversion."
         }
       ]
     },
@@ -330,6 +368,25 @@
           "germanTerm": "Geschicklichkeit",
           "rendering2026": "mere local knack / technical skill",
           "rationale": "Contrasts narrow craft cleverness with philosophical Bildung (universal self-cultivation)."
+        }
+      ]
+    },
+    "160": {
+      "page": 160,
+      "title": "B. Freedom of Self-Consciousness: Stoicism — Free on the Throne or in Chains",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "This freedom of self-consciousness — known in the history of Spirit as Stoicism — holds its principle to be that consciousness is a thinking being, and that something holds essentiality, truth, and goodness for it solely insofar as consciousness relates to it as a thinking being. Its aim is to be free alike on the throne or in chains, amid every dependence of its particular existence, and to preserve that lifelessness which constantly withdraws out of the movement of existence — out of both acting and suffering — back into the simple essentiality of thought. Stubbornness (Eigensinn) is a freedom clinging to a singularity while remaining inside bondage; Stoicism, by contrast, is the freedom that always steps directly out of bondage back into the pure universality of thought. As a universal shape of World Spirit, it could emerge only in an age of universal fear and servitude — yet also of universal cultivation (Bildung) that had raised formative work all the way to thought."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 65",
+          "germanTerm": "wie auf dem Throne so in den Fesseln",
+          "rendering2026": "alike on the throne or in chains",
+          "rationale": "A direct allusion to the two emblematic Stoics of the Roman Empire: Emperor Marcus Aurelius (on the throne) and the former slave Epictetus (in chains). Hegel admires Stoicism’s inward dignity yet critiques its ‘lifelessness’ (Leblosigkeit) — it buys freedom by retreating from concrete reality."
         }
       ]
     },

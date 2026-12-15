@@ -1240,6 +1240,37 @@ export const ReaderView: React.FC = () => {
                         </button>
                       </div>
                     )}
+
+                    {/* Free External Historical Dictionaries (DWDS & Grimm Wörterbuchnetz) */}
+                    {freqReport.word && (
+                      <div style={{ marginTop: '0.55rem', paddingTop: '0.5rem', borderTop: '1px solid var(--border-subtle)', display: 'flex', flexWrap: 'wrap', gap: '0.4rem', fontSize: '0.74rem' }}>
+                        <span style={{ color: 'var(--ink-muted)' }}>{t('Wörterbücher:', 'Dictionaries:')}</span>
+                        <a
+                          href={`https://www.dwds.de/wb/${encodeURIComponent(freqReport.word)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{ color: 'var(--accent-prussian)', textDecoration: 'underline' }}
+                        >
+                          DWDS ↗
+                        </a>
+                        <a
+                          href={`https://www.woerterbuchnetz.de/DWB?lemid=${encodeURIComponent(freqReport.word)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{ color: 'var(--accent-prussian)', textDecoration: 'underline' }}
+                        >
+                          Grimm (DWB) ↗
+                        </a>
+                        <a
+                          href={`https://www.deutschestextarchiv.de/search/metadata?corpus=dta&q=${encodeURIComponent(freqReport.word)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{ color: 'var(--accent-prussian)', textDecoration: 'underline' }}
+                        >
+                          DTA ↗
+                        </a>
+                      </div>
+                    )}
                   </div>
 
                   {matchedLexiconEntry && (
