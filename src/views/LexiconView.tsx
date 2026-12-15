@@ -1,15 +1,22 @@
 import React, { useMemo, useState } from 'react';
-import { BookOpen, Search } from 'lucide-react';
+import { BookOpen, Database, Search } from 'lucide-react';
 import { LEXICON, LEXICON_BY_ID } from '../data/lexicon';
 import { PASSAGES_BY_ID, WORKS_BY_ID } from '../data/corpus';
 import { computeWordFrequency } from '../engines/searchEngine';
+import { loadCorpusManifest, searchFullCorpus } from '../engines/fullCorpusEngine';
 import { useAtlas } from '../context/AtlasContext';
 import type { LexiconEntry } from '../types/hegel';
 
 export const LexiconView: React.FC = () => {
-  const { selectedLexiconId, setSelectedLexiconId, openPassage, t } = useAtlas();
+  const { selectedLexiconId, setSelectedLexiconId, openPassage, navigate, t } = useAtlas();
   const [filter, setFilter] = useState('');
   const [category, setCategory] = useState<'all' | LexiconEntry['category']>('all');
+  const [fullScan, setFullScan] = useState<{
+    termId: string;
+    total: number;
+    rows: Array<{ id: string; siglum: string; count: number }>;
+  } | null>(null);
+  const [scanning, setScanning] = useState(false);
 
   const filtered = useMemo(() => {
     const q = filter.trim().toLowerCase();
@@ -33,6 +40,24 @@ export const LexiconView: React.FC = () => {
     [active]
   );
   const maxFreq = Math.max(1, ...freq.byWork.map((b) => b.count));
+
+  const runFullCorpusScan = async () => {
+    setScanning(true);
+    try {
+      const term = active.variants[0] ?? active.termDe.split(/[\s/]+/)[0];
+      const [manifest, res] = await Promise.all([
+        loadCorpusManifest(),
+        searchFullCorpus(term, { maxHits: 1 }),
+      ]);
+      const rows = manifest.volumes
+        .map((v) => ({ id: v.id, siglum: v.siglum, count: res.countsByVolume[v.id] ?? 0 }))
+        .filter((r) => r.count > 0)
+        .sort((a, b) => b.count - a.count);
+      setFullScan({ termId: active.id, total: res.totalOccurrences, rows });
+    } finally {
+      setScanning(false);
+    }
+  };
 
   return (
     <main className="synoptic-view">
@@ -166,25 +191,68 @@ export const LexiconView: React.FC = () => {
             </div>
 
             <div style={{ background: 'var(--bg-panel)', borderRadius: 'var(--radius-sm)', padding: '0.9rem', border: '1px solid var(--border-subtle)' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.55rem' }}>
-                <span className="division-label">{t('Häufigkeit nach Werk', 'Corpus Frequency by Work')}</span>
-                <span className="omnibox-item-sub">{freq.totalHits}×</span>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.55rem', gap: '0.4rem' }}>
+                <span className="division-label">
+                  {fullScan?.termId === active.id
+                    ? t('Volltext-Häufigkeit (1,93M)', 'Full-Corpus Frequency (1.93M)')
+                    : t('Häufigkeit nach Werk', 'Corpus Frequency by Work')}
+                </span>
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() => void runFullCorpusScan()}
+                  disabled={scanning}
+                >
+                  <Database size={12} />
+                  {scanning ? '…' : t('1,93M scannen', 'Scan 1.93M')}
+                </button>
               </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.3rem' }}>
-                {freq.byWork.map((row) => (
-                  <div key={row.workId} className="freq-bar-row">
-                    <span style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-secondary)' }}>
-                      {row.siglum}
-                    </span>
-                    <div className="freq-bar-track">
-                      <div className="freq-bar-fill" style={{ width: `${(row.count / maxFreq) * 100}%` }} />
-                    </div>
-                    <span style={{ fontFamily: 'var(--font-mono)', textAlign: 'end', color: 'var(--ink-muted)' }}>
-                      {row.count}
-                    </span>
+              {fullScan?.termId === active.id ? (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.32rem' }}>
+                  <div className="omnibox-item-sub" style={{ marginBottom: '0.2rem' }}>
+                    {fullScan.total.toLocaleString()} {t('Treffer im Gesamtkorpus', 'hits across 13 volumes')}
                   </div>
-                ))}
-              </div>
+                  {fullScan.rows.map((row) => {
+                    const maxFull = Math.max(1, fullScan.rows[0]?.count ?? 1);
+                    return (
+                      <button
+                        key={row.id}
+                        type="button"
+                        className="freq-bar-row"
+                        style={{ background: 'none', border: 'none', padding: 0, textAlign: 'start' }}
+                        onClick={() => navigate('search', active.variants[0] ?? active.termDe.split(/[\s/]+/)[0])}
+                        title={t('Im Gesamtkorpus suchen', 'Search in full corpus')}
+                      >
+                        <span style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-secondary)', fontSize: '0.7rem' }}>
+                          {row.siglum}
+                        </span>
+                        <div className="freq-bar-track">
+                          <div className="freq-bar-fill" style={{ width: `${(row.count / maxFull) * 100}%` }} />
+                        </div>
+                        <span style={{ fontFamily: 'var(--font-mono)', textAlign: 'end', color: 'var(--ink-muted)' }}>
+                          {row.count}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.3rem' }}>
+                  {freq.byWork.map((row) => (
+                    <div key={row.workId} className="freq-bar-row">
+                      <span style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-secondary)' }}>
+                        {row.siglum}
+                      </span>
+                      <div className="freq-bar-track">
+                        <div className="freq-bar-fill" style={{ width: `${(row.count / maxFreq) * 100}%` }} />
+                      </div>
+                      <span style={{ fontFamily: 'var(--font-mono)', textAlign: 'end', color: 'var(--ink-muted)' }}>
+                        {row.count}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
 

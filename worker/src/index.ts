@@ -12,9 +12,14 @@ interface Env {
   ASSETS: Fetcher;
   DB: D1Database;
   DAILY_SALT?: string;
+  GEMINI_API_KEY?: string;
+  MAX_DAILY_AI_TOKENS?: string;
+  MAX_IP_DAILY_ASKS?: string;
 }
 
 const MAX_NOTE_LEN = 1200;
+const DEFAULT_MAX_DAILY_TOKENS = 250_000; // ~$0.05/day ceiling on Gemini Flash
+const DEFAULT_MAX_IP_ASKS = 12;
 
 async function sha256Hex(input: string): Promise<string> {
   const bytes = new TextEncoder().encode(input);
@@ -152,6 +157,127 @@ export default {
         },
         201
       );
+    }
+
+    // 3. Free-tier Citation-Grounded AI Ask with hard daily token budget & per-IP rate limit
+    if (url.pathname === '/api/ask' && request.method === 'POST') {
+      if (!env.GEMINI_API_KEY) {
+        return json({ fallback: true, reason: 'Edge AI key not configured; use local retriever.' }, 503);
+      }
+
+      const day = new Date().toISOString().slice(0, 10);
+      const maxDailyTokens = parseInt(env.MAX_DAILY_AI_TOKENS ?? '', 10) || DEFAULT_MAX_DAILY_TOKENS;
+      const maxIpAsks = parseInt(env.MAX_IP_DAILY_ASKS ?? '', 10) || DEFAULT_MAX_IP_ASKS;
+
+      const budgetRow = await env.DB.prepare(
+        'SELECT tokens_used FROM daily_ai_budget WHERE day = ?'
+      )
+        .bind(day)
+        .first<{ tokens_used: number }>();
+
+      if ((budgetRow?.tokens_used ?? 0) >= maxDailyTokens) {
+        return json(
+          {
+            fallback: true,
+            reason: 'Daily free AI token budget reached. Falling back to instant local corpus synthesis.',
+          },
+          429
+        );
+      }
+
+      const ip = request.headers.get('cf-connecting-ip') ?? 'unknown';
+      const ipHash = await sha256Hex(`${day}:${env.DAILY_SALT ?? 'hegel-minerva'}:ask:${ip}`);
+      const ipRow = await env.DB.prepare(
+        'SELECT requests_count FROM daily_ai_ip_usage WHERE day = ? AND ip_hash = ?'
+      )
+        .bind(day, ipHash)
+        .first<{ requests_count: number }>();
+
+      if ((ipRow?.requests_count ?? 0) >= maxIpAsks) {
+        return json(
+          {
+            fallback: true,
+            reason: `Daily limit (${maxIpAsks} AI questions/day) reached. Local corpus search remains unlimited.`,
+          },
+          429
+        );
+      }
+
+      const body = (await request.json()) as {
+        question?: string;
+        lang?: 'de' | 'en';
+        mode?: 'auskunft' | 'eroerterung';
+        passages?: Array<{ index: number; citation: string; text: string }>;
+      };
+      const question = (body.question ?? '').trim().slice(0, 400);
+      const passages = (body.passages ?? []).slice(0, 5);
+      if (!question || passages.length === 0) {
+        return json({ error: 'Question and retrieved passages are required.' }, 400);
+      }
+
+      const systemPrompt =
+        body.lang === 'de'
+          ? 'Du bist der philologische Assistent von Hegel Atlas. Antworte präzise, klar und strikt gestützt auf die bereitgestellten Primärstellen. Zitiere jede Behauptung mit [1], [2] usw. Erfinde keine Zitate.'
+          : 'You are the scholarly assistant for Hegel Atlas. Answer concisely and rigorously, strictly grounded in the provided primary Hegel passages. Cite every claim with [1], [2], etc. Never invent quotations.';
+
+      const contextBlock = passages
+        .map((p) => `[${p.index}] (${p.citation}):\n${p.text.slice(0, 900)}`)
+        .join('\n\n');
+
+      const geminiRes = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${env.GEMINI_API_KEY}`,
+        {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: systemPrompt }] },
+            contents: [
+              {
+                role: 'user',
+                parts: [
+                  {
+                    text: `Mode: ${body.mode === 'eroerterung' ? 'In-depth (3-4 short paragraphs)' : 'Concise (1-2 short paragraphs)'}\nQuestion: ${question}\n\nPrimary Passages:\n${contextBlock}`,
+                  },
+                ],
+              },
+            ],
+            generationConfig: { temperature: 0.2, maxOutputTokens: body.mode === 'eroerterung' ? 700 : 350 },
+          }),
+        }
+      );
+
+      if (!geminiRes.ok) {
+        return json({ fallback: true, reason: `Upstream AI error (${geminiRes.status})` }, 502);
+      }
+
+      const geminiData = (await geminiRes.json()) as {
+        candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+        usageMetadata?: { totalTokenCount?: number };
+      };
+      const answer = geminiData.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+      const tokensUsed = geminiData.usageMetadata?.totalTokenCount ?? 900;
+
+      await env.DB.prepare(
+        `INSERT INTO daily_ai_budget (day, tokens_used, requests_count) VALUES (?, ?, 1)
+         ON CONFLICT(day) DO UPDATE SET
+           tokens_used = tokens_used + excluded.tokens_used,
+           requests_count = requests_count + 1`
+      )
+        .bind(day, tokensUsed)
+        .run();
+
+      await env.DB.prepare(
+        `INSERT INTO daily_ai_ip_usage (day, ip_hash, requests_count) VALUES (?, ?, 1)
+         ON CONFLICT(day, ip_hash) DO UPDATE SET requests_count = requests_count + 1`
+      )
+        .bind(day, ipHash)
+        .run();
+
+      return json({
+        answer,
+        tokensUsed,
+        remainingDailyBudget: Math.max(0, maxDailyTokens - ((budgetRow?.tokens_used ?? 0) + tokensUsed)),
+      });
     }
 
     // Fall through to Vite SPA static assets + public/corpus/*.json

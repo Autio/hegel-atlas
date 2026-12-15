@@ -23,6 +23,36 @@
         }
       ]
     },
+    "252": {
+      "page": 252,
+      "title": "Teleology — The Cunning of Reason (List der Vernunft) & The Honor of the Plough",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "That a purpose relates directly to an object, turns it into a means, and through it determines another object may look like violence, insofar as the purpose appears wholly different in nature from the object, and both objects stand as mutually independent totalities. Yet that the purpose places itself in a mediated relation to the object — inserting another object between itself and its target — may be regarded as the Cunning of Reason (List der Vernunft). The finitude of rationality has, as noted, this aspect: the purpose confronts the presupposed externality of the object. In direct contact with that object, the purpose itself would drop into mechanism or chemism, exposed to contingency and the ruin of its vocation as the in-and-for-itself Concept. Instead, it sends an object out ahead as a means, lets that object wear itself out externally in its stead, surrenders it to abrasion, and preserves itself safely behind it against mechanical violence."
+        },
+        {
+          "startLine": 18,
+          "kind": "p",
+          "en": "Insofar as the purpose is finite, it also has a finite content; it is thus not something absolute or utterly rational in and for itself. The means, however, is the external middle term of the syllogism that executes the purpose; within it, therefore, rationality manifests itself precisely by preserving itself inside this external other and through this very externality. To that extent, the means stands higher than the finite purposes of external utility: the plough is more honorable than the immediate enjoyments prepared by it, which were the purposes. The tool endures, whereas immediate enjoyments pass away and are forgotten. In his tools, the human being possesses power over external nature — even though in his purposes he remains rather subjected to it."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 61",
+          "germanTerm": "List der Vernunft",
+          "rendering2026": "Cunning of Reason",
+          "rationale": "Before becoming famous in the Philosophy of World History, Hegel first derives the ‘Cunning of Reason’ strictly logically here in Teleology: intelligence masters nature not by brute force, but by turning nature’s own mechanical and chemical laws against one another through tools."
+        },
+        {
+          "marker": "AG 62",
+          "germanTerm": "der Pflug ist ehrenvoller, als unmittelbar die Genüsse sind",
+          "rendering2026": "the plough is more honorable than the immediate enjoyments prepared by it",
+          "rationale": "A landmark passage for philosophy of technology and historical materialism: because a tool embodies universal, repeatable human rationality, it outlasts every fleeting consumption."
+        }
+      ]
+    },
     "347": {
       "page": 347,
       "title": "Chapter 3: The Absolute Idea — Opening: Imperishable Life & Self-Knowing Truth",

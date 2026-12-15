@@ -197,7 +197,7 @@ export const HomeView: React.FC = () => {
               className="feature-card"
               onClick={() => navigate('autio-gemini')}
             >
-              <span className="card-meta-mono">{t('39 Seiten · 59 Anmerkungen', '39 Pages · 59 Translator Notes')}</span>
+              <span className="card-meta-mono">{t('41 Seiten · 62 Anmerkungen', '41 Pages · 62 Translator Notes')}</span>
               <h3>Autio–Gemini (2026)</h3>
               <p>{t('Neue kommentierte Übersetzung: WdL I–II & PhG (DE ↔ EN).', 'New annotated translation: Logic I–II & Phenomenology (DE ↔ EN).')}</p>
             </button>

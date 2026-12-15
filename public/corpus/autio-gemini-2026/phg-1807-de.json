@@ -333,6 +333,30 @@
         }
       ]
     },
+    "166": {
+      "page": 166,
+      "title": "The Unhappy Consciousness — Lordship and Bondage Internalized in One Self",
+      "paragraphs": [
+        {
+          "startLine": 1,
+          "kind": "p",
+          "en": "In Skepticism, consciousness truly experiences itself as a consciousness contradicting itself within itself; out of this experience emerges a new shape uniting the two thoughts that Skepticism kept apart. Skepticism’s thoughtlessness about itself must vanish, because it is in fact one single consciousness carrying both modes within it. This new shape is therefore a consciousness that holds before itself the doubled awareness of itself as self-liberating, unchangeable, and self-identical, and simultaneously as utterly self-confusing and self-inverting — together with the awareness of this very contradiction. In Stoicism, self-consciousness is simple freedom of itself; in Skepticism, that freedom actualizes itself, annihilating the other side of determinate existence, yet thereby rather doubles itself and becomes twofold to itself. With this, the doubling that was formerly distributed across two distinct individuals — the lord and the bondsman — has turned inward into a single self. The doubling of self-consciousness within itself, essential to the concept of Spirit, is now present, though not yet its unity; and the Unhappy Consciousness is the consciousness of itself as this doubled, purely contradictory nature."
+        },
+        {
+          "startLine": 22,
+          "kind": "p",
+          "en": "Because this contradiction of its own essence constitutes one single consciousness, this unhappy, internally divided consciousness must always hold the one awareness inside the other — and thus, the moment it imagines it has won victory and the peace of unity, it is immediately driven back out of it. Yet its true return into itself, its reconciliation with itself, will display the concept of Spirit come alive and entered into existence; for already present within it is the fact that as one undivided consciousness it is doubled: it itself is the gazing of one self-consciousness into another, and it itself is both, and the unity of both is its essence — though for itself it is not yet this essence itself, not yet the unity of the two."
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "AG 60",
+          "germanTerm": "die Verdopplung … an den Herrn und den Knecht … in eines eingekehrt",
+          "rendering2026": "the doubling formerly distributed across lord and bondsman has turned inward into a single self",
+          "rationale": "Hegel’s pivotal psychological leap: social domination (Master vs. Slave) is now internalized as an inner split between a lofty ‘Unchangeable’ ideal self and a wretched, changeable mortal self."
+        }
+      ]
+    },
     "367": {
       "page": 367,
       "title": "b. Ethical Action — Antigone: Because We Suffer, We Acknowledge We Have Erred",

@@ -27,3 +27,17 @@ CREATE TABLE IF NOT EXISTS public_notes (
 
 CREATE INDEX IF NOT EXISTS idx_public_notes_ref_status
   ON public_notes (passage_ref, status, created_at DESC);
+
+-- Hard daily token budget & per-IP rate limiting so AI Fragen stays free without runaway bills
+CREATE TABLE IF NOT EXISTS daily_ai_budget (
+  day TEXT PRIMARY KEY,
+  tokens_used INTEGER NOT NULL DEFAULT 0,
+  requests_count INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS daily_ai_ip_usage (
+  day TEXT NOT NULL,
+  ip_hash TEXT NOT NULL,
+  requests_count INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, ip_hash)
+);
